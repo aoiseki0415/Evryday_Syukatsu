@@ -1,0 +1,360 @@
+{
+  "source_id": "RANK-ATTACHMENT",
+  "title": "ユーザー添付：2026年度 文系就職偏差値 11/1更新",
+  "origin": "同日チャット添付。出典媒体と算定法は画像内では未確認。参考例であり唯一の選定表ではない。",
+  "baseline": {
+    "value": 65,
+    "label": "Accenture ビジネスコンサル・デジタルコンサル",
+    "other_labels": {
+      "strategy": 70,
+      "SE": 64
+    }
+  },
+  "accessed": "2026-11-30",
+  "scope": "今回の候補照合に必要な企業・表記のみ転記。表の全件再掲載ではない。",
+  "values": [
+    {
+      "company": "Google",
+      "value": 73,
+      "label": "Google",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "日本マイクロソフト",
+      "value": 71,
+      "label": "Microsoft",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "アマゾンウェブサービスジャパン",
+      "value": 70,
+      "label": "AmazonWebServices AWS",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "アマゾンジャパン",
+      "value": 69,
+      "label": "Amazon Consumer",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "シスコシステムズ",
+      "value": 69,
+      "label": "Cisco",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "セールスフォース・ジャパン",
+      "value": 66,
+      "label": "Salesforce",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "SAPジャパン",
+      "value": 67,
+      "label": "SAP",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "日本オラクル",
+      "value": 65,
+      "label": "日本Oracle",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "ソニーグループ",
+      "value": 66,
+      "label": "SONYグループ",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "サントリーホールディングス",
+      "value": 65,
+      "label": "サントリー",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "トヨタ自動車",
+      "value": 65,
+      "label": "トヨタ",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "東京ガス",
+      "value": 67,
+      "label": "東京ガス",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "富士フイルム",
+      "value": 65,
+      "label": "富士フイルム",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "味の素",
+      "value": 66,
+      "label": "味の素",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "ディスコ",
+      "value": 66,
+      "label": "ディスコ",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "ENEOS",
+      "value": 65,
+      "label": "ENEOS",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "INPEX",
+      "value": 68,
+      "label": "国際石油開発帝石 INPEX",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "任天堂",
+      "value": 66,
+      "label": "任天堂",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "武田薬品工業",
+      "value": 65,
+      "label": "武田薬品工業",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "P&Gジャパン",
+      "value": 65,
+      "label": "P&G マーケ以外",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "三菱商事",
+      "value": 73,
+      "label": "三菱商事",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "三井物産",
+      "value": 73,
+      "label": "三井物産",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "伊藤忠商事",
+      "value": 72,
+      "label": "伊藤忠商事",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "住友商事",
+      "value": 71,
+      "label": "住友商事",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "丸紅",
+      "value": 71,
+      "label": "丸紅",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "三菱UFJ銀行",
+      "value": 65,
+      "label": "三菱UFJ銀行 一般",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "三井住友銀行",
+      "value": 65,
+      "label": "三井住友銀行 IT・デジタル",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "東京海上日動火災保険",
+      "value": 65,
+      "label": "東京海上日動 一般",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "日本生命保険",
+      "value": 64,
+      "label": "日本生命 一般",
+      "comparison": "below",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "日本政策投資銀行",
+      "value": 71,
+      "label": "日本政策投資銀行",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "日本銀行",
+      "value": 70,
+      "label": "日本銀行",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "国際協力銀行",
+      "value": 68,
+      "label": "JBIC",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "日本取引所グループ",
+      "value": 69,
+      "label": "JPX",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "三井不動産",
+      "value": 73,
+      "label": "三井不動産",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "三菱地所",
+      "value": 72,
+      "label": "三菱地所",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "日本郵船",
+      "value": 70,
+      "label": "日本郵船",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "商船三井",
+      "value": 70,
+      "label": "商船三井",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "ゴールドマン・サックス",
+      "value": 75,
+      "label": "Goldman Sachs",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "モルガン・スタンレー",
+      "value": 75,
+      "label": "Morgan Stanley",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "JPモルガン",
+      "value": 75,
+      "label": "JP Morgan",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "リクルート",
+      "value": 64,
+      "label": "リクルート",
+      "comparison": "below",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "LINEヤフー",
+      "value": 62,
+      "label": "LINEヤフー",
+      "comparison": "below",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "みずほフィナンシャルグループ",
+      "value": 63,
+      "label": "みずほFG ITシステム",
+      "comparison": "below",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "日本IBM",
+      "value": 65,
+      "label": "日本IBM コンサル",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "野村総合研究所",
+      "value": 68,
+      "label": "野村総合研究所 AE",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "NTTデータ",
+      "value": 64,
+      "label": "NTTデータ",
+      "comparison": "below",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "JT",
+      "value": 65,
+      "label": "JT",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "キーエンス",
+      "value": 66,
+      "label": "キーエンス",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    },
+    {
+      "company": "JR東海",
+      "value": 66,
+      "label": "JR東海",
+      "comparison": "above_or_equal",
+      "individual_role_guarantee": false
+    }
+  ]
+}

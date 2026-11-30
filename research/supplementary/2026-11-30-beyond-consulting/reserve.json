@@ -1,0 +1,2150 @@
+[
+  {
+    "id": "P05",
+    "company": "アマゾンウェブサービスジャパン",
+    "unit": "Support Engineering",
+    "role": "Cloud Support Engineer",
+    "track": "IT",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "クラウド障害・技術課題を調査・検証し、顧客とサービス開発チームを結んで解決する。",
+    "facts": [
+      {
+        "claim": "日本新卒サイトにSupport Engineeringの入口。",
+        "source_id": "P-AWS-GRAD"
+      },
+      {
+        "claim": "技術問い合わせを同僚・TAM・サービスチームと連携して解決する仕事と説明。",
+        "source_id": "P-AWS-SUPPORT"
+      }
+    ],
+    "fit_ai": "中：AI担当やAIシステムの構想が主務とは未確認。",
+    "fit_it": "高い：稼働システムの制約を実践から深く学ぶ。",
+    "recommendation": "技術の実体を知りたいIT側の志向に合う。まず運用・問題解決を深めたい場合の候補。",
+    "difference": "課題発見や新規構想より、導入済みシステムの問い合わせ/障害解決が中心。SA異動は可能性で確約ではない。",
+    "limitations": [
+      "28卒現在受付と担当サービスは未確認。",
+      "全社業務変革の構想を新卒段階から主担当できる根拠はない。"
+    ],
+    "japan_evidence": "日本語サポート組織と国内新卒導線。",
+    "entry": {
+      "status": "国内新卒入口あり・28受付未確認",
+      "detail": "新卒サイトのサポート入口はあるが28専用現行要項は未確認。",
+      "url": "https://aws.amazon.com/jp/careers/newgraduate/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "職務は具体的。今回確認したサポート資料は技術検証詳細より業務説明が中心。"
+    },
+    "sources": [
+      {
+        "id": "P-AWS-GRAD",
+        "url": "https://aws.amazon.com/jp/careers/newgraduate/",
+        "title": "AWS Japan 新卒採用",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "SAで28卒本選考受付開始の表示。Support/ProServeなど他職種の新卒入口も掲載。本文取得ではナビに偏りがあり、公式検索インデックスで該当表示を確認。"
+      },
+      {
+        "id": "P-AWS-SUPPORT",
+        "url": "https://aws.amazon.com/jp/careers/teams/supportengineering/",
+        "title": "AWS サポートエンジニアリング",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "技術問い合わせ、検証・部門連携、キャリア経路を説明。サポートからSA等への異動制度は可能性で、確約ではない。 追補：直接本文も取得し、実践的な技術習得・課題解決の説明を確認。"
+      },
+      {
+        "id": "P-AWS-JOBS-GRADS",
+        "url": "https://www.amazon.jobs/content/jp/career-programs/university/jobs-for-grads",
+        "title": "Amazon 新卒向けの職務",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "SDEとCloud Support Associateを学生・卒業者向けの機会として紹介。グローバル説明であり国内28専用募集の証明ではない。"
+      }
+    ],
+    "suggested_tier": 3,
+    "rank_label": "添付例 AWS 70",
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "アマゾンウェブサービスジャパン",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 70,
+          "reference": 65,
+          "label": "AmazonWebServices AWS",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。 Amazon Japanの店舗系スコアは別主体として未転用。添付AWS表記を使用。"
+    },
+    "reserve_reason": "技術的な問題解決は合うが、主にサポートで構想・全社変革から距離。"
+  },
+  {
+    "id": "P07",
+    "company": "Google",
+    "unit": "Google Cloud／Generative AI",
+    "role": "Forward Deployed Engineer",
+    "track": "AI",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "顧客のAIプロトタイプを、既存基盤統合・評価・可観測性を備えた本番システムへ作り込む。",
+    "facts": [
+      {
+        "claim": "公式検索本文に東京、Python/ML5年、RAG/外部ツール統合の経験を記載。",
+        "source_id": "P-GOOGLE-FDE"
+      },
+      {
+        "claim": "本番AI構築で得た現場知見をGoogle製品ロードマップへ戻すと説明。",
+        "source_id": "P-GOOGLE-FDE"
+      }
+    ],
+    "fit_ai": "非常に高い：実装・評価の知見を上位設計や製品へ戻す点が本人の重視点と直結。",
+    "fit_it": "高い：既存API・データ・セキュリティとの統合が重要。",
+    "recommendation": "活動内容は最も近い部類。ただし長期参考枠。新卒で目指せるとは書かない。",
+    "difference": "顧客の現場で構築する点はコンサルに近いが、AI製品の技術実装と製品改善が主責任。",
+    "limitations": [
+      "5年経験要求。",
+      "公式検索では本文を確認したが直接取得はJob not found。募集継続は未確認。"
+    ],
+    "japan_evidence": "公式検索本文に東京・日英要件。",
+    "entry": {
+      "status": "経験者向け・求人存続未確認",
+      "detail": "Python/ML5年。新卒入口ではない。",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/116466339920388806-forward-deployed-engineer-generative-ai-google-cloud-japanese-english?page=12&sort_by=date"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "一部あり",
+      "detail": "職務の評価/統合/本番化が具体的。採用本文は英語。"
+    },
+    "sources": [
+      {
+        "id": "P-GOOGLE-FDE",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/116466339920388806-forward-deployed-engineer-generative-ai-google-cloud-japanese-english?page=12&sort_by=date",
+        "title": "Forward Deployed Engineer, Generative AI, Google Cloud (Japanese, English)",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "公式検索本文で東京の職務とPython/ML5年要件、構築・評価・本番移行を確認。直接取得はJob not found。現在求人の存続は未確認。"
+      },
+      {
+        "id": "P-GOOGLE-CE",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/94822628547535558-ai-customer-engineer-ai-platform-google-cloud-japanese",
+        "title": "AI Customer Engineer, AI Platform, Google Cloud (Japanese)",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "東京・経験者。クラウドネイティブ構成6年を要求。AI採用の技術的障壁、デモ、技術GTMと製品チームへの還元を担当。"
+      },
+      {
+        "id": "P-GOOGLE-TOYOTA",
+        "url": "https://cloud.google.com/blog/ja/topics/customers/toyota-develops-and-operates-its-ai-platform-in-a-hybrid-cloud/?hl=ja",
+        "title": "トヨタ：現場がモデル生成できるAIプラットフォームを開発・運用",
+        "published": "2023-06-23",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "日本語で国内AI基盤内製・ハイブリッドクラウドの具体例。顧客自身の活動で、Googleの希望職務が全工程を担当した証明ではない。 追補：hl=ja付き正規URLで直接本文取得に成功。GKE/Anthos/CI・脆弱性確認の構成まで確認。"
+      }
+    ],
+    "suggested_tier": 3,
+    "rank_label": "添付例 Google 73",
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "Google",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 73,
+          "reference": 65,
+          "label": "Google",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 72,
+          "reference": 65,
+          "label": "Google Japan",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 64.0,
+          "reference": 60.9,
+          "label": "グーグル",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "Google FDEは実装適合があるが5年以上等の経験者要件、AI CEとの比較履歴へ。"
+  },
+  {
+    "id": "P09",
+    "company": "セールスフォース・ジャパン",
+    "unit": "Customer Success Group／Marketing Cloud・Data Cloud",
+    "role": "Technical Support Engineer",
+    "track": "IT",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "導入済み製品の技術課題を解き、営業・CSG・開発と連携して長期利用を支える。",
+    "facts": [
+      {
+        "claim": "FutureforceはCSGの技術サポート/活用支援とMarketing Cloud/Data Cloudの技術サポートを説明。",
+        "source_id": "P-SF-GRAD"
+      },
+      {
+        "claim": "自社ヘルプでData CloudとAgentforceを結び、日本語応答と人への引継ぎ、品質監視を実装した。",
+        "source_id": "P-SF-HELP"
+      }
+    ],
+    "fit_ai": "中：AIを活用する職場の可能性はあるが、TSEがAI実装主担当とは確認できない。",
+    "fit_it": "高い：製品・データ・運用課題を深く理解する。",
+    "recommendation": "実践知の習得とチーム協働を重視する場合に適する。AI志向への一致はSE/FDEより弱い。",
+    "difference": "提案・構想より利用後の技術問題解決。AI導入の企画主担当とは別。",
+    "limitations": [
+      "28卒専用受付未確認。",
+      "自社Agentforce導入を当該新卒TSEの担当活動と同一視しない。"
+    ],
+    "japan_evidence": "日本語新卒ページに当該職務と関係者協働の説明。",
+    "entry": {
+      "status": "国内新卒制度あり・28受付未確認",
+      "detail": "Futureforceから職種/年度別募集を要確認。",
+      "url": "https://www.salesforce.com/jp/company/careers/university-homepage/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "自社ヘルプの構成・ガードレール・監視説明は具体的。"
+    },
+    "sources": [
+      {
+        "id": "P-SF-GRAD",
+        "url": "https://www.salesforce.com/jp/company/careers/university-homepage/",
+        "title": "Salesforce 新卒採用 Futureforce",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "SE、CSG、Marketing Cloud/Data Cloud技術サポートの活動を区別。採用導線あり。卒業年度と現在募集はポータル側確認が必要。",
+        "short_quote": "製品のデモ作成"
+      },
+      {
+        "id": "P-SF-HELP",
+        "url": "https://www.salesforce.com/jp/news/stories/agentforce-on-salesforce-help-japan/",
+        "title": "Salesforce HelpでAgentforce日本語サポート開始",
+        "published": "2025-06-23",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "構造化/非構造化データ、トピックとアクション、ガードレール、継続モニタリングを説明。自社運用の具体例。"
+      },
+      {
+        "id": "P-SF-TOKYO",
+        "url": "https://www.salesforce.com/jp/news/press-releases/2026/06/09/agentforce-world-tour-tokyo2026/",
+        "title": "Agentforce World Tour Tokyo 2026",
+        "published": "2026-06-09",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "国内のホンダ等の顧客事例とCustomer Zero方針を紹介。全ての社員がその設計開発を担当する証明ではない。"
+      }
+    ],
+    "suggested_tier": 3,
+    "rank_label": "添付例 Salesforce 66",
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "セールスフォース・ジャパン",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 66,
+          "reference": 65,
+          "label": "Salesforce",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 63,
+          "reference": 65,
+          "label": "セールスフォース・ジャパン",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "主に技術サポート。導入構想・長期実装の主担当とは異なる。"
+  },
+  {
+    "id": "P10",
+    "company": "セールスフォース・ジャパン",
+    "unit": "Agentforce／Forward Deployed Engineering",
+    "role": "Forward Deployed Engineer",
+    "track": "AI",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "Agentforce/LLMの業務ワークフローを設計・開発し、本番導入から継続最適化をリードする。",
+    "facts": [
+      {
+        "claim": "東京の公式求人検索本文に5年以上のエンドツーエンド実装経験を要求。",
+        "source_id": "P-SF-FDE"
+      },
+      {
+        "claim": "構想から導入・最適化、LLM/データ統合を扱うと記載。",
+        "source_id": "P-SF-FDE"
+      }
+    ],
+    "fit_ai": "非常に高い：AIを課題解決に実装し、技術判断と改善を一貫して担当。",
+    "fit_it": "高い：データ/既存システム連携まで含む。",
+    "recommendation": "新卒の直接応募先ではなく、本人が望む仕事内容の将来像として有用。",
+    "difference": "売上組織内の技術実装職。顧客支援は残り、Salesforce基盤が中心。",
+    "limitations": [
+      "5年以上要件で新卒用ではない。",
+      "日本語URLにも英語部分が多く、直接本文抽出不可。公式検索本文確認に留まる。"
+    ],
+    "japan_evidence": "勤務地東京・日英要件。国内の製品利用事例あり。",
+    "entry": {
+      "status": "経験者向け・長期参考",
+      "detail": "5年以上。国内28新卒FDE入口は未確認。",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/ja-JP/External_Career_Site/job/Forward-Deployed-Engineer--Multiple-Levels-_JR355047"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "一部あり",
+      "detail": "国内事例と構成は日本語、求人は日英混在。"
+    },
+    "sources": [
+      {
+        "id": "P-SF-FDE",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/ja-JP/External_Career_Site/job/Forward-Deployed-Engineer--Multiple-Levels-_JR355047",
+        "title": "Salesforce Forward Deployed Engineer JR355047",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "東京。5年以上の経験者向け。Agentforce/LLMを使い初期構想から導入・継続最適化まで。直接本文抽出なし、公式検索本文で確認。"
+      },
+      {
+        "id": "P-SF-HELP",
+        "url": "https://www.salesforce.com/jp/news/stories/agentforce-on-salesforce-help-japan/",
+        "title": "Salesforce HelpでAgentforce日本語サポート開始",
+        "published": "2025-06-23",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "構造化/非構造化データ、トピックとアクション、ガードレール、継続モニタリングを説明。自社運用の具体例。"
+      },
+      {
+        "id": "P-SF-TOKYO",
+        "url": "https://www.salesforce.com/jp/news/press-releases/2026/06/09/agentforce-world-tour-tokyo2026/",
+        "title": "Agentforce World Tour Tokyo 2026",
+        "published": "2026-06-09",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "国内のホンダ等の顧客事例とCustomer Zero方針を紹介。全ての社員がその設計開発を担当する証明ではない。"
+      }
+    ],
+    "suggested_tier": 3,
+    "rank_label": "添付例 Salesforce 66",
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "セールスフォース・ジャパン",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 66,
+          "reference": 65,
+          "label": "Salesforce",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 63,
+          "reference": 65,
+          "label": "セールスフォース・ジャパン",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "Salesforce FDEは魅力的だが経験者5年以上。新卒からの接続未確認。"
+  },
+  {
+    "id": "P11",
+    "company": "SAPジャパン",
+    "unit": "Enterprise Cloud Services／STAR",
+    "role": "Digital Customer Engagement Manager",
+    "track": "IT",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "SAPクラウド移行の技術的課題を扱い、構成・性能・セキュリティ・運用を顧客とつなぐ。",
+    "facts": [
+      {
+        "claim": "公式検索に28卒STAR DCEMの東京求人を確認。",
+        "source_id": "P-SAP-STAR"
+      },
+      {
+        "claim": "同求人はクラウド移行時の構成・可用性・性能・運用の技術課題を説明。",
+        "source_id": "P-SAP-STAR"
+      }
+    ],
+    "fit_ai": "中：AIを組み込む業務基盤への接点はあるが、AI構想が主務とは未確認。",
+    "fit_it": "高い：企業基盤のクラウド化と継続運用に近い。",
+    "recommendation": "技術と業務を結ぶIT側の候補。国内28学生の明示がある点は魅力だが、雇用形態・移行条件を先に確認したい。",
+    "difference": "SAP基盤の継続的な運営・移行へ重心。幅広い経営コンサルではなくプロダクトのクラウドライフサイクルに寄る。",
+    "limitations": [
+      "求人はRegular Part Time。通常新卒正社員採用と混同しない。",
+      "直接取得は求人一覧へ転送。受付継続・STARから正社員への条件未確認。"
+    ],
+    "japan_evidence": "公式検索本文が東京/日本在住・日本勤務条件と日本語職務を含む。",
+    "entry": {
+      "status": "掲載選考期限経過／次回未確認・学生Part Time",
+      "detail": "公式検索本文はES2026/8/15、開始10/1。通常の28卒正社員採用とは別。次回受付・正社員移行は未確認。",
+      "url": "https://jobs.sap.com/job/Tokyo-SAP-Student-Training-and-Rotation-%28STAR%29-Program-Digital-Customer-Engagement-Manager%282028Grads%29-Toky-100-0004/1430643433/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "職務は技術運用の具体項目、製品/国内事例は別根拠。"
+    },
+    "sources": [
+      {
+        "id": "P-SAP-STAR",
+        "url": "https://jobs.sap.com/job/Tokyo-SAP-Student-Training-and-Rotation-%28STAR%29-Program-Digital-Customer-Engagement-Manager%282028Grads%29-Toky-100-0004/1430643433/",
+        "title": "SAP STAR Digital Customer Engagement Manager 2028Grads",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "東京、28卒/27秋卒学生向けの技術系STAR。クラウド移行に伴う構成・可用性・セキュリティ・性能・運用課題を説明。直接取得は総合求人へ転送。募集継続・正社員移行条件は未確認。"
+      },
+      {
+        "id": "P-SAP-JOULE",
+        "url": "https://www.sap.com/japan/products/artificial-intelligence/joule-studio.html",
+        "title": "Joule Studio",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "SAP/非SAPシステムにまたがるエージェント・ワークフロー構築、データと業務コンテキスト、運用ガバナンスを公式日本語で説明。製品説明。"
+      },
+      {
+        "id": "P-SAP-TOYOTA",
+        "url": "https://news.sap.com/japan/2026/06/sap-japan-customer-award-2025/",
+        "title": "SAP Japan Customer Award 2025",
+        "published": "2026-06-09",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "トヨタの人事でSAP FDE枠組みを使いSamurAIのAI新機能本番稼働。SAPエンジニアが現場で共創するアプローチと説明。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付例 SAP 67",
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "SAPジャパン",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 67,
+          "reference": 65,
+          "label": "SAP",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 61,
+          "reference": 65,
+          "label": "SAPジャパン",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "28卒学生プログラムだがPart Time。掲載ES期限経過、正社員移行未確認。"
+  },
+  {
+    "id": "P12",
+    "company": "SAPジャパン",
+    "unit": "Solution Advisory／Customer Success Academy",
+    "role": "Solution Advisor",
+    "track": "AI/IT",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "業務知見と製品技術を使い、顧客のビジネス変革に向けたソリューションを示す。",
+    "facts": [
+      {
+        "claim": "Academy公式説明はSolution Advisoryを技術とビジネスの橋渡しとして位置付ける。",
+        "source_id": "P-SAP-ACADEMY-GUIDE"
+      },
+      {
+        "claim": "確認した日本の2027年3月入社求人は現在filled表示。",
+        "source_id": "P-SAP-ACADEMY"
+      },
+      {
+        "claim": "トヨタではSAPのFDE枠組みにより人事AI機能を本番化。Solution Advisor自身の担当証明とは別。",
+        "source_id": "P-SAP-TOYOTA"
+      }
+    ],
+    "fit_ai": "高い可能性：業務文脈とAIを結ぶ。ただしAI担当や実装参加は未確約。",
+    "fit_it": "高い：ERP・データ・業務の全体構想に近い。",
+    "recommendation": "構想に軸足を置きつつ業務の具体を理解したい場合に適合。技術実装そのものを重視するなら他候補より要確認。",
+    "difference": "SAP業務アプリの価値提案が中心。実装担当はパートナー/FDE等との分担になり得る。",
+    "limitations": [
+      "一般Academy案内は通常2–3年経験を想定。日本28新卒直接入口を確認できていない。",
+      "確認済み2027回はfilled。"
+    ],
+    "japan_evidence": "日本のAcademy求人と国内AI事例は確認。",
+    "entry": {
+      "status": "確認回終了・28新卒入口未確認",
+      "detail": "2027-03入社の国内Academy求人はfilled。一般案内の経験要件は個別で再確認。",
+      "url": "https://careers.sap.com/job/Tokyo-All-programs-Academy-for-Customer-Success-JAPAN-(Hybrid)-Toky-100-0004/1426534433/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "国内AI本番事例と日本語の設計/構築製品説明あり。"
+    },
+    "sources": [
+      {
+        "id": "P-SAP-ACADEMY",
+        "url": "https://careers.sap.com/job/Tokyo-All-programs-Academy-for-Customer-Success-JAPAN-(Hybrid)-Toky-100-0004/1426534433/",
+        "title": "SAP Academy for Customer Success JAPAN",
+        "published": "2026-09-12",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "公式検索本文に2027-03入社/2026-11-10選考イベント等。直接取得はposition filled。28新卒用ではない。"
+      },
+      {
+        "id": "P-SAP-ACADEMY-GUIDE",
+        "url": "https://jobs.sap.com/en/students-and-graduates/academies/academy-for-customer-success/",
+        "title": "SAP Academy for Customer Success",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "Solution Advisoryをビジネス知見・技術知見を使う職務として説明。一般要項は通常2–3年経験を想定。国内28新卒の入口とはしない。"
+      },
+      {
+        "id": "P-SAP-TOYOTA",
+        "url": "https://news.sap.com/japan/2026/06/sap-japan-customer-award-2025/",
+        "title": "SAP Japan Customer Award 2025",
+        "published": "2026-06-09",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "トヨタの人事でSAP FDE枠組みを使いSamurAIのAI新機能本番稼働。SAPエンジニアが現場で共創するアプローチと説明。"
+      },
+      {
+        "id": "P-SAP-JOULE",
+        "url": "https://www.sap.com/japan/products/artificial-intelligence/joule-studio.html",
+        "title": "Joule Studio",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "SAP/非SAPシステムにまたがるエージェント・ワークフロー構築、データと業務コンテキスト、運用ガバナンスを公式日本語で説明。製品説明。"
+      }
+    ],
+    "suggested_tier": 3,
+    "rank_label": "添付例 SAP 67",
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "SAPジャパン",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 67,
+          "reference": 65,
+          "label": "SAP",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 61,
+          "reference": 65,
+          "label": "SAPジャパン",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "確認した日本2027 Academy回はfilled。28新卒経路未確認。"
+  },
+  {
+    "id": "P16",
+    "company": "シスコシステムズ",
+    "unit": "Customer Experience／Technical Assistance Center",
+    "role": "Technical Consulting Engineer（TCE）",
+    "track": "IT",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "運用中の高度な障害をログ分析・再現検証で究明し、海外開発と解決する。",
+    "facts": [
+      {
+        "claim": "TCEの主務は運用フェーズの高度な技術課題・トラブルシューティング。",
+        "source_id": "P-CISCO-TCE"
+      },
+      {
+        "claim": "国内28新卒職種としてTCEを掲載。",
+        "source_id": "P-CISCO-GRAD"
+      }
+    ],
+    "fit_ai": "低～中：AI/自動化の利用はあるがAI導入構想の中心職務ではない。",
+    "fit_it": "高い：実践的な技術深度を得る。",
+    "recommendation": "研究での検証・根本原因追究を仕事に生かせる。IT構想へ進みたい志向との距離も明示して比較する。",
+    "difference": "戦略・新規設計より障害解決が中心。社会への価値は主に業務継続性・品質から生まれる。",
+    "limitations": [
+      "構想/全社変革を本人が直接担う道筋は未確認。"
+    ],
+    "japan_evidence": "日本語詳細職務と東京28募集。",
+    "entry": {
+      "status": "28卒本選考公開",
+      "detail": "国内28新卒募集の技術職の一つ。",
+      "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/cisco-new-graduate-recruitment.html"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "ログ/再現検証・海外開発連携を具体化。"
+    },
+    "sources": [
+      {
+        "id": "P-CISCO-GRAD",
+        "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/cisco-new-graduate-recruitment.html",
+        "title": "Cisco 2028年度新卒本選考",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "東京勤務、28年3月まで卒業、ビジネス日本語、就業0–3年未満、全学部。SE/CE/TCEを募集。定員等で予告なく終了あり。"
+      },
+      {
+        "id": "P-CISCO-TCE",
+        "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/technical-consulting-engineer.html",
+        "title": "Cisco テクニカルコンサルティングエンジニア職",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "運用フェーズの高度な障害対応。ログ分析・再現検証で原因特定し、海外開発/サポートと協働。"
+      },
+      {
+        "id": "P-CISCO-TAC",
+        "url": "https://gblogs.cisco.com/jp/2024/03/interview-with-employees-why-i-chose-cisco-vol2/",
+        "title": "Cisco TAC社員インタビュー",
+        "published": "2024-03",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "CXテクニカルアシスタンスセンターの社員による仕事と働き方。"
+      },
+      {
+        "id": "P-CISCO-HOSPITAL",
+        "url": "https://www.cisco.com/c/dam/global/ja_jp/about/case-studies-customer-success-stories/pdf/kasugai-municipal-hospital.pdf",
+        "title": "Cisco UCS導入事例：春日井市民病院",
+        "published": "2025（資料著作権表示）",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "国内病院でUCS/NVIDIA GPU/オープンLLM/データ統合を組み合わせて生成AIサービスを内製運用。Ciscoが構成検証と開発時の技術課題を支援。本人職種の担当保証とは別。"
+      }
+    ],
+    "suggested_tier": 3,
+    "rank_label": "添付例 Cisco 69",
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "シスコシステムズ",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 69,
+          "reference": 65,
+          "label": "Cisco",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "ネットワークの高度障害対応。深い技術実践はあるが構想志向から距離。"
+  },
+  {
+    "id": "P18",
+    "company": "アマゾンジャパン",
+    "unit": "Japan Store Tech／International Stores",
+    "role": "Applied Scientist",
+    "track": "AI",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "検索・推薦・LLM等を自社購買体験へ組み込み、オンライン実験と本番コードで改善する。",
+    "facts": [
+      {
+        "claim": "28卒東京正社員求人があり、定量系研究・Python等の経験を要求。",
+        "source_id": "P-AMAZON-AS"
+      },
+      {
+        "claim": "ライブトラフィックの実験、ML/LLM、SWEとの協働でプロトタイプから本番まで扱う。",
+        "source_id": "P-AMAZON-AS"
+      }
+    ],
+    "fit_ai": "高いが方向差：AIで事業成果を作る一方、モデル/アルゴリズム研究の比率が大きい。",
+    "fit_it": "中：システム全体の設計より科学/MLが中心。",
+    "recommendation": "研究の仮説検証と技術を実社会へ適用する点は強く合う。AIモデル研究自体を主目的にしない本人には、SDEやAI活用企画との違いを意識して次点に置く。",
+    "difference": "顧客企業の改革ではなく、自社サービスの体験・事業指標を科学と実装で改善する。独自モデル/新アルゴリズムも仕事に含む。",
+    "limitations": [
+      "求人のタイトルは研究職だが分析専業ではなく本番実装あり。",
+      "専攻関連性、ML/データ構造/アルゴリズムの要件充足は未判定。",
+      "日本語技術本文は今回未確認、英語必須。",
+      "説明はBachelor/Master/PhD、BasicはBachelor/Master。博士の対象性は個別確認。英語流暢必須、日本語は加点。"
+    ],
+    "japan_evidence": "東京のJapan Store Techと28卒入社時期を明記。",
+    "entry": {
+      "status": "28卒正社員求人公開",
+      "detail": "2028年4月1日または10月1日入社。選考連絡2026-10-05開始、オファー2026-12～2027-03。",
+      "url": "https://amazon.jobs/en/jobs/10506482/class-of-2028-full-time-applied-scientists-amazon-international-stores-amazon-japan-store-tech"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "今回未確認",
+      "detail": "職務がML/LLM/実験/本番実装まで具体的。日本組織だが求人本文英語。"
+    },
+    "sources": [
+      {
+        "id": "P-AMAZON-AS",
+        "url": "https://amazon.jobs/en/jobs/10506482/class-of-2028-full-time-applied-scientists-amazon-international-stores-amazon-japan-store-tech",
+        "title": "Amazon Japan Store Tech Applied Scientists 28卒 10506482",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "東京28卒正社員。ML/LLM・検索/推薦/因果推論・オンライン実験、プロトタイプから本番実装まで。研究/モデル開発の比重がある。"
+      },
+      {
+        "id": "P-AMAZON-SDE",
+        "url": "https://www.amazon.jobs/en/jobs/10503558/class-of-2028-2029-internship-software-development-engineers-amazon-international-stores",
+        "title": "Amazon International Stores SDE 28/29卒インターン 10503558",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "東京、2027夏8–12週。JP Manga/Search/Stores Tech等の日本開発組織。設計開発運用、AI開発支援、CI/CD・オンコール。正社員オファー保証ではない。"
+      },
+      {
+        "id": "P-AMAZON-TOKYO",
+        "url": "https://www.amazon.jobs/en/location/tokyo-area-japan",
+        "title": "Amazon 東京エリア",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "東京の採用一覧・拠点を確認。個別職務/専攻要件は各求人で判断。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付例 Amazon Consumer 69",
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "アマゾンジャパン",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 69,
+          "reference": 65,
+          "label": "Amazon Consumer",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 68,
+          "reference": 65,
+          "label": "Amazon Japan",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 61.2,
+          "reference": 60.9,
+          "label": "アマゾンジャパン",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "28卒入口と本番化は明確だが、モデル・アルゴリズム研究の比重が本人のAI活用志向と異なる。"
+  },
+  {
+    "id": "I15",
+    "company": "ENEOS",
+    "unit": "研究開発／AI・デジタル・解析技術領域",
+    "role": "データサイエンス・AIによる実操業/サプライチェーン高度化",
+    "track": "AI",
+    "activities": "プラント・物流の問いへAI/最適化を適用し、実システムを作る。",
+    "facts": [
+      {
+        "claim": "研究領域でLLM/Agent、異常検知、独自ツール、配船最適化を説明。",
+        "source_id": "EN1"
+      },
+      {
+        "claim": "PFNと開発した自動運転AIを川崎製油所で使用する。",
+        "source_id": "EN2"
+      }
+    ],
+    "fit_ai": "強い：AI研究を実際の設備・事業成果へ接続する。",
+    "fit_it": "中程度：全社基幹ITより操業/最適化システム寄り。",
+    "recommendation": "実物の制約・計測データを検証し、実践で得た知見をモデルと構想へ戻す点が研究経験と接続する。",
+    "difference": "他社支援ではなく、自社設備と供給網の安全・収益・効率を改善する。",
+    "limitations": "技術研究比重は高い可能性。AIモデル研究そのものを第一志望にしない本人には応用/導入責任の範囲確認が必要。",
+    "japan_evidence": "国内川崎の使用例、日本語技術説明。ENEOSマテリアル別法人例と混同しない。",
+    "entry": {
+      "status": "国内AI研究開発新卒職種確認／28未確認",
+      "detail": "27卒研究開発にAIを明記。27卒IT企画は募集なし。28受付/専門配属未確認。",
+      "url": "https://www.eneos.co.jp/recruit/recruit/info_new.html"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "対象システム・制約・技術構成と実操業適用まで具体的。効果は企業公表で独立検証ではない。"
+    },
+    "sources": [
+      {
+        "id": "EN1",
+        "url": "https://www.eneos.co.jp/rd/research/digital/data-science.html",
+        "title": "ENEOS データサイエンス AIによる予測・最適化",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "LLM/エージェント、配船や配送の最適化、異常検知、独自機械学習支援ツールを説明。"
+      },
+      {
+        "id": "EN2",
+        "url": "https://www.eneos.co.jp/rd/research/digital/ai-plant.html",
+        "title": "ENEOS AIによるプラント自動運転",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "PFN共同開発のAIを川崎製油所原油処理装置で使用。実際の操業への適用。"
+      },
+      {
+        "id": "EN3",
+        "url": "https://www.eneos.co.jp/recruit/recruit/info_new.html",
+        "title": "ENEOS 大学・大学院卒募集要項",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "27卒の研究開発職にAIを含む。27卒IT企画職は募集見送り。28受付は未確認。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付65 ENEOS",
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "ENEOS",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 65,
+          "reference": 65,
+          "label": "ENEOS",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 60,
+          "reference": 65,
+          "label": "ENEOS",
+          "comparison": "below"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 61.0,
+          "reference": 60.9,
+          "label": "ENEOS",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "AI実操業は近いが入口が研究開発中心。IT企画は確認した27卒で募集なし。"
+  },
+  {
+    "id": "I20",
+    "company": "P&Gジャパン",
+    "unit": "IT 情報戦略本部",
+    "role": "データサイエンティスト／データエンジニア",
+    "track": "AI",
+    "activities": "ML解析手法やアルゴリズム、UXの技術を用い、社内部門とイノベーションを作る。",
+    "facts": [
+      {
+        "claim": "公式IT部門はDS/DEをプロダクトマネージャーと別の役割として列挙。",
+        "source_id": "PG1"
+      },
+      {
+        "claim": "MLによる解析手法やアルゴリズム開発を業務として説明。",
+        "source_id": "PG1"
+      }
+    ],
+    "fit_ai": "強い：AI/統計技術とビジネス変革の双方へ接する。",
+    "fit_it": "中程度：データ基盤実装の具体比率は未確認。",
+    "recommendation": "研究の統計・プログラミングを事業価値へつなげられる。プロダクト管理役より技術理解を深める接点がある。",
+    "difference": "自社ブランドの成長・流通・消費者体験へ深く関与する。",
+    "limitations": "DS/DEの小職種別新卒募集ではなくITという入口。生成AI導入・全社改革を主担当できるとは未確認。部門FAQのコーディング非中心も考慮。",
+    "japan_evidence": "日本公式ページの具体職務と新卒IT入口。",
+    "entry": {
+      "status": "28IT入口あり／小職種配属未確認",
+      "detail": "原則1職種のIT採用。冬のIT有無とDS/DE配属は別確認。",
+      "url": "https://www.pgcareers.com/jp/ja/recent-grads"
+    },
+    "tech": {
+      "quantity": 2,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "役割・ML職務は説明するが実装技術詳細は限定。"
+    },
+    "sources": [
+      {
+        "id": "PG1",
+        "url": "https://www.pgcareers.com/jp/ja/informationtechnology-r/",
+        "title": "P&G IT部門 情報戦略本部 職種紹介",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "プロダクトマネージャー、DS/DE、マーケティングテクノロジストの差を説明。コーディングより課題解決・プロセス・リーダーシップを期待。"
+      },
+      {
+        "id": "PG2",
+        "url": "https://www.pgcareers.com/jp/ja/recent-grads",
+        "title": "P&G 2028新卒採用",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "職種別原則1職種、ITの紹介と28本選考導線、冬締切1/7。列挙職種は夏採用予定表記なので冬のIT枠は別確認。"
+      },
+      {
+        "id": "PG3",
+        "url": "https://www.pgcareers.com/jp/ja/recent-grads/faq",
+        "title": "P&G 2028採用案内補助URL",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "直接取得本文は1/7でmainと一致。検索表示の旧1/13は採用しない。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付65 P&G マーケ以外",
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "P&Gジャパン",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 65,
+          "reference": 65,
+          "label": "P&G マーケ以外",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 65,
+          "reference": 65,
+          "label": "P&G Japan",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 62.4,
+          "reference": 60.9,
+          "label": "P&Gジャパン",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "事業データの活用は近いが、DS/DEの専任配属と本人の実装範囲に未確認が多い。P&G ITの職務差の比較として保存。"
+  },
+  {
+    "id": "F12",
+    "company": "日本生命保険",
+    "unit": "IT領域／システム企画・各事業部門IT企画チーム",
+    "role": "総合基幹職IT戦略コース／IT・DX企画開発",
+    "track": "IT",
+    "activities": "保険・資産運用などの事業部門と協働し、全社横断のIT企画・開発を推進する。",
+    "facts": [
+      {
+        "claim": "IT戦略コースはIT領域への初期配属を確約し全社横断の企画・開発に携わると説明。",
+        "source_id": "F-NIP-ROLE"
+      },
+      {
+        "claim": "第二新卒の職務説明は事業部門別のIT企画と、デジタルAI推進室のデータ・AI基盤等を区別。",
+        "source_id": "F-NIP-CAREER"
+      },
+      {
+        "claim": "同社の第二新卒IT求人はシステム開発をベンダーに委託し、本人には上流工程を任せると明記する。",
+        "source_id": "F-NIP-CAREER"
+      }
+    ],
+    "fit_ai": "中〜強。AI基盤・利活用部署の活動は存在するがITコースから専任配属の保証はない。",
+    "fit_it": "中〜強。IT全体企画や要件・UAT・運用改善には合うが、自らの開発実装はベンダー委託との分業を要確認。",
+    "recommendation": "IT経験を蓄積して事業や経営の課題に接続する環境として有望。大規模な保険業務・健康サービスの知識を技術と結ぶ可能性。",
+    "difference": "複数顧客への外部支援から、自社サービスと職員の仕組みを長期間改善する立場へ。",
+    "limitations": "画像では日本生命64でAccenture BC/DC65未満。主推薦へ含めるには別の同一資料比較が必要。本文27採用と28インターンを分離。 システム開発ベンダー委託が明記されており、本人が手を動かす実装を最重視する場合は相対的に弱い。",
+    "japan_evidence": "国内保険会社の日本語職務・部署・育成。",
+    "entry": {
+      "status": "27卒ITコースあり／28インターン導線／28本選考未確認",
+      "detail": "第二新卒求人は仕事内容の根拠としてのみ利用。新卒要件に混ぜない。",
+      "url": "https://www.nissay-saiyo.com/data/recruit/newg_index.html"
+    },
+    "tech": {
+      "quantity": 2,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "企画開発の範囲は明示。AI実装技術そのものの詳細は今回限定。"
+    },
+    "suggested_tier": 3,
+    "rank_label": "画像日本生命64で基準未満。親の別同一表根拠がなければ保留。",
+    "sectors": "金融・商社・不動産",
+    "sources": [
+      {
+        "id": "F-NIP-ROLE",
+        "url": "https://www.nissay-saiyo.com/works/job/course/sogo03.html",
+        "title": "日本生命IT戦略コース",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "IT領域初期配属確約、全社横断企画開発、事業部門・IT子会社を含む育成。"
+      },
+      {
+        "id": "F-NIP-ENTRY",
+        "url": "https://www.nissay-saiyo.com/data/recruit/newg_index.html",
+        "title": "日本生命27新卒要項",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "27年度IT戦略コースと28インターンの導線を区別して掲載。"
+      },
+      {
+        "id": "F-NIP-CAREER",
+        "url": "https://hrmos.co/pages/nissay/jobs/98002",
+        "title": "第二新卒：IT戦略/社内SE/DX推進",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "IT企画・要件定義・UAT・開発管理、AI基盤とAI推進室を説明。一方システム開発はベンダー委託と明記。対象は社会人3〜5年。"
+      }
+    ],
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "日本生命保険",
+      "eligible": false,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 64,
+          "reference": 65,
+          "label": "日本生命 一般",
+          "comparison": "below"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 63,
+          "reference": 65,
+          "label": "日本生命保険",
+          "comparison": "below"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 55.3,
+          "reference": 60.9,
+          "label": "日本生命保険",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上の根拠未充足",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "日本生命のIT職は画像64、別表も今回の同等以上の根拠未充足。高い資産運用部門値は借用しない。"
+  },
+  {
+    "id": "F14",
+    "company": "日本取引所グループ（JPX）",
+    "unit": "ITビジネス部デジタライゼーション",
+    "role": "DSコース／J-LAKE等のデータ・業務プラットフォーム",
+    "track": "IT",
+    "activities": "統合データプラットフォームや業務アプリケーションを企画開発し、取引以外も含む新しい情報サービス・業務効率を作る。",
+    "facts": [
+      {
+        "claim": "若手社員クロストークはITビジネス部でJ-LAKEという統合データプラットフォームに関わる仕事を紹介。",
+        "source_id": "F-JPX-PEOPLE"
+      },
+      {
+        "claim": "公式人材方針は基幹/情報系開発運用と業務・IT双方に精通する人材の育成を説明。",
+        "source_id": "F-JPX-HR"
+      }
+    ],
+    "fit_ai": "中。データの活用基盤はAIと接続し得るが、当該役割でのAI担当は未確認。",
+    "fit_it": "強い。課題を仕組みに落とすことと、運用で得た知見を改善へ戻す活動に近い。",
+    "recommendation": "F13の取引システムの安定稼働より、新たなデータビジネスや横断業務基盤へ関心がある場合に合う。ITの構想と実装で価値を生むという志向を生かせる。",
+    "difference": "取引所の自社プラットフォームの成長・運用に継続的に関わる。コンサルの外部助言とは成果の持ち方が違う。",
+    "limitations": "DSコースは同じ入口でありF13との別応募枠とは主張しない。デジタライゼーション配属確約・AI技術深度は未確認。",
+    "japan_evidence": "国内の実名部門・データ基盤の社員事例。",
+    "entry": {
+      "status": "新卒DS共通入口／部門配属は未保証",
+      "detail": "F13と同一コース内で異なる活動を比較する単位。",
+      "url": "https://www.jpx-recruit.jp/recruit/requirements/"
+    },
+    "tech": {
+      "quantity": 2,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "具体製品・部署の説明あり、技術設計の詳細は限定。"
+    },
+    "suggested_tier": 3,
+    "rank_label": "画像JPX69。",
+    "sectors": "金融・商社・不動産",
+    "sources": [
+      {
+        "id": "F-JPX-ENTRY",
+        "url": "https://www.jpx-recruit.jp/recruit/requirements/",
+        "title": "JPX募集要項",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "DSはデジタルソリューション、IT領域特定育成。28MyPageがあるが要項の年度・当該回は別。"
+      },
+      {
+        "id": "F-JPX-PEOPLE",
+        "url": "https://www.jpx-recruit.jp/career/crosstalk03/",
+        "title": "DSコース若手社員クロストーク",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "ITビジネス/開発部署でのアプリ・デリバティブシステム、J-LAKEを紹介。生命科学・脳生命統御科学専攻修了者も掲載。"
+      },
+      {
+        "id": "F-JPX-HR",
+        "url": "https://www.jpx.co.jp/corporate/sustainability/jpx-esg/employee/index.html",
+        "title": "JPX社員の活躍に向けて",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "基幹/情報系開発運用を対象とするDSコース、業務とITをつなぐ人材育成を説明。"
+      }
+    ],
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "日本取引所グループ（JPX）",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 69,
+          "reference": 65,
+          "label": "JPX",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 70,
+          "reference": 65,
+          "label": "日本取引所グループ",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 62.1,
+          "reference": 60.9,
+          "label": "日本取引所グループ",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "JPXデジタライゼーションは有力補足。同じDS入口の取引所開発を主表に採用し、活動差を履歴へ保存。"
+  },
+  {
+    "id": "F15",
+    "company": "三井不動産",
+    "unit": "DX本部／DX四部等（ロール紹介時点）",
+    "role": "DXコンサルタント／自社AI業務改革",
+    "track": "AI",
+    "activities": "現場の課題整理、AI等を使う施策の構想・PoC、実行、改善、業務定着を推進する。",
+    "facts": [
+      {
+        "claim": "経験者向け募集はAI業務ソリューションのデザイン、仮説検証、現場定着を職務として明示。",
+        "source_id": "F-MF-JOB"
+      },
+      {
+        "claim": "2025/12の公式資料では部門別カスタムGPTと内製AI環境の独自製品の開発運用が進められている。",
+        "source_id": "F-MF-AI"
+      }
+    ],
+    "fit_ai": "非常に強い活動適合。AIの可能性を業務の実装と利用定着まで結ぶ。",
+    "fit_it": "強い。ただし実装・運用への関与は案件次第であると募集自体に留保。",
+    "recommendation": "不動産・街づくりという現実の場とAIを結び、複数事業部門の知識を使う点が魅力。AIの構想を中心に実践へ接続する活動が明文化されている。",
+    "difference": "職種名はコンサルだが事業会社内部での改革。自社の現場・資産・顧客体験を長く改善する。",
+    "limitations": "当該職種は経験2年以上等を求めるキャリア採用。28新卒から直接入れるとは未確認。会社の新卒総合職を当該技術職確約に読み替えない。",
+    "japan_evidence": "国内の日本語職務・部門別業務例・全社AI運用。",
+    "entry": {
+      "status": "職務は経験者向け／新卒総合職からの接続未確認",
+      "detail": "今回確認の総合職要項は27卒。将来の到達候補として別表示が必要。",
+      "url": "https://www.dx-recruit.mitsuifudosan.co.jp/careers/description/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "内製製品・基盤・業務例は具体的、モデル設計検証は限定。"
+    },
+    "suggested_tier": 3,
+    "rank_label": "画像三井不動産73。",
+    "sectors": "金融・商社・不動産",
+    "sources": [
+      {
+        "id": "F-MF-ROLE",
+        "url": "https://www.dx-recruit.mitsuifudosan.co.jp/careers/roles/",
+        "title": "三井不動産：ロールと役割",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "DXコンサル、社内基幹系システムPM、顧客系PM、PdMを明確に分けて説明。"
+      },
+      {
+        "id": "F-MF-JOB",
+        "url": "https://www.dx-recruit.mitsuifudosan.co.jp/careers/description/",
+        "title": "三井不動産：ITエキスパート職募集要項",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "DXコンサルはAI業務構想・PoC・定着。システム開発系には募集休止表示もある。経験者要件。"
+      },
+      {
+        "id": "F-MF-AI",
+        "url": "https://www.mitsuifudosan.co.jp/corporate/news/2025/1223/download/20251223.pdf",
+        "title": "独自AI開発と全社AI推進リーダー",
+        "published": "2025-12-23",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "内製AI環境のプロダクト運用、部門別カスタムGPT、AIリーダーを説明。2025年末時点の数と将来目標は別。"
+      },
+      {
+        "id": "F-MF-NEWGRAD",
+        "url": "https://recruit.mitsuifudosan.co.jp/shinsotsu/recruit/requirements/",
+        "title": "三井不動産27新卒募集要項",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "本体総合職等の27年度要項。ITエキスパートの直接新卒採用とは異なる。"
+      }
+    ],
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "三井不動産",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 73,
+          "reference": 65,
+          "label": "三井不動産",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 67,
+          "reference": 65,
+          "label": "三井不動産",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 61.3,
+          "reference": 60.9,
+          "label": "三井不動産",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "自社AI業務改革は近いが経験者要件2年以上。新卒専用の技術配属経路が未確認。"
+  },
+  {
+    "id": "F16",
+    "company": "三井不動産",
+    "unit": "DX本部／DX三部等",
+    "role": "システムPM（業務基幹系）",
+    "track": "IT",
+    "activities": "事業・スタッフ部門の業務システムを企画開発・改修し、社内外の関係者を結びプロジェクトを実行する。",
+    "facts": [
+      {
+        "claim": "公式ロール紹介は社内向けのシステムPMを、顧客系PM・PdMと別に説明。",
+        "source_id": "F-MF-ROLE"
+      },
+      {
+        "claim": "DX担当役員はシステムの戦略的刷新とインフラ・セキュリティ強化をDX戦略の基盤として説明。",
+        "source_id": "F-MF-LEADER"
+      }
+    ],
+    "fit_ai": "中。AIを組み込む可能性はあるがこの役割の専任性は未確認。",
+    "fit_it": "強い。経営・業務を実システムへ落とすIT側の志向に合う。",
+    "recommendation": "コンサル以外で、自社事業の業務課題からITの実現まで担う具体的なPM職。長期運用を持ちながら業務理解を深める環境。",
+    "difference": "自社事業のIT投資と改善に責任を持つ。外部パートナーへの発注・PMの比重が大きい場合、自らコードを書くSIの役割と異なる。",
+    "limitations": "ITエキスパートはキャリア採用。該当募集は休止表示もあり、現在応募可能としない。総合職新卒からの接続・実装参加を別確認。",
+    "japan_evidence": "日本語ロールと国内事業のIT刷新方針。",
+    "entry": {
+      "status": "経験者職務／現在募集休止表示あり／新卒接続未確認",
+      "detail": "募集一覧でロール紹介と募集中表示を区別する。",
+      "url": "https://www.dx-recruit.mitsuifudosan.co.jp/careers/description/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "複数職種と社員記事入口・IT戦略あり。本人の手を動かす範囲は限定公開。"
+    },
+    "suggested_tier": 3,
+    "rank_label": "画像三井不動産73。",
+    "sectors": "金融・商社・不動産",
+    "sources": [
+      {
+        "id": "F-MF-ROLE",
+        "url": "https://www.dx-recruit.mitsuifudosan.co.jp/careers/roles/",
+        "title": "三井不動産：ロールと役割",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "DXコンサル、社内基幹系システムPM、顧客系PM、PdMを明確に分けて説明。"
+      },
+      {
+        "id": "F-MF-JOB",
+        "url": "https://www.dx-recruit.mitsuifudosan.co.jp/careers/description/",
+        "title": "三井不動産：ITエキスパート職募集要項",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "DXコンサルはAI業務構想・PoC・定着。システム開発系には募集休止表示もある。経験者要件。"
+      },
+      {
+        "id": "F-MF-LEADER",
+        "url": "https://www.mitsuifudosan.co.jp/corporate/ir/library/integratedreport/ir2025/dx/",
+        "title": "三井不動産DX戦略",
+        "published": "2025",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "DX担当役員がリアルとデジタルの事業変革と人材・システム刷新を説明。"
+      },
+      {
+        "id": "F-MF-NEWGRAD",
+        "url": "https://recruit.mitsuifudosan.co.jp/shinsotsu/recruit/requirements/",
+        "title": "三井不動産27新卒募集要項",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "本体総合職等の27年度要項。ITエキスパートの直接新卒採用とは異なる。"
+      }
+    ],
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "三井不動産",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 73,
+          "reference": 65,
+          "label": "三井不動産",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 67,
+          "reference": 65,
+          "label": "三井不動産",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 61.3,
+          "reference": 60.9,
+          "label": "三井不動産",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "経験者職務で募集休止表示。現在応募可能な新卒専門職ではない。"
+  },
+  {
+    "id": "F17",
+    "company": "三菱地所",
+    "unit": "DX推進二部／SoRアプリケーションチーム（ページ時点）",
+    "role": "社内業務・基幹システムとAI活用基盤の企画開発",
+    "track": "IT",
+    "activities": "会計・人事・契約管理などの基幹システム、SaaS・AI基盤の企画導入開発運用と現場定着。",
+    "facts": [
+      {
+        "claim": "公式チーム説明はSoRチームに業務基幹システムの企画から運用保守、AI活用基盤導入を含める。",
+        "source_id": "F-MEC-TEAM"
+      },
+      {
+        "claim": "専任職の職種説明は実務経験を求め、総合職新卒と別の採用入口を示す。",
+        "source_id": "F-MEC-ROLE"
+      }
+    ],
+    "fit_ai": "中〜強。AI基盤が職務に明記されるがAI業務変革専任かは未確認。",
+    "fit_it": "強い。自社の課題をシステムへ落とし、導入後も改善する仕事。",
+    "recommendation": "IT導入から運用まで知りたい志向に対し活動範囲が明瞭。街や不動産の多様な事業を支える横断システムの立場。",
+    "difference": "外部企業向けの受託から、不動産グループの自社業務・情報を持つITオーナーへ。",
+    "limitations": "専任職は経験者向け。28新卒総合職導線は存在するが、当該チームへの専門配属は未確認。所属・役割は掲載時点。",
+    "japan_evidence": "日本語チーム説明と実際の基幹業務を確認。",
+    "entry": {
+      "status": "専任職は経験者／28新卒総合職との接続未確認",
+      "detail": "直接28新卒応募可能な専門職としては推さず、活動適合を示す到達候補。",
+      "url": "https://career.mec.co.jp/dx/recruit/application.html"
+    },
+    "tech": {
+      "quantity": 2,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "AI基盤・SoR・工程・利用技術は具体、個別モデルの検証は未掲載。"
+    },
+    "suggested_tier": 3,
+    "rank_label": "画像三菱地所72。",
+    "sectors": "金融・商社・不動産",
+    "sources": [
+      {
+        "id": "F-MEC-TEAM",
+        "url": "https://career.mec.co.jp/dx/job/team01.html",
+        "title": "三菱地所：新規デジタル変革・既存事業強化",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "SoR、BPR、UX、データアナリティクス等のチームを区別し、AI活用基盤も記載。"
+      },
+      {
+        "id": "F-MEC-ROLE",
+        "url": "https://career.mec.co.jp/dx/occupation/index.html",
+        "title": "三菱地所：専任職の職種",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "SoEアプリ企画PM/PL、SoR、データサイエンティスト等を区別。職務には実務経験要件。"
+      },
+      {
+        "id": "F-MEC-ENTRY",
+        "url": "https://career.mec.co.jp/dx/recruit/application.html",
+        "title": "三菱地所：専任職デジタルIT募集要項",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "専任職採用の入口。総合職新卒とは別。"
+      },
+      {
+        "id": "F-MEC-NEWGRAD",
+        "url": "https://fresh.mec.co.jp/",
+        "title": "三菱地所新卒採用",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "一般/グローバル28新卒導線。専任IT職への新卒配属保証ではない。"
+      }
+    ],
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "三菱地所",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 72,
+          "reference": 65,
+          "label": "三菱地所",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 67,
+          "reference": 65,
+          "label": "三菱地所",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 64.1,
+          "reference": 60.9,
+          "label": "三菱地所",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "経験者専門IT職。28総合職を当該技術職の配属保証へできない。"
+  },
+  {
+    "id": "F18",
+    "company": "三菱地所",
+    "unit": "デジタル・IT／SoEアプリケーション領域",
+    "role": "SoEアプリケーション開発（企画・PM/PL）",
+    "track": "IT",
+    "activities": "丸の内・みなとみらいのポイントアプリ等の企画開発、共通機能・マイクロサービスと外部企業の協働管理。",
+    "facts": [
+      {
+        "claim": "公式職種はSoEの企画・開発、共通機能、マイクロサービス、PM、関連会社との協働を明記。",
+        "source_id": "F-MEC-ROLE"
+      },
+      {
+        "claim": "チーム説明はアプリ・UX・協業の専門性を合わせて生活者と街のデジタル体験を作る構成。",
+        "source_id": "F-MEC-TEAM"
+      }
+    ],
+    "fit_ai": "限定〜中。AI導入の中心職務とは確認できない。",
+    "fit_it": "強い。利用者課題をデジタル製品として実現し、継続改善するIT活動。",
+    "recommendation": "F17の社内基幹ITより、生活者が使うサービスと街の価値を作りたい場合に適する。社会とのつながりが利用者体験として見えやすい。",
+    "difference": "IT導入支援でなく自社の継続プロダクト企画開発。複数業界を回るより街のデータ・顧客関係が蓄積。",
+    "limitations": "現行の専門職は実務経験要件。新卒総合職でこのロールを選べる保証はない。技術実装をどこまで本人が担うかは確認。",
+    "japan_evidence": "国内の具体アプリと日本語職務。",
+    "entry": {
+      "status": "経験者専門職／28総合職との接続未確認",
+      "detail": "F17と同じ会社でも別の活動を比較し、別新卒枠とは主張しない。",
+      "url": "https://career.mec.co.jp/dx/recruit/application.html"
+    },
+    "tech": {
+      "quantity": 2,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "技術構成と具体サービスの説明あり。"
+    },
+    "suggested_tier": 3,
+    "rank_label": "画像三菱地所72。",
+    "sectors": "金融・商社・不動産",
+    "sources": [
+      {
+        "id": "F-MEC-ROLE",
+        "url": "https://career.mec.co.jp/dx/occupation/index.html",
+        "title": "三菱地所：専任職の職種",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "SoEアプリ企画PM/PL、SoR、データサイエンティスト等を区別。職務には実務経験要件。"
+      },
+      {
+        "id": "F-MEC-TEAM",
+        "url": "https://career.mec.co.jp/dx/job/team01.html",
+        "title": "三菱地所：新規デジタル変革・既存事業強化",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "SoR、BPR、UX、データアナリティクス等のチームを区別し、AI活用基盤も記載。"
+      },
+      {
+        "id": "F-MEC-ENTRY",
+        "url": "https://career.mec.co.jp/dx/recruit/application.html",
+        "title": "三菱地所：専任職デジタルIT募集要項",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "専任職採用の入口。総合職新卒とは別。"
+      },
+      {
+        "id": "F-MEC-NEWGRAD",
+        "url": "https://fresh.mec.co.jp/",
+        "title": "三菱地所新卒採用",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "一般/グローバル28新卒導線。専任IT職への新卒配属保証ではない。"
+      }
+    ],
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "三菱地所",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 72,
+          "reference": 65,
+          "label": "三菱地所",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 67,
+          "reference": 65,
+          "label": "三菱地所",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 64.1,
+          "reference": 60.9,
+          "label": "三菱地所",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "経験者専門職。SoEアプリとSoRの活動差はあるが新卒接続未確認。"
+  },
+  {
+    "id": "F19",
+    "company": "日本銀行",
+    "unit": "システム情報局",
+    "role": "システム企画・開発／日銀ネット等の高度化",
+    "track": "IT",
+    "activities": "政策・業務の要望を踏まえる技術選定・システム構成、設計製造テスト、運行管理。",
+    "facts": [
+      {
+        "claim": "公式業務説明は日銀ネットや経営システムを対象とし、企画部門からの要望を技術・構成に落とし設計製造テストまで協働すると説明。",
+        "source_id": "F-BOJ-ROLE"
+      },
+      {
+        "claim": "2028年度は総合/特定コースへ再編予定で、特定に統計・情報技術分野を記載する。",
+        "source_id": "F-BOJ-COURSE"
+      }
+    ],
+    "fit_ai": "限定〜中。AI技術導入の専任職という根拠は今回ない。",
+    "fit_it": "強い。社会的に重要なインフラを実装運用する実務を重視する方向。",
+    "recommendation": "技術と業務を理解して公共性の高い仕組みを動かす、IT側の社会インパクト志向に合う候補。",
+    "difference": "顧客企業支援より、中央銀行の公共インフラ・政策業務の当事者。事業収益より使命・安定性の重みが大きい。",
+    "limitations": "27年度のSE旧コースを28年度の採用区分として流用しない。28でシステム情報局への専門配属がどう扱われるか未確認。",
+    "japan_evidence": "日本語公式の職務と新制度説明。",
+    "entry": {
+      "status": "28年度制度再編予定／職務と新卒配属の接続要確認",
+      "detail": "27夏募集は終了時点の旧制度資料。28新制度の詳細で再確認。",
+      "url": "https://www.boj.or.jp/about/recruit/fresh/information/course.htm"
+    },
+    "tech": {
+      "quantity": 2,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "具体インフラ、開発工程、技術選定方針は明示。"
+    },
+    "suggested_tier": 3,
+    "rank_label": "画像日本銀行70。",
+    "sectors": "金融・商社・不動産",
+    "sources": [
+      {
+        "id": "F-BOJ-ROLE",
+        "url": "https://www.boj.or.jp/about/recruit/fresh/outline/sub_system.htm",
+        "title": "日本銀行システム企画・開発",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "システム情報局が日銀ネット、政策/組織業務の開発・運行。技術選定と構成・設計製造テストを説明。"
+      },
+      {
+        "id": "F-BOJ-COURSE",
+        "url": "https://www.boj.or.jp/about/recruit/fresh/information/course.htm",
+        "title": "日本銀行のコース制度とキャリア",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "2028年度から総合/特定の2コースへ再編計画。特定コースに統計・情報技術を記載。"
+      },
+      {
+        "id": "F-BOJ-ENTRY",
+        "url": "https://www.boj.or.jp/about/recruit/fresh/information/point.htm",
+        "title": "日本銀行27年度夏募集",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "旧制度SE募集と2028年制度移行の注意を掲載。27夏回を28受付としない。"
+      }
+    ],
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "日本銀行",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 70,
+          "reference": 65,
+          "label": "日本銀行",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 74,
+          "reference": 65,
+          "label": "日本銀行",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 59.1,
+          "reference": 60.9,
+          "label": "日本銀行",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "システム業務は合うが28採用制度再編予定。27旧SEコースを28へ流用できない。"
+  },
+  {
+    "id": "F22",
+    "company": "Morgan Stanley",
+    "unit": "Technology／Infrastructure Development & Support（東京）",
+    "role": "クラウド・プラットフォーム／基盤エンジニアリング",
+    "track": "IT",
+    "activities": "OS/DB最適化、低遅延ネットワーク、コンテナ・ランタイム、社内共通API、監視を設計構築運用する。",
+    "facts": [
+      {
+        "claim": "日本語部門紹介はInfrastructureのOS/DB・ネットワーク・コンテナ・APIを列挙しCloud/Kubernetes等を利用すると説明。",
+        "source_id": "F-MS-ROLE"
+      },
+      {
+        "claim": "東京の実務インターン例にはクラウド化、ITインフラの自動化・最適化がある。",
+        "source_id": "F-MS-ENTRY"
+      }
+    ],
+    "fit_ai": "中。AI実装を支える基盤の知識には近いが、AI業務変革を担当するとは限らない。",
+    "fit_it": "非常に強い。システム全体を理解し、実装運用からアーキテクチャを考えたい志向に合う。",
+    "recommendation": "F21と同じ入口でも活動はアプリから横断基盤へ変わる。個別画面・アプリより、全体構造と性能・信頼性に興味がある場合はこちらを推す。",
+    "difference": "社内プラットフォームを継続運営する技術側。コンサルの戦略提言より技術構成・信頼性の判断が中心。",
+    "limitations": "28夏回は終了。Technology内の希望チーム配属の保証はない。構想の範囲は事業戦略というより技術アーキテクチャ。",
+    "japan_evidence": "日本語の東京部門仕事内容と国内学生向け実務例。",
+    "entry": {
+      "status": "F21と共通の新卒Technology制度／基盤配属未保証",
+      "detail": "別の新卒募集枠として件数水増しせず、活動の異なる比較対象として区別。",
+      "url": "https://www.morganstanley.co.jp/ja/people/students-graduates/events-programs/2026-technology-summer-analyst-program"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "技術構成・運用とチームの役割が具体的。"
+    },
+    "suggested_tier": 2,
+    "rank_label": "画像Morgan Stanley75。",
+    "sectors": "金融・商社・不動産",
+    "sources": [
+      {
+        "id": "F-MS-ROLE",
+        "url": "https://www.morganstanley.co.jp/ja/people/students-graduates/resources/business-areas/technology",
+        "title": "MS日本情報技術",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "ApplicationとInfrastructureの開発運用、言語、クラウド・コンテナ・API等を明示。"
+      },
+      {
+        "id": "F-MS-ENTRY",
+        "url": "https://www.morganstanley.co.jp/ja/people/students-graduates/events-programs/2026-technology-summer-analyst-program",
+        "title": "MS東京Technology夏インターン",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "2027/9〜2028/7卒国内大学・院対象、東京実務10週。2026/5/7締切済み。"
+      },
+      {
+        "id": "F-MS-LEADER",
+        "url": "https://www.morganstanley.co.jp/ja/profiles/s-hirai-managing-director-technology",
+        "title": "MS日本CIO Hirai社員記事",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "新卒→運用・導入・統合→アジア責任者→CIOの経験と、点を結び全体像を作る仕事。"
+      }
+    ],
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "Morgan Stanley",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 75,
+          "reference": 65,
+          "label": "Morgan Stanley",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 72,
+          "reference": 65,
+          "label": "モルガン・スタンレー",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "基盤職は有力だがF21と採用入口共通。仕事内容の差と配属留保を追加比較へ保存。"
+  },
+  {
+    "id": "F23",
+    "company": "JPMorganChase",
+    "unit": "Global Technology／Rates Live Risk & PnL（東京の職務例）",
+    "role": "Software Engineer／金融アプリケーション開発・運用",
+    "track": "IT",
+    "activities": "金融業務の要求をPythonの低遅延・高可用なデータ処理・計算・リスク系へ落とし、開発と本番運用を持つ。",
+    "facts": [
+      {
+        "claim": "東京Lead求人の検索本文には、トレーダー等と連携するPythonアプリの構築運用、データ取込・計算・本番責任がある。直取得は空。",
+        "source_id": "F-JPM-ROLE"
+      },
+      {
+        "claim": "global新卒SEプログラムは設計・構築・テスト・改善と本番成果、AI補助開発、2年育成を説明。日本実施はこの頁では未確認。",
+        "source_id": "F-JPM-PROG"
+      }
+    ],
+    "fit_ai": "中。globalプログラムのAI組込み例を東京で担当する保証はない。",
+    "fit_it": "強い。課題を実装し、本番運用から改善する活動が一致。",
+    "recommendation": "仕事内容の適合は高い長期候補。日本での新卒入口が具体的なGS/MSより優先を下げ、応募候補と到達候補を分ける。",
+    "difference": "金融サービスの内製技術職。複数業界の変革提案より、特定の金融業務と性能・安全性に深く関わる。",
+    "limitations": "確認東京職はLead経験者向け。Japan新卒Software Engineer Programは今回未確認。globalSEPを日本の応募入口として記載しない。",
+    "japan_evidence": "東京の具体的な経験者職務あり。技術紹介・新卒プログラムは英語中心。",
+    "entry": {
+      "status": "東京は経験者職務確認／日本28新卒SE入口未確認",
+      "detail": "日本の別28求人の存在をSEプログラムの募集に読み替えない。",
+      "url": "https://www.jpmorganchase.com/careers/explore-opportunities/programs/software-engineer-fulltime"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "今回未確認",
+      "detail": "globalの技術職務は深い。国内証拠は検索本文で限定。"
+    },
+    "suggested_tier": 3,
+    "rank_label": "画像JPMorgan75。",
+    "sectors": "金融・商社・不動産",
+    "sources": [
+      {
+        "id": "F-JPM-ROLE",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787857",
+        "title": "JPM東京Rates Live Risk Lead Software Engineer",
+        "published": "2026-09-07",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "東京でPythonの低遅延高可用性のリスク・PnL系を開発運用する経験者求人。本文直取得不可、検索本文。"
+      },
+      {
+        "id": "F-JPM-PROG",
+        "url": "https://www.jpmorganchase.com/careers/explore-opportunities/programs/software-engineer-fulltime",
+        "title": "JPM Software Engineer Program",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "global新卒SEは設計構築テスト改善、AI補助開発、2年育成。日本採用・配属保証とは別。"
+      },
+      {
+        "id": "F-JPM-SEARCH",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?keyword=2028",
+        "title": "JPM28年求人検索",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "東京28の別職種はあるが、この検索ではJapan SEPを確認できず。"
+      }
+    ],
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "JPMorganChase",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 75,
+          "reference": 65,
+          "label": "JP Morgan",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 71,
+          "reference": 65,
+          "label": "JPモルガン証券",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "東京の職務は経験者。グローバルSE新卒制度を国内28へ転用できない。"
+  },
+  {
+    "id": "FB01",
+    "company": "みずほフィナンシャルグループ",
+    "unit": "デジタル戦略部／AIトランスフォーメーション",
+    "role": "AIエンジニア／AIプロダクトマネージャー（経験者の職務例）",
+    "track": "AI",
+    "activities": "業務課題起点のAIエージェント・プロダクト開発、共通基盤、業務変革。",
+    "facts": [
+      {
+        "claim": "公式はAIエンジニアが企画開発から現場実装・高度化を行うと説明。",
+        "source_id": "F-MIZ-AI"
+      },
+      {
+        "claim": "CDTOはAIを中心に業務プロセスをEnd to Endで変える方針を説明。",
+        "source_id": "F-MIZ-AI"
+      }
+    ],
+    "recommendation": "活動適合は非常に高いが、今回の唯一の制約である偏差値比較を満たした根拠が不足し、主推薦には採用しない。",
+    "difference": "社内の業務・AI製品を継続的に持つ当事者。",
+    "limitations": "画像ではみずほIT63、一般61。GM/IBD/GCF等の高い数値をAI/ITに移植しない。実務職務はキャリア向け、28新卒接続未確認。",
+    "rank_label": "制約ゲート未達・保留",
+    "entry": {
+      "status": "27新卒制度あり／28AI専門入口未確認",
+      "detail": "当該AI職務はキャリア採用。",
+      "url": "https://www.mizuho-fg.co.jp/dx/recruit/index.html"
+    },
+    "sources": [
+      {
+        "id": "F-MIZ-AI",
+        "url": "https://www.mizuho-fg.co.jp/dx/recruit/index.html",
+        "title": "MIZUHO DX 採用情報",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "FG AIエンジニア、PM、AIテックリード、クラウド等を明確に区別。日本語の内製AI・共通基盤・全社業務変革。"
+      },
+      {
+        "id": "F-MIZ-IT",
+        "url": "https://www.mizuho-fg.co.jp/saiyou/job/it/index.html",
+        "title": "みずほIT職務紹介",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "課題ヒアリングからシステム企画設計構築運用、半年の育成、事業戦略への関与を説明。"
+      },
+      {
+        "id": "F-MIZ-NEWGRAD",
+        "url": "https://www.mizuho-fg.co.jp/saiyou/group/recruit/course/index.html",
+        "title": "みずほ27年度新卒コース",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "当該本文は27年度。旧MHRTとの2026/4合併注記あり。新卒入口とキャリア職務を混ぜない。"
+      }
+    ],
+    "fit_ai": "活動は近いが、偏差値ゲート未充足。",
+    "fit_it": "職務とゲートを別評価。",
+    "japan_evidence": "日本語公式職務。",
+    "tech": {
+      "quantity": null,
+      "quality": null,
+      "japanese": "あり",
+      "detail": "推薦ゲート未充足のため主表の評価から分離。"
+    },
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "みずほフィナンシャルグループ",
+      "eligible": false,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 63,
+          "reference": 65,
+          "label": "みずほFG ITシステム",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上の根拠未充足",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "活動は適合するが、就職偏差値の同等以上の根拠が不足。特殊部門の高い値は転用しない。"
+  },
+  {
+    "id": "FB02",
+    "company": "みずほ銀行",
+    "unit": "IT領域／システムエンジニア",
+    "role": "ITシステム企画・設計・開発・運用",
+    "track": "IT",
+    "activities": "銀行グループのシステムを課題抽出から企画提案・設計・構築・保守運用まで扱う。",
+    "facts": [
+      {
+        "claim": "公式はSEが勘定系・チャネル・決済等のシステムと企画管理を担うと説明。",
+        "source_id": "F-MIZ-IT"
+      },
+      {
+        "claim": "新人研修OJT後もITスペシャリスト・PM等を志向に応じて育てる。",
+        "source_id": "F-MIZ-IT"
+      }
+    ],
+    "recommendation": "IT側の適合は高いが、同じ画像のIT63はAccenture BC/DC65を下回る。別比較資料の根拠なしでは主推薦に入れない。",
+    "difference": "自社の金融サービス基盤を所有運用する立場。",
+    "limitations": "合併前MHRTと銀行本体を最新組織で区別。会社全体や特殊職の高評価を当該IT職へ転用しない。",
+    "rank_label": "制約ゲート未達・保留",
+    "entry": {
+      "status": "新卒制度あり／28現行要項未確認",
+      "detail": "確認本文は27年度。",
+      "url": "https://www.mizuho-fg.co.jp/saiyou/group/recruit/course/index.html"
+    },
+    "sources": [
+      {
+        "id": "F-MIZ-AI",
+        "url": "https://www.mizuho-fg.co.jp/dx/recruit/index.html",
+        "title": "MIZUHO DX 採用情報",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "FG AIエンジニア、PM、AIテックリード、クラウド等を明確に区別。日本語の内製AI・共通基盤・全社業務変革。"
+      },
+      {
+        "id": "F-MIZ-IT",
+        "url": "https://www.mizuho-fg.co.jp/saiyou/job/it/index.html",
+        "title": "みずほIT職務紹介",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "課題ヒアリングからシステム企画設計構築運用、半年の育成、事業戦略への関与を説明。"
+      },
+      {
+        "id": "F-MIZ-NEWGRAD",
+        "url": "https://www.mizuho-fg.co.jp/saiyou/group/recruit/course/index.html",
+        "title": "みずほ27年度新卒コース",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "当該本文は27年度。旧MHRTとの2026/4合併注記あり。新卒入口とキャリア職務を混ぜない。"
+      }
+    ],
+    "fit_ai": "活動は近いが、偏差値ゲート未充足。",
+    "fit_it": "職務とゲートを別評価。",
+    "japan_evidence": "日本語公式職務。",
+    "tech": {
+      "quantity": null,
+      "quality": null,
+      "japanese": "あり",
+      "detail": "推薦ゲート未充足のため主表の評価から分離。"
+    },
+    "checked": "2026-11-30",
+    "ranking": {
+      "company": "みずほ銀行",
+      "eligible": false,
+      "comparisons": [
+        {
+          "source_id": "RANK-T",
+          "value": 64,
+          "reference": 65,
+          "label": "みずほ銀行",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上の根拠未充足",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+    },
+    "reserve_reason": "活動は適合するが、就職偏差値の同等以上の根拠が不足。特殊部門の高い値は転用しない。"
+  }
+]

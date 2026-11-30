@@ -1,0 +1,120 @@
+[
+  {
+    "id": "FB01",
+    "company": "みずほフィナンシャルグループ",
+    "unit": "デジタル戦略部／AIトランスフォーメーション",
+    "role": "AIエンジニア／AIプロダクトマネージャー（経験者の職務例）",
+    "track": "AI",
+    "activities": "業務課題起点のAIエージェント・プロダクト開発、共通基盤、業務変革。",
+    "facts": [
+      {
+        "claim": "公式はAIエンジニアが企画開発から現場実装・高度化を行うと説明。",
+        "source_id": "F-MIZ-AI"
+      },
+      {
+        "claim": "CDTOはAIを中心に業務プロセスをEnd to Endで変える方針を説明。",
+        "source_id": "F-MIZ-AI"
+      }
+    ],
+    "recommendation": "活動適合は非常に高いが、今回の唯一の制約である偏差値比較を満たした根拠が不足し、主推薦には採用しない。",
+    "difference": "社内の業務・AI製品を継続的に持つ当事者。",
+    "limitations": "画像ではみずほIT63、一般61。GM/IBD/GCF等の高い数値をAI/ITに移植しない。実務職務はキャリア向け、28新卒接続未確認。",
+    "rank_label": "制約ゲート未達・保留",
+    "entry": {
+      "status": "27新卒制度あり／28AI専門入口未確認",
+      "detail": "当該AI職務はキャリア採用。",
+      "url": "https://www.mizuho-fg.co.jp/dx/recruit/index.html"
+    },
+    "sources": [
+      {
+        "id": "F-MIZ-AI",
+        "url": "https://www.mizuho-fg.co.jp/dx/recruit/index.html",
+        "title": "MIZUHO DX 採用情報",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "FG AIエンジニア、PM、AIテックリード、クラウド等を明確に区別。日本語の内製AI・共通基盤・全社業務変革。"
+      },
+      {
+        "id": "F-MIZ-IT",
+        "url": "https://www.mizuho-fg.co.jp/saiyou/job/it/index.html",
+        "title": "みずほIT職務紹介",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "課題ヒアリングからシステム企画設計構築運用、半年の育成、事業戦略への関与を説明。"
+      },
+      {
+        "id": "F-MIZ-NEWGRAD",
+        "url": "https://www.mizuho-fg.co.jp/saiyou/group/recruit/course/index.html",
+        "title": "みずほ27年度新卒コース",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "当該本文は27年度。旧MHRTとの2026/4合併注記あり。新卒入口とキャリア職務を混ぜない。"
+      }
+    ]
+  },
+  {
+    "id": "FB02",
+    "company": "みずほ銀行",
+    "unit": "IT領域／システムエンジニア",
+    "role": "ITシステム企画・設計・開発・運用",
+    "track": "IT",
+    "activities": "銀行グループのシステムを課題抽出から企画提案・設計・構築・保守運用まで扱う。",
+    "facts": [
+      {
+        "claim": "公式はSEが勘定系・チャネル・決済等のシステムと企画管理を担うと説明。",
+        "source_id": "F-MIZ-IT"
+      },
+      {
+        "claim": "新人研修OJT後もITスペシャリスト・PM等を志向に応じて育てる。",
+        "source_id": "F-MIZ-IT"
+      }
+    ],
+    "recommendation": "IT側の適合は高いが、同じ画像のIT63はAccenture BC/DC65を下回る。別比較資料の根拠なしでは主推薦に入れない。",
+    "difference": "自社の金融サービス基盤を所有運用する立場。",
+    "limitations": "合併前MHRTと銀行本体を最新組織で区別。会社全体や特殊職の高評価を当該IT職へ転用しない。",
+    "rank_label": "制約ゲート未達・保留",
+    "entry": {
+      "status": "新卒制度あり／28現行要項未確認",
+      "detail": "確認本文は27年度。",
+      "url": "https://www.mizuho-fg.co.jp/saiyou/group/recruit/course/index.html"
+    },
+    "sources": [
+      {
+        "id": "F-MIZ-AI",
+        "url": "https://www.mizuho-fg.co.jp/dx/recruit/index.html",
+        "title": "MIZUHO DX 採用情報",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "FG AIエンジニア、PM、AIテックリード、クラウド等を明確に区別。日本語の内製AI・共通基盤・全社業務変革。"
+      },
+      {
+        "id": "F-MIZ-IT",
+        "url": "https://www.mizuho-fg.co.jp/saiyou/job/it/index.html",
+        "title": "みずほIT職務紹介",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "課題ヒアリングからシステム企画設計構築運用、半年の育成、事業戦略への関与を説明。"
+      },
+      {
+        "id": "F-MIZ-NEWGRAD",
+        "url": "https://www.mizuho-fg.co.jp/saiyou/group/recruit/course/index.html",
+        "title": "みずほ27年度新卒コース",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "当該本文は27年度。旧MHRTとの2026/4合併注記あり。新卒入口とキャリア職務を混ぜない。"
+      }
+    ]
+  }
+]

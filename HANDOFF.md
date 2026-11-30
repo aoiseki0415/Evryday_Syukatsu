@@ -1,5 +1,11 @@
 # 就活戦略プロジェクト：引き継ぎ
 
+## 補助調査の再開点（2026-11-30、本線は維持）
+
+本人の依頼で、コンサル企業・顧客支援の前提を一旦外したIT／AIの活動を探索。[現在の結果と保存構造](research/supplementary/2026-11-30-beyond-consulting/README.md) → [50活動の比較](research/supplementary/2026-11-30-beyond-consulting/RESULTS.md) → [方法](research/supplementary/2026-11-30-beyond-consulting/METHOD.md)。41企業71活動・公式154 URLから32企業50活動を20／15／15で推薦。指定の[Notion「志向性にあったJTC」](https://app.notion.com/p/428161f2809780329986ea75dff96c82)に表と候補別詳細を保存、全56ページ読戻し済み。[経緯・検証](logs/2026-11-30-beyond-consulting-supplementary-research.md)。
+
+**コンサル中心の本線、既存の志望度・応募順位・選考状態は変更なし**。今回の推薦を本人の新決定としない。ITとAIは独立、AI側の関心がより強い。次は本人がNotionを読んだ上で、どの活動に惹かれるかを議論する。偏差値の資料差、仕事内容の適合、28卒要項・受付・配属は別。SMBCの本文27卒、MUFGの新卒と経験者の担当差、LINEヤフー領域別終了等の留保を維持する。`working/`は途中資料であり、現在の結果を優先する。以下のコンサル本線・ESの時点付き記録は継続。
+
 ## ケース面接・フェルミ推定支援の再開点（11/25）
 
 本チャットでリアルタイム支援システムを新規検討。[専用README](interview-support/README.md) → [仕様](interview-support/SPEC.md) → [運用](interview-support/OPERATIONS.md) → [初回ログ](interview-support/logs/2026-11-25-storage-and-roles.md)を読む。保存先は本repoの `interview-support/` と、就活ワークスペース直下の[Notionホーム](https://app.notion.com/p/423161f2809781ff9677d9f3c6a9e488)。GitHubはCodex用の詳細、Notionは本人向けに最新の確定事項・重要な要点・構造を短く可視化する。入力・支援内容・回答形式等は未決定。次は具体的な支援仕様を議論する。以下の就活戦略・企業比較の11/15時点の記録は継続。

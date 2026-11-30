@@ -1,0 +1,1481 @@
+[
+  {
+    "id": "I01",
+    "company": "ソニーグループ",
+    "unit": "DX領域",
+    "role": "D05 データサイエンティスト＆AIエンジニア",
+    "track": "AI",
+    "activities": "事業課題の発見、GenAIアーキテクチャ構築・調整、AIを使う業務改革。",
+    "facts": [
+      {
+        "claim": "GenAIの構成設計と調整を新卒職務に含める。",
+        "source_id": "SO1"
+      },
+      {
+        "claim": "現場の課題発見から施策実行まで扱うインターンを東京で実施する。",
+        "source_id": "SO3"
+      }
+    ],
+    "fit_ai": "強い：分析知識を事業価値へ結び、AIシステムの構成も扱える。",
+    "fit_it": "中程度：一般IT基幹設計が中心ではない。",
+    "recommendation": "研究の仮説検証・統計経験を入口に、AIを業務へ落とす構想と技術の両方へ進める。",
+    "difference": "複数顧客を渡り歩く代わりに、多様な自社グループ事業の継続的な変革へ関わる。",
+    "limitations": "DS分析案件も混ざる。AI実装・運用の担当比率を面談で確認。27系列職務と28採用を同一視しない。",
+    "japan_evidence": "日本語職務と東京勤務地、国内実施会社のインターン。",
+    "entry": {
+      "status": "新卒職務確認／28本選考詳細未確認",
+      "detail": "D05専用職務あり。直近インターン受付11/5終了。28本選考受付・配属は別確認。",
+      "url": "https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "アーキテクチャ、言語、統計/ML、業務改革まで具体化。技術力は公開職務による間接評価。"
+    },
+    "sources": [
+      {
+        "id": "SO1",
+        "url": "https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/coursese/27e/",
+        "title": "ソニーグループ D05 データサイエンティスト＆AIエンジニア DX",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "Generative AIのアーキテクチャ構築・チューニングと事業横断分析を同じ新卒職務で説明。URLは27年度系列。"
+      },
+      {
+        "id": "SO3",
+        "url": "https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/internship/long-internship/",
+        "title": "ソニーグループ 職場密着インターン",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "2026/10/26〜11/5受付のDX2コース。東京で事業課題・AIとプラットフォーム開発運用を体験。現在回受付終了。"
+      },
+      {
+        "id": "SO4",
+        "url": "https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/",
+        "title": "ソニーグループ 新卒採用",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "ソニーグループ株式会社の新卒採用入口。個々の職種や28年度の受付は別確認。"
+      }
+    ],
+    "suggested_tier": 1,
+    "rank_label": "添付66 SONYグループ"
+  },
+  {
+    "id": "I02",
+    "company": "ソニーグループ",
+    "unit": "DX領域",
+    "role": "D06 DevSecOpsエンジニア",
+    "track": "both",
+    "activities": "Sony account、Sony Data Ocean、AIエージェント連携を含む共通基盤の開発・運用。",
+    "facts": [
+      {
+        "claim": "新卒職務はグループ横断プラットフォームを各社と共同で開発運用する。",
+        "source_id": "SO2"
+      },
+      {
+        "claim": "将来像として大規模基盤のアーキテクトを明示する。",
+        "source_id": "SO2"
+      }
+    ],
+    "fit_ai": "強い：AIエージェントとデータ基盤を実際に接続する。",
+    "fit_it": "強い：構成設計と開発運用を深く経験する。",
+    "recommendation": "IT側の実践知重視と、AI側の構想・実現の接続を両方満たしやすい具体職種。",
+    "difference": "助言中心より、グループで繰り返し使う基盤の品質・安定運用に責任を持つ。",
+    "limitations": "コーディング/クラウド開発経験の適合確認が必要。業務戦略の比重はD05より低い可能性。",
+    "japan_evidence": "東京勤務、海外拠点との協業を職務に明記。",
+    "entry": {
+      "status": "新卒職務確認／28本選考詳細未確認",
+      "detail": "専用D06あり。URL27系列。28詳細は独立確認が必要。",
+      "url": "https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "言語、クラウド、エージェント連携、開発運用、3〜5年後の構成設計まで具体的。"
+    },
+    "sources": [
+      {
+        "id": "SO2",
+        "url": "https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/coursese/27f/",
+        "title": "ソニーグループ D06 DevSecOpsエンジニア DX",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "Sony account、Sony Data Ocean開発運用、3〜5年後のアーキテクト像、東京勤務を明記。"
+      },
+      {
+        "id": "SO3",
+        "url": "https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/internship/long-internship/",
+        "title": "ソニーグループ 職場密着インターン",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "2026/10/26〜11/5受付のDX2コース。東京で事業課題・AIとプラットフォーム開発運用を体験。現在回受付終了。"
+      },
+      {
+        "id": "SO4",
+        "url": "https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/",
+        "title": "ソニーグループ 新卒採用",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "ソニーグループ株式会社の新卒採用入口。個々の職種や28年度の受付は別確認。"
+      }
+    ],
+    "suggested_tier": 1,
+    "rank_label": "添付66 SONYグループ"
+  },
+  {
+    "id": "I03",
+    "company": "サントリーホールディングス",
+    "unit": "デジタル＆AI本部／D&T採用",
+    "role": "データサイエンス・AIエンジニアリング",
+    "track": "AI",
+    "activities": "事業の問いを定め、統計/AI分析を設計し、研究・事業部門とAIを導入する。",
+    "facts": [
+      {
+        "claim": "28新卒職種に、事業仮説、分析設計・検証、技術の社内導入を明記。",
+        "source_id": "SU1"
+      },
+      {
+        "claim": "現デジタル＆AI本部はITとマーケティングを統合し横断型へ再編。",
+        "source_id": "SU4"
+      }
+    ],
+    "fit_ai": "強い：事業側からAIの使い道を定める。",
+    "fit_it": "中程度：基幹IT構築は別職種。",
+    "recommendation": "研究の統計・仮説検証を用いつつ、ヘルステックや需要予測へ価値を届ける道が明瞭。",
+    "difference": "自社の食品・飲料・健康事業を長く見て改善する当事者になる。",
+    "limitations": "分析専業へ寄る可能性があるためモデルの本番実装/運用比率を確認。旧記事の部署名は現行と異なる。",
+    "japan_evidence": "28日本新卒要項と日本語事業例。",
+    "entry": {
+      "status": "28卒オープン選考受付表示",
+      "detail": "28D&T、学部不問、職歴なし等の資格。ES11/9〜12/6 23:59。個別希望職務の配属保証は未確認。",
+      "url": "https://www.suntory.co.jp/recruit/fresh/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "職務・試作・業務応用・研究との協働が具体的。アルゴリズム検証詳細は公開限定。"
+    },
+    "sources": [
+      {
+        "id": "SU1",
+        "url": "https://www.suntory.co.jp/recruit/fresh/",
+        "title": "サントリー 2028年新卒採用情報",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "D&T部門の6職種、28応募資格、オープン選考11/9〜12/6 23:59を確認。"
+      },
+      {
+        "id": "SU2",
+        "url": "https://www.suntory.co.jp/recruit/media/articles/000136.html",
+        "title": "新技術をビジネスに最適化。グループを牽引するデジタル部門の仕事とは？",
+        "published": "2023-12-01",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "内製試作、事業への提案、社内生成AIと研究書類自動生成の当時の実証、学びの還元。旧所属は記事の注意書きを保持。"
+      },
+      {
+        "id": "SU4",
+        "url": "https://www.suntory.co.jp/recruit/dx/topinterview/",
+        "title": "サントリー DXトップインタビュー",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "2026/4デジタル＆AI本部への改称、情報システムとデジタルマーケティング統合。400人のOne Teamと事業価値を説明。"
+      }
+    ],
+    "suggested_tier": 1,
+    "rank_label": "添付65 サントリー"
+  },
+  {
+    "id": "I04",
+    "company": "サントリーホールディングス",
+    "unit": "デジタル＆AI本部／D&T採用",
+    "role": "ITエンジニアリング",
+    "track": "IT",
+    "activities": "自社サービス・業務アプリとグローバルIT基盤の設計開発構築。",
+    "facts": [
+      {
+        "claim": "28要項が利用者視点のアプリ設計開発とクラウド等の構築を明記。",
+        "source_id": "SU1"
+      },
+      {
+        "claim": "社員例は運用経験からアーキテクチャ方針へ進み、実践プログラミングの必要性を説明。",
+        "source_id": "SU3"
+      }
+    ],
+    "fit_ai": "補助：AI活用を支えるがAI専任ではない。",
+    "fit_it": "強い：運用/開発の知見を全体構成へ還元する例がある。",
+    "recommendation": "IT自己分析の「先に実装を理解し、その後よい提案へ」という発展と近い実例。",
+    "difference": "外部顧客の納品より、自社社員と継続的に改善しシステム全体を育てる。",
+    "limitations": "企画・ベンダー協働と内製の配分は担当により異なる。異動は例示で保証ではない。",
+    "japan_evidence": "国内ユーザー、営業システム、国内基盤の社員例と28要項。",
+    "entry": {
+      "status": "28卒オープン選考受付表示",
+      "detail": "D&Tの募集職務。ES12/6 23:59まで。配属詳細はMyPage/選考。",
+      "url": "https://www.suntory.co.jp/recruit/fresh/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "要件定義・開発運用・EAの具体例あり。網羅的構成仕様は非公開。"
+    },
+    "sources": [
+      {
+        "id": "SU1",
+        "url": "https://www.suntory.co.jp/recruit/fresh/",
+        "title": "サントリー 2028年新卒採用情報",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "D&T部門の6職種、28応募資格、オープン選考11/9〜12/6 23:59を確認。"
+      },
+      {
+        "id": "SU3",
+        "url": "https://www.suntory.co.jp/recruit/media/articles/000134.html",
+        "title": "ユーザーの声が原動力に。IT未経験からの挑戦",
+        "published": "2023-12-01",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "営業システム運用後、EA方針へ異動。要件定義、現場観察、実践プログラミングの意義。2025/4組織変更注記。"
+      },
+      {
+        "id": "SU4",
+        "url": "https://www.suntory.co.jp/recruit/dx/topinterview/",
+        "title": "サントリー DXトップインタビュー",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "2026/4デジタル＆AI本部への改称、情報システムとデジタルマーケティング統合。400人のOne Teamと事業価値を説明。"
+      }
+    ],
+    "suggested_tier": 1,
+    "rank_label": "添付65 サントリー"
+  },
+  {
+    "id": "I05",
+    "company": "サントリーホールディングス",
+    "unit": "デジタル＆AI本部／D&T採用",
+    "role": "先端技術リサーチ／エンジニアリング",
+    "track": "AI",
+    "activities": "新技術を探索し、PoCで試し、業務・研究プロセスへ組み込む。",
+    "facts": [
+      {
+        "claim": "28職務にAI言語処理・画像認識等の探索と導入PoCがある。",
+        "source_id": "SU1"
+      },
+      {
+        "claim": "社員記事は自ら試作して事業へ提案し、生成AIを研究書類作成へ組み込む当時の実証を記す。",
+        "source_id": "SU2"
+      }
+    ],
+    "fit_ai": "強い：AIを試し、限界を知り、業務へ適用する活動が中心。",
+    "fit_it": "中程度：IT基盤やアプリを技術検証に使う。",
+    "recommendation": "自身の研究へのAI活用から感じた面白さを、事業会社の実践へ広げる接続が特に自然。",
+    "difference": "多顧客支援ではなく、リアルな自社の資産と現場で技術を適合させる。",
+    "limitations": "PoC中心の時期もあり、継続的本番運用の比率は要確認。2023実証を現在の完成実績と扱わない。",
+    "japan_evidence": "国内社員の具体例、28D&T正式職種。",
+    "entry": {
+      "status": "28卒オープン選考受付表示",
+      "detail": "D&Tの正式募集職務。ES12/6 23:59まで。",
+      "url": "https://www.suntory.co.jp/recruit/fresh/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "実証の目的・方式・学びを説明。公開事例は時点付き。"
+    },
+    "sources": [
+      {
+        "id": "SU1",
+        "url": "https://www.suntory.co.jp/recruit/fresh/",
+        "title": "サントリー 2028年新卒採用情報",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "D&T部門の6職種、28応募資格、オープン選考11/9〜12/6 23:59を確認。"
+      },
+      {
+        "id": "SU2",
+        "url": "https://www.suntory.co.jp/recruit/media/articles/000136.html",
+        "title": "新技術をビジネスに最適化。グループを牽引するデジタル部門の仕事とは？",
+        "published": "2023-12-01",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "内製試作、事業への提案、社内生成AIと研究書類自動生成の当時の実証、学びの還元。旧所属は記事の注意書きを保持。"
+      },
+      {
+        "id": "SU4",
+        "url": "https://www.suntory.co.jp/recruit/dx/topinterview/",
+        "title": "サントリー DXトップインタビュー",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "2026/4デジタル＆AI本部への改称、情報システムとデジタルマーケティング統合。400人のOne Teamと事業価値を説明。"
+      }
+    ],
+    "suggested_tier": 1,
+    "rank_label": "添付65 サントリー"
+  },
+  {
+    "id": "I06",
+    "company": "サントリーホールディングス",
+    "unit": "デジタル＆AI本部／D&T採用",
+    "role": "DX戦略企画",
+    "track": "both",
+    "activities": "事業戦略からDX戦略を定め、新サービスやスマートファクトリーを進める。",
+    "facts": [
+      {
+        "claim": "28職務は事業戦略に基づくDX企画推進と新事業開発。",
+        "source_id": "SU1"
+      },
+      {
+        "claim": "本部長は横断チームで事業と未来を描く方針を説明。",
+        "source_id": "SU4"
+      }
+    ],
+    "fit_ai": "強い：AIを含む事業変革構想に近い。",
+    "fit_it": "中程度：実装を自ら行うとは限らない。",
+    "recommendation": "コンサル志向を外しても残る構想・広い専門家協働・価値創出を自社の意思決定側で担える。",
+    "difference": "外から提案する立場から、事業の成立と実行を長く引き受ける立場へ変わる。",
+    "limitations": "技術実装の深さはエンジニア職より弱い可能性。技術への接続方法が推薦の前提。",
+    "japan_evidence": "国内新卒職務と日本語経営者発信。",
+    "entry": {
+      "status": "28卒オープン選考受付表示",
+      "detail": "D&T共通入口。希望職務の実装経験経路は選考で確認。",
+      "url": "https://www.suntory.co.jp/recruit/fresh/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "現行方針と職務具体例は豊富。旧2021記事は形成過程として区別。"
+    },
+    "sources": [
+      {
+        "id": "SU1",
+        "url": "https://www.suntory.co.jp/recruit/fresh/",
+        "title": "サントリー 2028年新卒採用情報",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "D&T部門の6職種、28応募資格、オープン選考11/9〜12/6 23:59を確認。"
+      },
+      {
+        "id": "SU4",
+        "url": "https://www.suntory.co.jp/recruit/dx/topinterview/",
+        "title": "サントリー DXトップインタビュー",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "2026/4デジタル＆AI本部への改称、情報システムとデジタルマーケティング統合。400人のOne Teamと事業価値を説明。"
+      },
+      {
+        "id": "SU5",
+        "url": "https://www.suntory.co.jp/recruit/media/articles/000023.html",
+        "title": "DX戦略部は大企業の中のベンチャー。自分の手で未来を創る楽しさ",
+        "published": "2021-11-01",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "全社DX・デジタル人材育成、新規事業、元コンサルの当事者化の動機。当時の所属・所感。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付65 サントリー"
+  },
+  {
+    "id": "I07",
+    "company": "トヨタ自動車",
+    "unit": "デジタル情報通信／社内DX領域",
+    "role": "ビジネスプロセス変革・生成AIアプリ企画開発",
+    "track": "AI",
+    "activities": "自動車の開発・生産・販売をAIとデジタル基盤で変える。",
+    "facts": [
+      {
+        "claim": "27卒職務に生成AI変革の企画推進とアプリ開発を明記。",
+        "source_id": "TO1"
+      },
+      {
+        "claim": "デジタルツインや部品・個車・個人をつなぐデータ基盤も同領域で扱う。",
+        "source_id": "TO1"
+      }
+    ],
+    "fit_ai": "強い：AI単体より業務・データのつながりを変える。",
+    "fit_it": "強い：基幹システムの企画開発運用も近接。",
+    "recommendation": "全社の複数機能を見て、現場の技術実践を構想へ戻す志向に合う。",
+    "difference": "自社の生産・販売など固有の制約と資産に深く入り、改善を積み重ねる。",
+    "limitations": "名称は27卒紹介の活動単位で28専用求人名ではない。配属と内製比率は要確認。",
+    "japan_evidence": "日本語具体例と愛知等の勤務地。",
+    "entry": {
+      "status": "国内新卒制度・28登録導線あり",
+      "detail": "要項本文は27卒。28本選考資格・当該職務配属・受付は未確認。",
+      "url": "https://recruit.toyota/saiyo/info/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "具体機能と開発事例入口があるが、個別のアルゴリズム検証は未精読。"
+    },
+    "sources": [
+      {
+        "id": "TO1",
+        "url": "https://recruit.toyota/saiyo/project/course_2027/information_system/",
+        "title": "トヨタ デジタル情報通信 2027卒職種紹介",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "基幹システム、生成AIアプリ、デジタルツインとコネクティッドの企画開発運用を区別。"
+      },
+      {
+        "id": "TO2",
+        "url": "https://recruit.toyota/saiyo/info/",
+        "title": "トヨタ 新卒募集要項",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "本文は27卒資格、28以降卒向け登録導線あり。28の本選考資格確認済みとはしない。"
+      },
+      {
+        "id": "TO3",
+        "url": "https://recruit.toyota/project/developersnight/",
+        "title": "TOYOTA Developers Night ソフトウェア開発事例",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "ソフトウェア実践事例への公式入口。個々の登壇動画は未視聴。"
+      }
+    ],
+    "suggested_tier": 1,
+    "rank_label": "添付65 トヨタ"
+  },
+  {
+    "id": "I08",
+    "company": "トヨタ自動車",
+    "unit": "デジタル情報通信／コネクティッド領域",
+    "role": "サービス・クラウド基盤企画開発運用",
+    "track": "IT",
+    "activities": "車と社会をつなぐサービス、データ基盤、大規模クラウドの企画開発運用。",
+    "facts": [
+      {
+        "claim": "新卒職務紹介はコネクティッドのサービス企画とシステム開発運用を一体で説明。",
+        "source_id": "TO1"
+      },
+      {
+        "claim": "データ収集/解析基盤やOTA基盤を具体例として挙げる。",
+        "source_id": "TO1"
+      }
+    ],
+    "fit_ai": "中程度：データ活用はあるがAI専業ではない。",
+    "fit_it": "強い：サービス要求から実際の基盤・運用まで経験できる。",
+    "recommendation": "IT自己分析のシステム全体像と実装への関心を、モビリティサービスの価値へ直結できる。",
+    "difference": "業務支援システムだけでなく、消費者に届く自社サービスを開発し続ける。",
+    "limitations": "安全性・分散システム・クラウド等の能力習得が必要。企業全社改革構想が主業務とは限らない。",
+    "japan_evidence": "国内新卒職種紹介と日本の勤務地。",
+    "entry": {
+      "status": "国内新卒制度・28登録導線あり",
+      "detail": "27本文を28要項と扱わない。専門配属は未確認。",
+      "url": "https://recruit.toyota/saiyo/info/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "機能/システム構成に具体性。登壇動画や全技術記事は未視聴。"
+    },
+    "sources": [
+      {
+        "id": "TO1",
+        "url": "https://recruit.toyota/saiyo/project/course_2027/information_system/",
+        "title": "トヨタ デジタル情報通信 2027卒職種紹介",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "基幹システム、生成AIアプリ、デジタルツインとコネクティッドの企画開発運用を区別。"
+      },
+      {
+        "id": "TO2",
+        "url": "https://recruit.toyota/saiyo/info/",
+        "title": "トヨタ 新卒募集要項",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "本文は27卒資格、28以降卒向け登録導線あり。28の本選考資格確認済みとはしない。"
+      },
+      {
+        "id": "TO3",
+        "url": "https://recruit.toyota/project/developersnight/",
+        "title": "TOYOTA Developers Night ソフトウェア開発事例",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "ソフトウェア実践事例への公式入口。個々の登壇動画は未視聴。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付65 トヨタ"
+  },
+  {
+    "id": "I09",
+    "company": "東京ガス",
+    "unit": "DX選考領域／デジタル開発等",
+    "role": "DX ソフトウェアエンジニアリング",
+    "track": "both",
+    "activities": "事業課題を設定し、業務/サービスの基盤、アプリ、AIモデルを開発する。",
+    "facts": [
+      {
+        "claim": "新卒DXは開発とDSを別コースにし、開発知識で課題解決する人物を求める。",
+        "source_id": "TG1"
+      },
+      {
+        "claim": "初期デジタル関連職場を予定するが、領域変更や関係会社出向の可能性も明記。",
+        "source_id": "TG2"
+      }
+    ],
+    "fit_ai": "強い：AIモデルを含むアプリ実装の道。",
+    "fit_it": "強い：自社ITからサービスまで開発対象がある。",
+    "recommendation": "自社エネルギーの課題を起点に、構想を実際のシステムへ落とす技術を得やすい。",
+    "difference": "安全供給やエネルギー事業の具体現場で、利用者の反応を長く受け取る。",
+    "limitations": "DXページの日程は過去回。28職務受付と詳細配属は未確認。全て東京ガス本体で内製とは断定しない。",
+    "japan_evidence": "国内DX専用新卒入口、内製専門ページ、日本語職務。",
+    "entry": {
+      "status": "国内DX新卒コース確認／28現行回未確認",
+      "detail": "DX2コースあり。採用日程の表示は2025/12〜2026/3で、28へ流用しない。",
+      "url": "https://www.tokyo-gas.co.jp/recruit/newgrads/dx/index.html"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "内製専門ハブと職務、育成を説明。実装仕様全体は非公開。"
+    },
+    "sources": [
+      {
+        "id": "TG1",
+        "url": "https://www.tokyo-gas.co.jp/recruit/newgrads/dx/index.html",
+        "title": "東京ガス DX人材の採用",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "DSとソフトウェアエンジニアリングを別コースで説明、初期デジタル職場。日程は2025/12〜2026/3の過去回。"
+      },
+      {
+        "id": "TG2",
+        "url": "https://www.tokyo-gas.co.jp/recruit/newgrads/work/index.html",
+        "title": "東京ガス 選考領域について",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "基盤/アプリ/AIモデル開発とAIデータ活用の別職務。配属領域変更と出向可能性を明記。"
+      },
+      {
+        "id": "TG3",
+        "url": "https://www.tokyo-gas-dx.com/recruitment/engineer/index.html",
+        "title": "東京ガス ソフトウェアエンジニア採用",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "内製開発・エンジニア組織と案件を紹介する公式専門ページ。"
+      },
+      {
+        "id": "TG4",
+        "url": "https://www.tokyo-gas-dx.com/message/index.html",
+        "title": "東京ガス DXトップメッセージ",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "DX/AIで変革・成長を加速するAIネイティブ企業という経営の方向性。実装実績の代用ではない。"
+      }
+    ],
+    "suggested_tier": 1,
+    "rank_label": "添付67 東京ガス"
+  },
+  {
+    "id": "I10",
+    "company": "東京ガス",
+    "unit": "DX選考領域／エネルギー事業等",
+    "role": "DX データサイエンス",
+    "track": "AI",
+    "activities": "データ・AI活用とデータ基盤で事業・社内業務を高度化する。",
+    "facts": [
+      {
+        "claim": "新卒DS職務がAI活用とデータ基盤の整備を含む。",
+        "source_id": "TG1"
+      },
+      {
+        "claim": "募集は統計・分析・プログラミングで適切に課題を設定し解決する力を重視。",
+        "source_id": "TG1"
+      }
+    ],
+    "fit_ai": "強い：研究分析を業務の意思決定・価値へつなげる。",
+    "fit_it": "中程度：ソフト開発より分析・最適化へ寄る可能性。",
+    "recommendation": "統計的な検証経験の接続がよく、エネルギーという実物の意思決定を変えられる。",
+    "difference": "顧客に助言する代わりに、自社の需給・トレーディング等の成果を継続的に検証する。",
+    "limitations": "DSの配属幅が広い。構想・本番開発に本人が関与する範囲、分析専業比率を確認。",
+    "japan_evidence": "国内専用DS新卒コース、日本語事業/育成。",
+    "entry": {
+      "status": "国内DX新卒コース確認／28現行回未確認",
+      "detail": "DSと開発は応募時1コースを選択。28日程・配属未確認。",
+      "url": "https://www.tokyo-gas.co.jp/recruit/newgrads/dx/index.html"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "役割と事業接点具体的。手法・検証の個別詳細は今回限定。"
+    },
+    "sources": [
+      {
+        "id": "TG1",
+        "url": "https://www.tokyo-gas.co.jp/recruit/newgrads/dx/index.html",
+        "title": "東京ガス DX人材の採用",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "DSとソフトウェアエンジニアリングを別コースで説明、初期デジタル職場。日程は2025/12〜2026/3の過去回。"
+      },
+      {
+        "id": "TG2",
+        "url": "https://www.tokyo-gas.co.jp/recruit/newgrads/work/index.html",
+        "title": "東京ガス 選考領域について",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "基盤/アプリ/AIモデル開発とAIデータ活用の別職務。配属領域変更と出向可能性を明記。"
+      },
+      {
+        "id": "TG3",
+        "url": "https://www.tokyo-gas-dx.com/recruitment/engineer/index.html",
+        "title": "東京ガス ソフトウェアエンジニア採用",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "内製開発・エンジニア組織と案件を紹介する公式専門ページ。"
+      },
+      {
+        "id": "TG4",
+        "url": "https://www.tokyo-gas-dx.com/message/index.html",
+        "title": "東京ガス DXトップメッセージ",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "DX/AIで変革・成長を加速するAIネイティブ企業という経営の方向性。実装実績の代用ではない。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付67 東京ガス"
+  },
+  {
+    "id": "I11",
+    "company": "富士フイルム",
+    "unit": "メディカルシステム分野",
+    "role": "ソフトウエア開発・医療IT／AI開発基盤",
+    "track": "both",
+    "activities": "画像診断や医療ワークフローのソフトウェアと、AIを使う開発・実行環境を作る。",
+    "facts": [
+      {
+        "claim": "新卒仕事紹介は医療ITシステム構築とAIエンジニアリングを同技術系で扱う。",
+        "source_id": "FU1"
+      },
+      {
+        "claim": "自社SYNAPSE Creative SpaceはAIの管理・学習・実行を統合する。",
+        "source_id": "FU3"
+      }
+    ],
+    "fit_ai": "強い：AIを実際に使える医療環境へ結び付ける。",
+    "fit_it": "強い：技術的に深い医療IT・システム開発。",
+    "recommendation": "神経科学の経験とデータ品質への視点を、医療現場で使えるシステムに生かす接点がある。",
+    "difference": "広い業界の変革より、医療という特定領域で製品品質と長期改善を担う。",
+    "limitations": "研究専業でなくソフト/基盤側を想定。Creative Spaceの担当を新卒で指定できるか未確認。医療機器規制の専門性も必要。",
+    "japan_evidence": "日本語技術本文、日本語限定のサービス、国内新卒の医療IT紹介。",
+    "entry": {
+      "status": "新卒技術系・28登録あり／個別配属未確認",
+      "detail": "28卒登録表示は確認。医療IT/AI開発基盤の専門配属と現在回は未確認。",
+      "url": "https://careers.fujifilm.com/graduates/recruit/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "AIの管理・アノテーション・学習・実行と対象タスクまで説明。"
+    },
+    "sources": [
+      {
+        "id": "FU1",
+        "url": "https://careers.fujifilm.com/graduates/work/",
+        "title": "富士フイルム 新卒仕事紹介",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "ソフトウェア開発・ITエンジニアリングを明記、医療ITシステムとAIエンジニアリング等へ接続。"
+      },
+      {
+        "id": "FU2",
+        "url": "https://careers.fujifilm.com/graduates/recruit/",
+        "title": "富士フイルム 新卒採用情報 技術系",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "28卒登録表示、技術系制度を確認。個別職種配属と28詳細締切は未確認。"
+      },
+      {
+        "id": "FU3",
+        "url": "https://reili.fujifilm.com/development/index.html",
+        "title": "REiLI AI Development Platform",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "SYNAPSE Creative Spaceの管理・アノテーション・学習・実行、セグメンテーション等の技術構成、日本語限定サービス。"
+      },
+      {
+        "id": "FU5",
+        "url": "https://reili.fujifilm.com/technology/",
+        "title": "REiLI 技術",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "画像AIとLLMサマリ生成を含む医療ワークフロー応用。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付65 富士フイルム"
+  },
+  {
+    "id": "I12",
+    "company": "富士フイルム",
+    "unit": "ICT戦略部（富士フイルムHD出向を伴う職務例）",
+    "role": "IT戦略企画・アプリ/データアーキテクチャ",
+    "track": "IT",
+    "activities": "グループ基幹刷新、アプリ/データ構成設計、現場DX、グローバル運用統制。",
+    "facts": [
+      {
+        "claim": "現経験者求人は構成戦略の策定と実装、現場DX要件の実現を含む。",
+        "source_id": "FU4"
+      },
+      {
+        "claim": "富士フイルム雇用後HD出向と明記。",
+        "source_id": "FU4"
+      }
+    ],
+    "fit_ai": "中程度：AI/IoTのBPRを支える側。",
+    "fit_it": "強い：構想・設計・実現・運用を全社で接続する。",
+    "recommendation": "IT自己分析の全体設計と、実装を理解した提案を事業会社の内部から担う到達像。",
+    "difference": "自社グループのシステム統合・ガバナンスに長期責任を持つ。",
+    "limitations": "具体求人は経験者で、経験5年以上が望ましくPM等必須。新卒で同職務に直結するとしない。",
+    "japan_evidence": "東京赤坂、日本語職務、国内グループ横断。",
+    "entry": {
+      "status": "新卒制度あり／具体職務は経験者要件",
+      "detail": "技術系IT入口はあるが当該企画職は経験者。新卒配属からの経路は未確認。",
+      "url": "https://careers.fujifilm.com/graduates/recruit/"
+    },
+    "tech": {
+      "quantity": 2,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "アーキテクチャ、統合、実行管理の範囲が詳細。実コード/検証公開ではない。"
+    },
+    "sources": [
+      {
+        "id": "FU1",
+        "url": "https://careers.fujifilm.com/graduates/work/",
+        "title": "富士フイルム 新卒仕事紹介",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "ソフトウェア開発・ITエンジニアリングを明記、医療ITシステムとAIエンジニアリング等へ接続。"
+      },
+      {
+        "id": "FU2",
+        "url": "https://careers.fujifilm.com/graduates/recruit/",
+        "title": "富士フイルム 新卒採用情報 技術系",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "28卒登録表示、技術系制度を確認。個別職種配属と28詳細締切は未確認。"
+      },
+      {
+        "id": "FU4",
+        "url": "https://js02.jposting.net/fujifilm/u/recruitment/job.phtml?job_code=84",
+        "title": "ICT戦略部 IT戦略企画立案・推進 アプリ領域",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "アプリ/データアーキテクチャ策定実装、グループ基幹刷新、現場DX、HD出向。経験者求人。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付65 富士フイルム"
+  },
+  {
+    "id": "I13",
+    "company": "味の素",
+    "unit": "デジタル・情報システム領域",
+    "role": "情報システム 基盤・基幹企画設計運用",
+    "track": "IT",
+    "activities": "味の素グループのIT活用を支える基盤・基幹を企画、設計、運用する。",
+    "facts": [
+      {
+        "claim": "職種紹介で全社DXと情報システムを分け、IT基盤・基幹の担当を説明。",
+        "source_id": "AJ1"
+      },
+      {
+        "claim": "現行公開要項は27卒情報システムのみ、同年DX募集なし。",
+        "source_id": "AJ2"
+      }
+    ],
+    "fit_ai": "補助：AI活用を支える基盤だがAI開発主業務とは確認できない。",
+    "fit_it": "強い：企業課題とシステム設計運用を自社内で結び付ける。",
+    "recommendation": "IT側で、利用企業の内部に入り経営と日常業務の基盤を長く改善する代替候補。",
+    "difference": "複数顧客への納品より、食品・ヘルスケア等の自社グループに深く関わる。",
+    "limitations": "内製実装と外部委託の比率は未確認。28採用詳細未確認。会社のDX実績を本人のAI職務へ直結しない。",
+    "japan_evidence": "国内新卒職務と28マイページ導線。",
+    "entry": {
+      "status": "国内職種採用確認／28詳細未確認",
+      "detail": "公開要項は27卒で締切経過。28登録ありを28のDX募集と扱わない。",
+      "url": "https://www.ajinomoto.co.jp/company/jp/recruit/fresh/work/job-digital.html"
+    },
+    "tech": {
+      "quantity": 2,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "職務範囲とDX専門入口あり。システム実装方法の公開は限定。"
+    },
+    "sources": [
+      {
+        "id": "AJ1",
+        "url": "https://www.ajinomoto.co.jp/company/jp/recruit/fresh/work/job-digital.html",
+        "title": "味の素 職種 デジタル・情報システム",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "DXと情報システムの別職務。IT基盤と基幹の企画設計運用。28マイページへの導線。"
+      },
+      {
+        "id": "AJ2",
+        "url": "https://www.ajinomoto.co.jp/company/jp/recruit/fresh/recruit/requirements-digital.html",
+        "title": "味の素 デジタル・情報システム 募集要項",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "27卒情報システムのみ、27卒DXなしを明記。旧年度要項を28へ流用しない。"
+      },
+      {
+        "id": "AJ3",
+        "url": "https://www.ajinomoto.co.jp/company/jp/aboutus/dx/",
+        "title": "味の素グループのDX",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "全社DXを説明する公式入口。個別職務の手作業比率や配属は未確認。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付66 味の素"
+  },
+  {
+    "id": "I14",
+    "company": "ディスコ",
+    "unit": "情報システム部",
+    "role": "Webアプリケーション開発／社内ITエンジニア",
+    "track": "IT",
+    "activities": "利用者と業務提案をし、フルスクラッチ開発から運用改善まで行う。",
+    "facts": [
+      {
+        "claim": "経験者職務は内製で上流から実開発までを担当すると明記。",
+        "source_id": "DI1"
+      },
+      {
+        "claim": "別社内SE職にも新卒入社社員の紹介がある。",
+        "source_id": "DI3"
+      }
+    ],
+    "fit_ai": "補助：AI活用は近接領域にあるが当該Web職務の主軸ではない。",
+    "fit_it": "強い：自分で作り試し改善する技術実践が濃い。",
+    "recommendation": "「手を動かして深く理解する」IT側の志向との一致が強い。利用者への提案も含む。",
+    "difference": "戦略提案から距離を置き、製造業の社内業務を動くソフトで変え続ける。",
+    "limitations": "具体求人は実務3年以上。新卒制度はあるが28の情シス配属保証なし。公開全社平均残業50h/月・原則出社も確認事項。",
+    "japan_evidence": "本体の国内部署・日本語技術職務。",
+    "entry": {
+      "status": "新卒制度あり／具体求人は経験者",
+      "detail": "東京新卒要項の現行本文は27/4以降勤務。28専用と配属は未確認。",
+      "url": "https://www.disco.co.jp/recruit/information/tokyo/new.html"
+    },
+    "tech": {
+      "quantity": 2,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "言語、DB、開発方式、要件定義から運用まで詳細。AI能力を示す評価ではない。"
+    },
+    "sources": [
+      {
+        "id": "DI1",
+        "url": "https://www.disco.co.jp/recruit/information/kyujin/detail.html?id=47",
+        "title": "ディスコ 情報システム部Webアプリケーション開発",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "全内製、業務提案から開発運用改善。PHP/Java/Python等、実務3年以上の経験者求人。"
+      },
+      {
+        "id": "DI2",
+        "url": "https://www.disco.co.jp/recruit/information/tokyo/new.html",
+        "title": "ディスコ 東京本社新卒採用要項",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "総合職・新卒制度。現在本文は2027/4以降出社可能、選考2026/1〜2027/1末。28職種配属は未確認。"
+      },
+      {
+        "id": "DI3",
+        "url": "https://www.disco.co.jp/recruit/information/kyujin/detail.html?id=52",
+        "title": "ディスコ 情報システム部社内SE インフラ/クライアントPC",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "内製化、企画構築運用、AI等の社内開発、2020年新卒入社者紹介。別役割の補助根拠。"
+      }
+    ],
+    "suggested_tier": 1,
+    "rank_label": "添付66 ディスコ"
+  },
+  {
+    "id": "I15",
+    "company": "ENEOS",
+    "unit": "研究開発／AI・デジタル・解析技術領域",
+    "role": "データサイエンス・AIによる実操業/サプライチェーン高度化",
+    "track": "AI",
+    "activities": "プラント・物流の問いへAI/最適化を適用し、実システムを作る。",
+    "facts": [
+      {
+        "claim": "研究領域でLLM/Agent、異常検知、独自ツール、配船最適化を説明。",
+        "source_id": "EN1"
+      },
+      {
+        "claim": "PFNと開発した自動運転AIを川崎製油所で使用する。",
+        "source_id": "EN2"
+      }
+    ],
+    "fit_ai": "強い：AI研究を実際の設備・事業成果へ接続する。",
+    "fit_it": "中程度：全社基幹ITより操業/最適化システム寄り。",
+    "recommendation": "実物の制約・計測データを検証し、実践で得た知見をモデルと構想へ戻す点が研究経験と接続する。",
+    "difference": "他社支援ではなく、自社設備と供給網の安全・収益・効率を改善する。",
+    "limitations": "技術研究比重は高い可能性。AIモデル研究そのものを第一志望にしない本人には応用/導入責任の範囲確認が必要。",
+    "japan_evidence": "国内川崎の使用例、日本語技術説明。ENEOSマテリアル別法人例と混同しない。",
+    "entry": {
+      "status": "国内AI研究開発新卒職種確認／28未確認",
+      "detail": "27卒研究開発にAIを明記。27卒IT企画は募集なし。28受付/専門配属未確認。",
+      "url": "https://www.eneos.co.jp/recruit/recruit/info_new.html"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "対象システム・制約・技術構成と実操業適用まで具体的。効果は企業公表で独立検証ではない。"
+    },
+    "sources": [
+      {
+        "id": "EN1",
+        "url": "https://www.eneos.co.jp/rd/research/digital/data-science.html",
+        "title": "ENEOS データサイエンス AIによる予測・最適化",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "LLM/エージェント、配船や配送の最適化、異常検知、独自機械学習支援ツールを説明。"
+      },
+      {
+        "id": "EN2",
+        "url": "https://www.eneos.co.jp/rd/research/digital/ai-plant.html",
+        "title": "ENEOS AIによるプラント自動運転",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "PFN共同開発のAIを川崎製油所原油処理装置で使用。実際の操業への適用。"
+      },
+      {
+        "id": "EN3",
+        "url": "https://www.eneos.co.jp/recruit/recruit/info_new.html",
+        "title": "ENEOS 大学・大学院卒募集要項",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "27卒の研究開発職にAIを含む。27卒IT企画職は募集見送り。28受付は未確認。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付65 ENEOS"
+  },
+  {
+    "id": "I16",
+    "company": "INPEX",
+    "unit": "技術統括本部 デジタル戦略推進ユニット AI・データ活用推進グループ",
+    "role": "AIエンジニア（経験者職務を到達像として参照）",
+    "track": "AI",
+    "activities": "業務の問いを再定義し、AI/RAG/Agentを選び、Pythonアプリを本番展開・継続改善する。",
+    "facts": [
+      {
+        "claim": "職務は各部門との課題特定から技術選定、本番・横展開、KPI改善まで一体。",
+        "source_id": "IN1"
+      },
+      {
+        "claim": "同グループには新卒とキャリア双方の社員がいると説明。",
+        "source_id": "IN1"
+      }
+    ],
+    "fit_ai": "非常に強い：構想と実装運用の往復を職務として明示。",
+    "fit_it": "強い：パイプライン、UI、旧資産との構成設計まで担当。",
+    "recommendation": "仕事内容の一致は高い。AIと業務/経営の専門家を結び、実践の結果を全体へ還元する。",
+    "difference": "自社生産現場から財務人事までを長く担当する。特定のエネルギー事業の制約が強い。",
+    "limitations": "この求人はPython/SQL/API等の実務5年以上が必須。28新卒がこの求人で応募できるとはしない。グループに新卒がいることも配属保証ではない。",
+    "japan_evidence": "国内本体の日本語求人、28新卒登録、技術・業務双方との協働。",
+    "entry": {
+      "status": "28登録あり／当該AI求人は経験者",
+      "detail": "会社新卒入口はある。具体AI専用新卒配属は未確認、現求人は5年実務。",
+      "url": "https://www.inpex-recruit.com/people/non_tech/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "手法、クラウド/データ基盤、PoCから本番、KPI、全社展開まで詳細。"
+    },
+    "sources": [
+      {
+        "id": "IN1",
+        "url": "https://js01.jposting.net/inpex/u/job.phtml?job_code=237",
+        "title": "INPEX AIエンジニア",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "AI・データ活用推進G。課題再定義、技術選択、実装、本番運用、横展開。Python/SQL/API実務5年以上。"
+      },
+      {
+        "id": "IN2",
+        "url": "https://www.inpex.com/business/technology/dx/",
+        "title": "INPEX デジタル戦略",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "データを前提に業務再設計、AI活用・デジタルアカデミー。"
+      },
+      {
+        "id": "IN3",
+        "url": "https://www.inpex-recruit.com/people/non_tech/",
+        "title": "INPEX ビジネス総合職職種紹介",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "情報システムの導入とグローバルIT戦略を説明。28卒登録導線あり。個別AI求人への新卒応募保証なし。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付68 INPEX"
+  },
+  {
+    "id": "I17",
+    "company": "任天堂",
+    "unit": "コーポレートIT",
+    "role": "コーポレートシステム開発",
+    "track": "IT",
+    "activities": "会計・販売・製造等の基幹を設計開発運用し、部門横断で改善する。",
+    "facts": [
+      {
+        "claim": "Java内製、パッケージ、SaaSを要件で選択する。",
+        "source_id": "NI1"
+      },
+      {
+        "claim": "28新卒募集にコーポレートITが含まれ、職種からキャリアを選べる。",
+        "source_id": "NI3"
+      }
+    ],
+    "fit_ai": "補助：AIを中心とする職務ではない。",
+    "fit_it": "非常に強い：利用者の課題、技術選択、内製、運用改善まで具体的。",
+    "recommendation": "IT側の知を企業の課題解決へ使う志向を、自社ビジネスを支える内部の責任として実現できる。",
+    "difference": "業界横断顧客支援より、ゲーム開発/製造/販売の自社業務を深く理解する。",
+    "limitations": "AI志向の主候補にはしない。本人が望む構想の範囲と個別業務開発の比重を確認。新卒は京都予定。",
+    "japan_evidence": "国内本体新卒と日本語詳細。",
+    "entry": {
+      "status": "28卒要項・職種と日程確認",
+      "detail": "理工系第1回ES12/15正午〜1/6正午。専門分野の細部は適性により決定。",
+      "url": "https://www.nintendo.co.jp/jobs/recruit/requirements/index.html"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "内製/パッケージ選択、計画から運用、部門連携の詳細を公開。"
+    },
+    "sources": [
+      {
+        "id": "NI1",
+        "url": "https://www.nintendo.co.jp/jobs/introduction/engineer/soft-it.html",
+        "title": "任天堂 コーポレートIT 理工系職種紹介",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "Java内製/パッケージ/SaaSの選択と運用改善、業務横断、国内新卒京都配属予定。"
+      },
+      {
+        "id": "NI3",
+        "url": "https://www.nintendo.co.jp/jobs/recruit/requirements/index.html",
+        "title": "任天堂 2028新卒募集要項",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "2025/4〜2028/3卒かつ28/4/1入社可能。理工系にネットワークとコーポレートIT。"
+      },
+      {
+        "id": "NI4",
+        "url": "https://www.nintendo.co.jp/jobs/recruit/process/index.html",
+        "title": "任天堂 2028新卒選考の流れ",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "理工系第1回ES2026/12/15正午〜2027/1/6正午、日本時間。職種ごと案内。"
+      }
+    ],
+    "suggested_tier": 1,
+    "rank_label": "添付66 任天堂"
+  },
+  {
+    "id": "I18",
+    "company": "任天堂",
+    "unit": "ネットワークサービス開発",
+    "role": "データ分析基盤開発",
+    "track": "IT",
+    "activities": "クラウドでゲーム機・サービスのデータ収集分析基盤を開発運用し、サービス改善へつなぐ。",
+    "facts": [
+      {
+        "claim": "職種紹介は基盤の開発運用からデータを用いた顧客向けサービス開発まで説明。",
+        "source_id": "NI2"
+      },
+      {
+        "claim": "データの出力条件や意味を理解し、開発者/分析者と協働する。",
+        "source_id": "NI2"
+      }
+    ],
+    "fit_ai": "中程度：AIの前提となるデータ。AIモデル導入の主担当とは未確認。",
+    "fit_it": "強い：データ品質・基盤設計・運用を実際のサービス価値へ結ぶ。",
+    "recommendation": "研究でのデータの意味・品質の扱いを、ユーザー体験を支える実装へ展開できる。",
+    "difference": "企業の全社改革より、ゲーム/ネットワークサービスの長期的な改善が重心。",
+    "limitations": "AI専業ではない。データエンジニアリングとクラウドの開発能力を補う必要。ニンテンドーシステムズ別法人の求人を混ぜない。",
+    "japan_evidence": "任天堂本体の日本語新卒職種、28ネットワーク開発入口。",
+    "entry": {
+      "status": "28卒要項・職種と日程確認",
+      "detail": "ネットワークサービス開発からの入口。基盤小分野の配属保証は未確認。",
+      "url": "https://www.nintendo.co.jp/jobs/recruit/requirements/index.html"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "収集基盤・品質・要件・内製運用の具体性。AI実力採点とは別。"
+    },
+    "sources": [
+      {
+        "id": "NI2",
+        "url": "https://www.nintendo.co.jp/jobs/introduction/engineer/soft-network.html",
+        "title": "任天堂 ネットワークサービス開発",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "データ分析基盤のクラウド設計開発運用とデータの意味、事業者との協働を説明。"
+      },
+      {
+        "id": "NI3",
+        "url": "https://www.nintendo.co.jp/jobs/recruit/requirements/index.html",
+        "title": "任天堂 2028新卒募集要項",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "2025/4〜2028/3卒かつ28/4/1入社可能。理工系にネットワークとコーポレートIT。"
+      },
+      {
+        "id": "NI4",
+        "url": "https://www.nintendo.co.jp/jobs/recruit/process/index.html",
+        "title": "任天堂 2028新卒選考の流れ",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "理工系第1回ES2026/12/15正午〜2027/1/6正午、日本時間。職種ごと案内。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付66 任天堂"
+  },
+  {
+    "id": "I19",
+    "company": "P&Gジャパン",
+    "unit": "IT 情報戦略本部",
+    "role": "プロダクトマネージャー",
+    "track": "IT",
+    "activities": "事業課題をプロジェクト化し、業務フローとアプリを事業部・ベンダーと実現する。",
+    "facts": [
+      {
+        "claim": "公式IT職種紹介でソリューションモデル・業務フロー・アプリ開発の統括を明示。",
+        "source_id": "PG1"
+      },
+      {
+        "claim": "自社戦略を理解し成果が出るまで責任を持つことをITコンサルとの差として説明。",
+        "source_id": "PG1"
+      }
+    ],
+    "fit_ai": "中程度：AI専任ではない。AIを使う事業変革へ接続可能性を確認する段階。",
+    "fit_it": "強い：ITと事業の橋渡し。ただし実装を自ら担う比重は低い。",
+    "recommendation": "課題定義・構想・実行のリードと自社の成果まで見る点が、コンサル志向を外した選択肢として明瞭。",
+    "difference": "外部助言ではなく、会社の競争力を自分の責任で継続的に高める。",
+    "limitations": "公式FAQはコーディングを主な期待役割としていない。実装の深い知見を得たい点とは距離があり、エンジニア協働から学べるかが条件。",
+    "japan_evidence": "日本語IT職務で日本発の変革を明記。",
+    "entry": {
+      "status": "28職種別入口あり／冬IT枠は要確認",
+      "detail": "28本選考導線と冬1/7締切表示。職種一覧は夏採用表記のため冬ITの枠を断定しない。",
+      "url": "https://www.pgcareers.com/jp/ja/recent-grads"
+    },
+    "tech": {
+      "quantity": 2,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "役割とコンサルとの差は具体的。設計・検証・実装技術の本文は限定。"
+    },
+    "sources": [
+      {
+        "id": "PG1",
+        "url": "https://www.pgcareers.com/jp/ja/informationtechnology-r/",
+        "title": "P&G IT部門 情報戦略本部 職種紹介",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "プロダクトマネージャー、DS/DE、マーケティングテクノロジストの差を説明。コーディングより課題解決・プロセス・リーダーシップを期待。"
+      },
+      {
+        "id": "PG2",
+        "url": "https://www.pgcareers.com/jp/ja/recent-grads",
+        "title": "P&G 2028新卒採用",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "職種別原則1職種、ITの紹介と28本選考導線、冬締切1/7。列挙職種は夏採用予定表記なので冬のIT枠は別確認。"
+      },
+      {
+        "id": "PG3",
+        "url": "https://www.pgcareers.com/jp/ja/recent-grads/faq",
+        "title": "P&G 2028採用案内補助URL",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "直接取得本文は1/7でmainと一致。検索表示の旧1/13は採用しない。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付65 P&G マーケ以外"
+  },
+  {
+    "id": "I20",
+    "company": "P&Gジャパン",
+    "unit": "IT 情報戦略本部",
+    "role": "データサイエンティスト／データエンジニア",
+    "track": "AI",
+    "activities": "ML解析手法やアルゴリズム、UXの技術を用い、社内部門とイノベーションを作る。",
+    "facts": [
+      {
+        "claim": "公式IT部門はDS/DEをプロダクトマネージャーと別の役割として列挙。",
+        "source_id": "PG1"
+      },
+      {
+        "claim": "MLによる解析手法やアルゴリズム開発を業務として説明。",
+        "source_id": "PG1"
+      }
+    ],
+    "fit_ai": "強い：AI/統計技術とビジネス変革の双方へ接する。",
+    "fit_it": "中程度：データ基盤実装の具体比率は未確認。",
+    "recommendation": "研究の統計・プログラミングを事業価値へつなげられる。プロダクト管理役より技術理解を深める接点がある。",
+    "difference": "自社ブランドの成長・流通・消費者体験へ深く関与する。",
+    "limitations": "DS/DEの小職種別新卒募集ではなくITという入口。生成AI導入・全社改革を主担当できるとは未確認。部門FAQのコーディング非中心も考慮。",
+    "japan_evidence": "日本公式ページの具体職務と新卒IT入口。",
+    "entry": {
+      "status": "28IT入口あり／小職種配属未確認",
+      "detail": "原則1職種のIT採用。冬のIT有無とDS/DE配属は別確認。",
+      "url": "https://www.pgcareers.com/jp/ja/recent-grads"
+    },
+    "tech": {
+      "quantity": 2,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "役割・ML職務は説明するが実装技術詳細は限定。"
+    },
+    "sources": [
+      {
+        "id": "PG1",
+        "url": "https://www.pgcareers.com/jp/ja/informationtechnology-r/",
+        "title": "P&G IT部門 情報戦略本部 職種紹介",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "プロダクトマネージャー、DS/DE、マーケティングテクノロジストの差を説明。コーディングより課題解決・プロセス・リーダーシップを期待。"
+      },
+      {
+        "id": "PG2",
+        "url": "https://www.pgcareers.com/jp/ja/recent-grads",
+        "title": "P&G 2028新卒採用",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "職種別原則1職種、ITの紹介と28本選考導線、冬締切1/7。列挙職種は夏採用予定表記なので冬のIT枠は別確認。"
+      },
+      {
+        "id": "PG3",
+        "url": "https://www.pgcareers.com/jp/ja/recent-grads/faq",
+        "title": "P&G 2028採用案内補助URL",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "直接取得本文は1/7でmainと一致。検索表示の旧1/13は採用しない。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付65 P&G マーケ以外"
+  },
+  {
+    "id": "I21",
+    "company": "武田薬品",
+    "unit": "データ・デジタル＆テクノロジー DD&T／タケダ・ジャパン・イノベーション・センター TJIC",
+    "role": "AI・デジタルユースケースの創出・実装（部署の活動として確認）",
+    "track": "AI",
+    "activities": "日本事業部の現場課題をAI・デジタルのユースケースへ落とし、実証から実装へ進める。",
+    "facts": [
+      {
+        "claim": "日本語公式ページはDD&Tと事業部の課題起点のユースケース創出・実装を説明。",
+        "source_id": "TA1"
+      },
+      {
+        "claim": "東京TJICは日本の事業と連携するICCの国内拠点として開設された。",
+        "source_id": "TA2"
+      }
+    ],
+    "fit_ai": "強い：技術と多領域の専門知をつなぐ自社のAI変革。",
+    "fit_it": "中程度：クラウド/アプリ等も近接するが担当は未確定。",
+    "recommendation": "神経科学から離れても医療の価値に関わり、研究だけでなく製造・供給・事業の課題をAIで解く点が魅力。",
+    "difference": "顧客企業を変える立場から、患者への価値を担う自社製薬バリューチェーンの内側へ移る。",
+    "limitations": "これは部門単位の活動で正式な新卒求人名ではない。28登録はあるがDD&T新卒配属入口は未確認。MR/R&Dから将来異動できると推定しない。",
+    "japan_evidence": "日本語のDD&T技術/事業説明と東京TJIC。海外ICC能力だけに依存しない。",
+    "entry": {
+      "status": "28登録あり／DD&T直接新卒入口未確認",
+      "detail": "日本の新卒ページには28登録がある一方、公開職種はMR/研究/GMS等。直接DD&T配属は未確認。",
+      "url": "https://www.takeda.com/jp/careers/new-grads/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "AIの業務適用・基盤・実証実装・ガバナンスと経営者発信が具体的。実装コード等は未確認。"
+    },
+    "sources": [
+      {
+        "id": "TA1",
+        "url": "https://www.takeda.com/jp/about/digital/",
+        "title": "タケダのデジタルの取り組み",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "日本語でDD&Tと事業部がユースケースを創出実装、ICCが実証から実装、東京TJICを説明。研究だけでない事業横断。"
+      },
+      {
+        "id": "TA2",
+        "url": "https://www.takeda.com/jp/our-impact/local-stories/takeda-japan-innovation-center-launch-en/",
+        "title": "TJIC開設の公式記事",
+        "published": "2025-04-15",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "2025/3東京グローバル本社でTJIC開設。日本事業をAI・ビッグデータ・デジタルソリューションで支える。本文英語。"
+      },
+      {
+        "id": "TA3",
+        "url": "https://www.takeda.com/jp/careers/new-grads/",
+        "title": "武田薬品 新卒採用",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "28登録入口あり。募集職務本文は27の研究/GMS/MR等。DD&T直接新卒コースを確認できず。"
+      }
+    ],
+    "suggested_tier": 3,
+    "rank_label": "添付65 武田薬品工業"
+  }
+]

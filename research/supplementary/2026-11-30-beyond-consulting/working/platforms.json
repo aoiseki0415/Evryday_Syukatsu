@@ -1,0 +1,1414 @@
+[
+  {
+    "id": "P01",
+    "company": "日本マイクロソフト",
+    "unit": "カスタマーサクセス",
+    "role": "Cloud Solution Architect（CSA）",
+    "track": "both",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "顧客の技術環境を理解し、クラウド/AI活用の構成設計・展開・実装・定着を担う。",
+    "facts": [
+      {
+        "claim": "新卒職種にCSAを明記。確認した28卒夏プログラムは募集終了。",
+        "source_id": "P-MS-GRAD"
+      },
+      {
+        "claim": "CSAの職務説明に設計・展開・提案実装を明記。",
+        "source_id": "P-MS-CSA"
+      },
+      {
+        "claim": "日本のCopilot CSAは技術説明とチェンジマネジメントを両方担当したと語る。",
+        "source_id": "P-MS-COPILOT"
+      }
+    ],
+    "fit_ai": "高い：AIを業務に使う技術と人・組織の接続に近い。ただしCopilot/Azure担当の選択は未確約。",
+    "fit_it": "高い：アーキテクチャ設計から展開・障害対応を学べる。",
+    "recommendation": "最有力の製品企業側の橋渡し職。研究で重視する技術理解を事業成果へつなぎ、社内外の協働もある。",
+    "difference": "コンサルと近い対顧客活動は残るが、Microsoft製品の価値実現が中心。中立的な技術選択より自社プラットフォームへ寄る。",
+    "limitations": [
+      "新卒CSA/CSAMどちらの配属か、AI担当、実装の本人責任は別確認。",
+      "2025年の個人インタビューを2026年の全CSAの仕事と一般化しない。"
+    ],
+    "japan_evidence": "日本語新卒職務と官公庁担当CSAの一次証言。",
+    "entry": {
+      "status": "28卒制度確認・確認回終了",
+      "detail": "28卒向け2026夏インターンは終了。本選考/追加回は未確認。",
+      "url": "https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-tech"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "日本語職務・技術設計文書・国内の具体職務を確認。技術力の直接測定ではない。"
+    },
+    "sources": [
+      {
+        "id": "P-MS-GRAD",
+        "url": "https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-tech",
+        "title": "日本マイクロソフト 新卒募集要項",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "28卒対象の2026年夏インターン要項。CSA/CSAM・SEを明記。冒頭に本プログラム募集終了とある。別の本選考の現在受付は未確認。",
+        "short_quote": "本プログラムの募集は終了"
+      },
+      {
+        "id": "P-MS-CSA",
+        "url": "https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-work-support-tam",
+        "title": "カスタマーサクセス クラウドソリューションアーキテクト",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "技術環境の把握、アーキテクチャ設計・展開、提案・実装、障害対応と技術コミュニティへの還元を説明。"
+      },
+      {
+        "id": "P-MS-COPILOT",
+        "url": "https://www.microsoft.com/ja-jp/mscorp/mid-career/interview-mauricio",
+        "title": "生成AIとともに切り拓く、お客様への貢献と自己成長",
+        "published": "2025年取材",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "2025年取材。日本のCopilot CSAが技術説明と人的側面、利用促進計画・施策を担当。組織名称に時点注記あり。",
+        "short_quote": "技術的側面と人的側面の両方"
+      },
+      {
+        "id": "P-MS-ARCH",
+        "url": "https://learn.microsoft.com/ja-jp/azure/architecture/ai-ml/ai-get-started",
+        "title": "AI アーキテクチャ設計を始める",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "公式日本語の参照構成・RAG各段階・評価・セキュリティ・運用へのガイダンス。採用や個人担当の証明ではない。"
+      }
+    ],
+    "suggested_tier": 1,
+    "rank_label": "添付例 Microsoft 71（Accenture BC/DC 65）"
+  },
+  {
+    "id": "P02",
+    "company": "日本マイクロソフト",
+    "unit": "技術営業",
+    "role": "Solution Engineer（SE）",
+    "track": "both",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "ビジネスニーズを技術的に具体化し、自社製品の提案・評価を技術面からリードする。",
+    "facts": [
+      {
+        "claim": "28卒要項で技術営業SEを募集職種として明記。",
+        "source_id": "P-MS-GRAD"
+      },
+      {
+        "claim": "技術専門家と営業が協働して国内大企業・行政の業務改善等を支える。",
+        "source_id": "P-MS-SE"
+      }
+    ],
+    "fit_ai": "高い可能性：AI製品担当ならAIの可能性・制約を顧客課題へ翻訳。ただし担当領域未確約。",
+    "fit_it": "高い：構想/提案への接続。ただし本番の構築運用よりプリセールスが中心。",
+    "recommendation": "構想に軸足を置く志向との一致が大きい。CSAとの違いを見て、導入後より提案・技術的具体化を好む場合に適する。",
+    "difference": "売上・自社製品採用へつなぐ役割。幅広い経営課題の独立助言や長期実装を必ず担う職ではない。",
+    "limitations": [
+      "製品/業界の配属とPoC・本番コードの比率は未確認。",
+      "旧説明のSSP/TSPと現行要項のSEの名称差をそのまま残す。"
+    ],
+    "japan_evidence": "日本語の国内大手向け職務。",
+    "entry": {
+      "status": "28卒制度確認・確認回終了",
+      "detail": "確認した夏プログラム終了。次回受付未確認。",
+      "url": "https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-tech"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "CSAと共通の技術基盤。個人SEの担当は未確約。"
+    },
+    "sources": [
+      {
+        "id": "P-MS-GRAD",
+        "url": "https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-tech",
+        "title": "日本マイクロソフト 新卒募集要項",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "28卒対象の2026年夏インターン要項。CSA/CSAM・SEを明記。冒頭に本プログラム募集終了とある。別の本選考の現在受付は未確認。",
+        "short_quote": "本プログラムの募集は終了"
+      },
+      {
+        "id": "P-MS-SE",
+        "url": "https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-work-tech-sales",
+        "title": "大手法人技術営業",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "プリセールスSEが営業と連携し、専門的なソリューション提案で国内企業・行政のDXへ関わる。SSP/TSP表記はページ上の職種説明。"
+      },
+      {
+        "id": "P-MS-ARCH",
+        "url": "https://learn.microsoft.com/ja-jp/azure/architecture/ai-ml/ai-get-started",
+        "title": "AI アーキテクチャ設計を始める",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "公式日本語の参照構成・RAG各段階・評価・セキュリティ・運用へのガイダンス。採用や個人担当の証明ではない。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付例 Microsoft 71"
+  },
+  {
+    "id": "P03",
+    "company": "アマゾンウェブサービスジャパン",
+    "unit": "Solutions Architecture",
+    "role": "Solutions Architect（SA）",
+    "track": "both",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "課題・ボトルネックを把握してAWSサービスを選び、クラウド構成を設計し導入まで伴走する。",
+    "facts": [
+      {
+        "claim": "公式日本新卒サイトは28卒SA本選考受付開始と表示。",
+        "source_id": "P-AWS-SA-GRAD"
+      },
+      {
+        "claim": "公式求人の検索本文は構成選定・設計と実現までの伴走を説明。直接求人取得は404。",
+        "source_id": "P-AWS-SA-JOB"
+      },
+      {
+        "claim": "日本のMLパートナーSAがRAGの構成と比較検証を公開。",
+        "source_id": "P-AWS-RAG"
+      }
+    ],
+    "fit_ai": "高い：AI基盤・RAG等を構想と技術設計へ結び付けられる環境。ただしAI専任新卒ではない。",
+    "fit_it": "非常に高い：課題からシステム全体構成へ進む仕事が中心。",
+    "recommendation": "ITの到達像に直接近く、AIへの展開余地もある。研究の仮説検証を技術選定に活用しやすい。",
+    "difference": "自社クラウドを使う技術職。エンジニアの代わりに全コードを書く職務とは限らず、AWS採用を前提にした提案になる。",
+    "limitations": [
+      "新卒のAI専門配属は未確認。",
+      "採用HPの受付表示と404の個別求人が不一致。提出可能性は要確認。"
+    ],
+    "japan_evidence": "日本新卒SA入口・日本のSAによる日本語技術記事。",
+    "entry": {
+      "status": "28卒受付表示・個別求人取得差あり",
+      "detail": "新卒HPは受付開始表示。10503564直接URLは404のため現行提出可否未確認。",
+      "url": "https://aws.amazon.com/jp/careers/newgraduate/solutionsarchitect/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "構成・比較検証の日本語公開が具体的。"
+    },
+    "sources": [
+      {
+        "id": "P-AWS-SA-GRAD",
+        "url": "https://aws.amazon.com/jp/careers/newgraduate/solutionsarchitect/",
+        "title": "AWS ソリューションアーキテクト 新卒採用",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "28卒本選考受付開始の表示。直リンクのAmazon求人は404で、ログイン後提出可否は未確認。"
+      },
+      {
+        "id": "P-AWS-SA-JOB",
+        "url": "https://amazon.jobs/en-gb/jobs/10503564/2028-aws-solution-architect-field-ags-apj-tech-cs",
+        "title": "2028卒入社 AWS Solution Architect 10503564",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "公式検索本文は課題把握・サービス選定・設計・導入までの伴走を説明。直接取得404。現在提出可能とは断定しない。"
+      },
+      {
+        "id": "P-AWS-RAG",
+        "url": "https://aws.amazon.com/jp/blogs/news/verifying-the-accuracy-contribution-of-advanced-rag-methods-on-rag-systems-built-with-amazon-kendra-and-amazon-bedrock/",
+        "title": "Amazon Kendra / Bedrock のAdvanced RAG精度寄与検証",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "AWS JapanのMLパートナーSAによる構成と比較検証。日本語の技術的発信を確認。個人新卒の同分野配属を保証しない。"
+      }
+    ],
+    "suggested_tier": 1,
+    "rank_label": "添付例 AWS 70"
+  },
+  {
+    "id": "P04",
+    "company": "アマゾンウェブサービスジャパン",
+    "unit": "Professional Services",
+    "role": "ML Engineer／MLを扱う技術コンサルタント",
+    "track": "AI",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "業務フローからAI適用を考え、クラウドインフラ・ML・業務アプリを一貫して実現する。",
+    "facts": [
+      {
+        "claim": "日本新卒ProServeページからML Engineer社員紹介へ接続。",
+        "source_id": "P-AWS-PROSERVE"
+      },
+      {
+        "claim": "研究出身の新卒入社者は生成AIを業務プロセスへ適用し、インフラ・ML・アプリを扱うと説明。",
+        "source_id": "P-AWS-ML"
+      }
+    ],
+    "fit_ai": "非常に高い：AIを手段に実業務の成果へ結び、技術実践と全体設計を両立する実例。",
+    "fit_it": "中～高：クラウド基盤も扱うがML活用が主軸。",
+    "recommendation": "今回の仮定でも強く残る候補。知を使う側へ移った研究出身社員の説明が本人の論理に近い。",
+    "difference": "企業はプロダクト企業だが、この部門は有償コンサルティングであり対顧客支援は強い。「コンサルから離れる度合い」は小さい。",
+    "limitations": [
+      "28卒ML Engineer直接応募・新卒専門配属は未確認。",
+      "紹介社員の学位・経験を本人の応募要件に読み替えない。",
+      "詳細一次証言は公式検索本文。直接抽出不足。"
+    ],
+    "japan_evidence": "日本新卒サイトと国内社員の日本語一次証言。",
+    "entry": {
+      "status": "国内新卒入口あり・28専門受付未確認",
+      "detail": "ProServe新卒ページあり。イベント未定、ML担当への入口/28現行受付未確認。",
+      "url": "https://aws.amazon.com/jp/careers/newgraduate/Proserve/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "インフラからML/アプリを結ぶ職務とRAG検証資料。"
+    },
+    "sources": [
+      {
+        "id": "P-AWS-PROSERVE",
+        "url": "https://aws.amazon.com/jp/careers/newgraduate/Proserve/",
+        "title": "AWS ProServe 新卒採用",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "ML EngineerやCloud Infrastructure Architectなどの社員紹介への導線。イベント日程は未定。28卒当該ML職の現在受付・配属は不明。"
+      },
+      {
+        "id": "P-AWS-ML",
+        "url": "https://aws.amazon.com/jp/careers/teams/professionalservices/employee2/",
+        "title": "AWS ProServe ML Engineer 社員の声",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "2022年新卒入社の研究出身者。生成AIありきにせず業務フローから適用を考え、インフラからML・業務アプリまで扱うとの一次証言。直接本文抽出は不足、公式検索本文で確認。",
+        "short_quote": "業務フローを丁寧にヒアリング"
+      },
+      {
+        "id": "P-AWS-RAG",
+        "url": "https://aws.amazon.com/jp/blogs/news/verifying-the-accuracy-contribution-of-advanced-rag-methods-on-rag-systems-built-with-amazon-kendra-and-amazon-bedrock/",
+        "title": "Amazon Kendra / Bedrock のAdvanced RAG精度寄与検証",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "AWS JapanのMLパートナーSAによる構成と比較検証。日本語の技術的発信を確認。個人新卒の同分野配属を保証しない。"
+      }
+    ],
+    "suggested_tier": 1,
+    "rank_label": "添付例 AWS 70"
+  },
+  {
+    "id": "P05",
+    "company": "アマゾンウェブサービスジャパン",
+    "unit": "Support Engineering",
+    "role": "Cloud Support Engineer",
+    "track": "IT",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "クラウド障害・技術課題を調査・検証し、顧客とサービス開発チームを結んで解決する。",
+    "facts": [
+      {
+        "claim": "日本新卒サイトにSupport Engineeringの入口。",
+        "source_id": "P-AWS-GRAD"
+      },
+      {
+        "claim": "技術問い合わせを同僚・TAM・サービスチームと連携して解決する仕事と説明。",
+        "source_id": "P-AWS-SUPPORT"
+      }
+    ],
+    "fit_ai": "中：AI担当やAIシステムの構想が主務とは未確認。",
+    "fit_it": "高い：稼働システムの制約を実践から深く学ぶ。",
+    "recommendation": "技術の実体を知りたいIT側の志向に合う。まず運用・問題解決を深めたい場合の候補。",
+    "difference": "課題発見や新規構想より、導入済みシステムの問い合わせ/障害解決が中心。SA異動は可能性で確約ではない。",
+    "limitations": [
+      "28卒現在受付と担当サービスは未確認。",
+      "全社業務変革の構想を新卒段階から主担当できる根拠はない。"
+    ],
+    "japan_evidence": "日本語サポート組織と国内新卒導線。",
+    "entry": {
+      "status": "国内新卒入口あり・28受付未確認",
+      "detail": "新卒サイトのサポート入口はあるが28専用現行要項は未確認。",
+      "url": "https://aws.amazon.com/jp/careers/newgraduate/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "職務は具体的。今回確認したサポート資料は技術検証詳細より業務説明が中心。"
+    },
+    "sources": [
+      {
+        "id": "P-AWS-GRAD",
+        "url": "https://aws.amazon.com/jp/careers/newgraduate/",
+        "title": "AWS Japan 新卒採用",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "SAで28卒本選考受付開始の表示。Support/ProServeなど他職種の新卒入口も掲載。本文取得ではナビに偏りがあり、公式検索インデックスで該当表示を確認。"
+      },
+      {
+        "id": "P-AWS-SUPPORT",
+        "url": "https://aws.amazon.com/jp/careers/teams/supportengineering/",
+        "title": "AWS サポートエンジニアリング",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "技術問い合わせ、検証・部門連携、キャリア経路を説明。サポートからSA等への異動制度は可能性で、確約ではない。 追補：直接本文も取得し、実践的な技術習得・課題解決の説明を確認。"
+      },
+      {
+        "id": "P-AWS-JOBS-GRADS",
+        "url": "https://www.amazon.jobs/content/jp/career-programs/university/jobs-for-grads",
+        "title": "Amazon 新卒向けの職務",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "SDEとCloud Support Associateを学生・卒業者向けの機会として紹介。グローバル説明であり国内28専用募集の証明ではない。"
+      }
+    ],
+    "suggested_tier": 3,
+    "rank_label": "添付例 AWS 70"
+  },
+  {
+    "id": "P06",
+    "company": "Google",
+    "unit": "Google Cloud／AI Platform",
+    "role": "AI Customer Engineer",
+    "track": "AI",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "AI活用の技術的障壁を特定し、デモ・技術提案・GTMと製品改善を結ぶ。",
+    "facts": [
+      {
+        "claim": "東京の公式求人はクラウドネイティブ構成の経験6年を要求。",
+        "source_id": "P-GOOGLE-CE"
+      },
+      {
+        "claim": "技術GTM、顧客の技術障壁解消、製品開発チームとの優先度調整を担当。",
+        "source_id": "P-GOOGLE-CE"
+      }
+    ],
+    "fit_ai": "高い：構想・技術評価・製品への知見還元が一致。",
+    "fit_it": "中～高：クラウド統合も扱う。",
+    "recommendation": "仕事内容の適合は高いが、新卒の直接入口として薦めるものではない。将来の目標像として比較する。",
+    "difference": "プリセールス/GTMが中心でGoogle製品の普及に責任。経営全般の中立助言から技術製品の実用化へ重心が移る。",
+    "limitations": [
+      "経験6年のため現時点の通常新卒応募対象ではない。",
+      "Googleグループ能力と国内CE個人の本番開発担当を混同しない。"
+    ],
+    "japan_evidence": "求人が東京・日本語での顧客対応を明記。国内顧客事例もある。",
+    "entry": {
+      "status": "経験者向け・長期参考",
+      "detail": "クラウド構成6年を要求。国内28新卒CE専用入口は未確認。",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/94822628547535558-ai-customer-engineer-ai-platform-google-cloud-japanese"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "一部あり",
+      "detail": "求人英語。日本語の国内AI基盤事例あり。"
+    },
+    "sources": [
+      {
+        "id": "P-GOOGLE-CE",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/94822628547535558-ai-customer-engineer-ai-platform-google-cloud-japanese",
+        "title": "AI Customer Engineer, AI Platform, Google Cloud (Japanese)",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "東京・経験者。クラウドネイティブ構成6年を要求。AI採用の技術的障壁、デモ、技術GTMと製品チームへの還元を担当。"
+      },
+      {
+        "id": "P-GOOGLE-TOYOTA",
+        "url": "https://cloud.google.com/blog/ja/topics/customers/toyota-develops-and-operates-its-ai-platform-in-a-hybrid-cloud/?hl=ja",
+        "title": "トヨタ：現場がモデル生成できるAIプラットフォームを開発・運用",
+        "published": "2023-06-23",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "日本語で国内AI基盤内製・ハイブリッドクラウドの具体例。顧客自身の活動で、Googleの希望職務が全工程を担当した証明ではない。 追補：hl=ja付き正規URLで直接本文取得に成功。GKE/Anthos/CI・脆弱性確認の構成まで確認。"
+      }
+    ],
+    "suggested_tier": 3,
+    "rank_label": "添付例 Google 73"
+  },
+  {
+    "id": "P07",
+    "company": "Google",
+    "unit": "Google Cloud／Generative AI",
+    "role": "Forward Deployed Engineer",
+    "track": "AI",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "顧客のAIプロトタイプを、既存基盤統合・評価・可観測性を備えた本番システムへ作り込む。",
+    "facts": [
+      {
+        "claim": "公式検索本文に東京、Python/ML5年、RAG/外部ツール統合の経験を記載。",
+        "source_id": "P-GOOGLE-FDE"
+      },
+      {
+        "claim": "本番AI構築で得た現場知見をGoogle製品ロードマップへ戻すと説明。",
+        "source_id": "P-GOOGLE-FDE"
+      }
+    ],
+    "fit_ai": "非常に高い：実装・評価の知見を上位設計や製品へ戻す点が本人の重視点と直結。",
+    "fit_it": "高い：既存API・データ・セキュリティとの統合が重要。",
+    "recommendation": "活動内容は最も近い部類。ただし長期参考枠。新卒で目指せるとは書かない。",
+    "difference": "顧客の現場で構築する点はコンサルに近いが、AI製品の技術実装と製品改善が主責任。",
+    "limitations": [
+      "5年経験要求。",
+      "公式検索では本文を確認したが直接取得はJob not found。募集継続は未確認。"
+    ],
+    "japan_evidence": "公式検索本文に東京・日英要件。",
+    "entry": {
+      "status": "経験者向け・求人存続未確認",
+      "detail": "Python/ML5年。新卒入口ではない。",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/116466339920388806-forward-deployed-engineer-generative-ai-google-cloud-japanese-english?page=12&sort_by=date"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "一部あり",
+      "detail": "職務の評価/統合/本番化が具体的。採用本文は英語。"
+    },
+    "sources": [
+      {
+        "id": "P-GOOGLE-FDE",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/116466339920388806-forward-deployed-engineer-generative-ai-google-cloud-japanese-english?page=12&sort_by=date",
+        "title": "Forward Deployed Engineer, Generative AI, Google Cloud (Japanese, English)",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "公式検索本文で東京の職務とPython/ML5年要件、構築・評価・本番移行を確認。直接取得はJob not found。現在求人の存続は未確認。"
+      },
+      {
+        "id": "P-GOOGLE-CE",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/94822628547535558-ai-customer-engineer-ai-platform-google-cloud-japanese",
+        "title": "AI Customer Engineer, AI Platform, Google Cloud (Japanese)",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "東京・経験者。クラウドネイティブ構成6年を要求。AI採用の技術的障壁、デモ、技術GTMと製品チームへの還元を担当。"
+      },
+      {
+        "id": "P-GOOGLE-TOYOTA",
+        "url": "https://cloud.google.com/blog/ja/topics/customers/toyota-develops-and-operates-its-ai-platform-in-a-hybrid-cloud/?hl=ja",
+        "title": "トヨタ：現場がモデル生成できるAIプラットフォームを開発・運用",
+        "published": "2023-06-23",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "日本語で国内AI基盤内製・ハイブリッドクラウドの具体例。顧客自身の活動で、Googleの希望職務が全工程を担当した証明ではない。 追補：hl=ja付き正規URLで直接本文取得に成功。GKE/Anthos/CI・脆弱性確認の構成まで確認。"
+      }
+    ],
+    "suggested_tier": 3,
+    "rank_label": "添付例 Google 73"
+  },
+  {
+    "id": "P08",
+    "company": "セールスフォース・ジャパン",
+    "unit": "Solutions Engineering",
+    "role": "Solution Engineer",
+    "track": "both",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "顧客業務に合わせたデモを作り、技術的観点から製品導入を提案する。",
+    "facts": [
+      {
+        "claim": "日本新卒FutureforceのSEは、顧客業務に合わせたデモ作成と技術的営業提案を担う。",
+        "source_id": "P-SF-GRAD"
+      },
+      {
+        "claim": "日本でAgentforce/データ基盤を使う国内事例と技術方針を公表。",
+        "source_id": "P-SF-TOKYO"
+      }
+    ],
+    "fit_ai": "高い可能性：AIエージェントを業務へ結ぶ。ただしAgentforce担当は未確約。",
+    "fit_it": "高い：CRM/業務データとシステムの接続を構想。",
+    "recommendation": "構想と技術の橋渡しを、実際のデモ作成で確かめられる。AI志向を自社製品企業で実現する入口。",
+    "difference": "プリセールスが主で、自社CRM/AIの採用促進が目的。導入後の全社変革や運用を必ず持つわけではない。",
+    "limitations": [
+      "28卒の現在募集と採用部門はポータル確認が必要。",
+      "国内事例を本人の実装担当保証にしない。"
+    ],
+    "japan_evidence": "日本語新卒職務・国内Agentforce事例。",
+    "entry": {
+      "status": "国内新卒制度あり・28受付未確認",
+      "detail": "Futureforce公式入口あり。確認した個別SE求人は27卒のものもあり28へ流用しない。",
+      "url": "https://www.salesforce.com/jp/company/careers/university-homepage/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "技術構成と日本での実運用例を確認。"
+    },
+    "sources": [
+      {
+        "id": "P-SF-GRAD",
+        "url": "https://www.salesforce.com/jp/company/careers/university-homepage/",
+        "title": "Salesforce 新卒採用 Futureforce",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "SE、CSG、Marketing Cloud/Data Cloud技術サポートの活動を区別。採用導線あり。卒業年度と現在募集はポータル側確認が必要。",
+        "short_quote": "製品のデモ作成"
+      },
+      {
+        "id": "P-SF-TOKYO",
+        "url": "https://www.salesforce.com/jp/news/press-releases/2026/06/09/agentforce-world-tour-tokyo2026/",
+        "title": "Agentforce World Tour Tokyo 2026",
+        "published": "2026-06-09",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "国内のホンダ等の顧客事例とCustomer Zero方針を紹介。全ての社員がその設計開発を担当する証明ではない。"
+      },
+      {
+        "id": "P-SF-HELP",
+        "url": "https://www.salesforce.com/jp/news/stories/agentforce-on-salesforce-help-japan/",
+        "title": "Salesforce HelpでAgentforce日本語サポート開始",
+        "published": "2025-06-23",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "構造化/非構造化データ、トピックとアクション、ガードレール、継続モニタリングを説明。自社運用の具体例。"
+      }
+    ],
+    "suggested_tier": 1,
+    "rank_label": "添付例 Salesforce 66"
+  },
+  {
+    "id": "P09",
+    "company": "セールスフォース・ジャパン",
+    "unit": "Customer Success Group／Marketing Cloud・Data Cloud",
+    "role": "Technical Support Engineer",
+    "track": "IT",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "導入済み製品の技術課題を解き、営業・CSG・開発と連携して長期利用を支える。",
+    "facts": [
+      {
+        "claim": "FutureforceはCSGの技術サポート/活用支援とMarketing Cloud/Data Cloudの技術サポートを説明。",
+        "source_id": "P-SF-GRAD"
+      },
+      {
+        "claim": "自社ヘルプでData CloudとAgentforceを結び、日本語応答と人への引継ぎ、品質監視を実装した。",
+        "source_id": "P-SF-HELP"
+      }
+    ],
+    "fit_ai": "中：AIを活用する職場の可能性はあるが、TSEがAI実装主担当とは確認できない。",
+    "fit_it": "高い：製品・データ・運用課題を深く理解する。",
+    "recommendation": "実践知の習得とチーム協働を重視する場合に適する。AI志向への一致はSE/FDEより弱い。",
+    "difference": "提案・構想より利用後の技術問題解決。AI導入の企画主担当とは別。",
+    "limitations": [
+      "28卒専用受付未確認。",
+      "自社Agentforce導入を当該新卒TSEの担当活動と同一視しない。"
+    ],
+    "japan_evidence": "日本語新卒ページに当該職務と関係者協働の説明。",
+    "entry": {
+      "status": "国内新卒制度あり・28受付未確認",
+      "detail": "Futureforceから職種/年度別募集を要確認。",
+      "url": "https://www.salesforce.com/jp/company/careers/university-homepage/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "自社ヘルプの構成・ガードレール・監視説明は具体的。"
+    },
+    "sources": [
+      {
+        "id": "P-SF-GRAD",
+        "url": "https://www.salesforce.com/jp/company/careers/university-homepage/",
+        "title": "Salesforce 新卒採用 Futureforce",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "SE、CSG、Marketing Cloud/Data Cloud技術サポートの活動を区別。採用導線あり。卒業年度と現在募集はポータル側確認が必要。",
+        "short_quote": "製品のデモ作成"
+      },
+      {
+        "id": "P-SF-HELP",
+        "url": "https://www.salesforce.com/jp/news/stories/agentforce-on-salesforce-help-japan/",
+        "title": "Salesforce HelpでAgentforce日本語サポート開始",
+        "published": "2025-06-23",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "構造化/非構造化データ、トピックとアクション、ガードレール、継続モニタリングを説明。自社運用の具体例。"
+      },
+      {
+        "id": "P-SF-TOKYO",
+        "url": "https://www.salesforce.com/jp/news/press-releases/2026/06/09/agentforce-world-tour-tokyo2026/",
+        "title": "Agentforce World Tour Tokyo 2026",
+        "published": "2026-06-09",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "国内のホンダ等の顧客事例とCustomer Zero方針を紹介。全ての社員がその設計開発を担当する証明ではない。"
+      }
+    ],
+    "suggested_tier": 3,
+    "rank_label": "添付例 Salesforce 66"
+  },
+  {
+    "id": "P10",
+    "company": "セールスフォース・ジャパン",
+    "unit": "Agentforce／Forward Deployed Engineering",
+    "role": "Forward Deployed Engineer",
+    "track": "AI",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "Agentforce/LLMの業務ワークフローを設計・開発し、本番導入から継続最適化をリードする。",
+    "facts": [
+      {
+        "claim": "東京の公式求人検索本文に5年以上のエンドツーエンド実装経験を要求。",
+        "source_id": "P-SF-FDE"
+      },
+      {
+        "claim": "構想から導入・最適化、LLM/データ統合を扱うと記載。",
+        "source_id": "P-SF-FDE"
+      }
+    ],
+    "fit_ai": "非常に高い：AIを課題解決に実装し、技術判断と改善を一貫して担当。",
+    "fit_it": "高い：データ/既存システム連携まで含む。",
+    "recommendation": "新卒の直接応募先ではなく、本人が望む仕事内容の将来像として有用。",
+    "difference": "売上組織内の技術実装職。顧客支援は残り、Salesforce基盤が中心。",
+    "limitations": [
+      "5年以上要件で新卒用ではない。",
+      "日本語URLにも英語部分が多く、直接本文抽出不可。公式検索本文確認に留まる。"
+    ],
+    "japan_evidence": "勤務地東京・日英要件。国内の製品利用事例あり。",
+    "entry": {
+      "status": "経験者向け・長期参考",
+      "detail": "5年以上。国内28新卒FDE入口は未確認。",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/ja-JP/External_Career_Site/job/Forward-Deployed-Engineer--Multiple-Levels-_JR355047"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "一部あり",
+      "detail": "国内事例と構成は日本語、求人は日英混在。"
+    },
+    "sources": [
+      {
+        "id": "P-SF-FDE",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/ja-JP/External_Career_Site/job/Forward-Deployed-Engineer--Multiple-Levels-_JR355047",
+        "title": "Salesforce Forward Deployed Engineer JR355047",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "東京。5年以上の経験者向け。Agentforce/LLMを使い初期構想から導入・継続最適化まで。直接本文抽出なし、公式検索本文で確認。"
+      },
+      {
+        "id": "P-SF-HELP",
+        "url": "https://www.salesforce.com/jp/news/stories/agentforce-on-salesforce-help-japan/",
+        "title": "Salesforce HelpでAgentforce日本語サポート開始",
+        "published": "2025-06-23",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "構造化/非構造化データ、トピックとアクション、ガードレール、継続モニタリングを説明。自社運用の具体例。"
+      },
+      {
+        "id": "P-SF-TOKYO",
+        "url": "https://www.salesforce.com/jp/news/press-releases/2026/06/09/agentforce-world-tour-tokyo2026/",
+        "title": "Agentforce World Tour Tokyo 2026",
+        "published": "2026-06-09",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "国内のホンダ等の顧客事例とCustomer Zero方針を紹介。全ての社員がその設計開発を担当する証明ではない。"
+      }
+    ],
+    "suggested_tier": 3,
+    "rank_label": "添付例 Salesforce 66"
+  },
+  {
+    "id": "P11",
+    "company": "SAPジャパン",
+    "unit": "Enterprise Cloud Services／STAR",
+    "role": "Digital Customer Engagement Manager",
+    "track": "IT",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "SAPクラウド移行の技術的課題を扱い、構成・性能・セキュリティ・運用を顧客とつなぐ。",
+    "facts": [
+      {
+        "claim": "公式検索に28卒STAR DCEMの東京求人を確認。",
+        "source_id": "P-SAP-STAR"
+      },
+      {
+        "claim": "同求人はクラウド移行時の構成・可用性・性能・運用の技術課題を説明。",
+        "source_id": "P-SAP-STAR"
+      }
+    ],
+    "fit_ai": "中：AIを組み込む業務基盤への接点はあるが、AI構想が主務とは未確認。",
+    "fit_it": "高い：企業基盤のクラウド化と継続運用に近い。",
+    "recommendation": "技術と業務を結ぶIT側の候補。国内28学生の明示がある点は魅力だが、雇用形態・移行条件を先に確認したい。",
+    "difference": "SAP基盤の継続的な運営・移行へ重心。幅広い経営コンサルではなくプロダクトのクラウドライフサイクルに寄る。",
+    "limitations": [
+      "求人はRegular Part Time。通常新卒正社員採用と混同しない。",
+      "直接取得は求人一覧へ転送。受付継続・STARから正社員への条件未確認。"
+    ],
+    "japan_evidence": "公式検索本文が東京/日本在住・日本勤務条件と日本語職務を含む。",
+    "entry": {
+      "status": "28卒学生プログラム確認・受付/移行未確認",
+      "detail": "2028Grads表記だが直接取得は一覧へ転送。Part Time学生プログラムで正社員確約なし。",
+      "url": "https://jobs.sap.com/job/Tokyo-SAP-Student-Training-and-Rotation-%28STAR%29-Program-Digital-Customer-Engagement-Manager%282028Grads%29-Toky-100-0004/1430643433/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "職務は技術運用の具体項目、製品/国内事例は別根拠。"
+    },
+    "sources": [
+      {
+        "id": "P-SAP-STAR",
+        "url": "https://jobs.sap.com/job/Tokyo-SAP-Student-Training-and-Rotation-%28STAR%29-Program-Digital-Customer-Engagement-Manager%282028Grads%29-Toky-100-0004/1430643433/",
+        "title": "SAP STAR Digital Customer Engagement Manager 2028Grads",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "search_only",
+        "summary": "東京、28卒/27秋卒学生向けの技術系STAR。クラウド移行に伴う構成・可用性・セキュリティ・性能・運用課題を説明。直接取得は総合求人へ転送。募集継続・正社員移行条件は未確認。"
+      },
+      {
+        "id": "P-SAP-JOULE",
+        "url": "https://www.sap.com/japan/products/artificial-intelligence/joule-studio.html",
+        "title": "Joule Studio",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "SAP/非SAPシステムにまたがるエージェント・ワークフロー構築、データと業務コンテキスト、運用ガバナンスを公式日本語で説明。製品説明。"
+      },
+      {
+        "id": "P-SAP-TOYOTA",
+        "url": "https://news.sap.com/japan/2026/06/sap-japan-customer-award-2025/",
+        "title": "SAP Japan Customer Award 2025",
+        "published": "2026-06-09",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "トヨタの人事でSAP FDE枠組みを使いSamurAIのAI新機能本番稼働。SAPエンジニアが現場で共創するアプローチと説明。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付例 SAP 67"
+  },
+  {
+    "id": "P12",
+    "company": "SAPジャパン",
+    "unit": "Solution Advisory／Customer Success Academy",
+    "role": "Solution Advisor",
+    "track": "both",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "業務知見と製品技術を使い、顧客のビジネス変革に向けたソリューションを示す。",
+    "facts": [
+      {
+        "claim": "Academy公式説明はSolution Advisoryを技術とビジネスの橋渡しとして位置付ける。",
+        "source_id": "P-SAP-ACADEMY-GUIDE"
+      },
+      {
+        "claim": "確認した日本の2027年3月入社求人は現在filled表示。",
+        "source_id": "P-SAP-ACADEMY"
+      },
+      {
+        "claim": "トヨタではSAPのFDE枠組みにより人事AI機能を本番化。Solution Advisor自身の担当証明とは別。",
+        "source_id": "P-SAP-TOYOTA"
+      }
+    ],
+    "fit_ai": "高い可能性：業務文脈とAIを結ぶ。ただしAI担当や実装参加は未確約。",
+    "fit_it": "高い：ERP・データ・業務の全体構想に近い。",
+    "recommendation": "構想に軸足を置きつつ業務の具体を理解したい場合に適合。技術実装そのものを重視するなら他候補より要確認。",
+    "difference": "SAP業務アプリの価値提案が中心。実装担当はパートナー/FDE等との分担になり得る。",
+    "limitations": [
+      "一般Academy案内は通常2–3年経験を想定。日本28新卒直接入口を確認できていない。",
+      "確認済み2027回はfilled。"
+    ],
+    "japan_evidence": "日本のAcademy求人と国内AI事例は確認。",
+    "entry": {
+      "status": "確認回終了・28新卒入口未確認",
+      "detail": "2027-03入社の国内Academy求人はfilled。一般案内の経験要件は個別で再確認。",
+      "url": "https://careers.sap.com/job/Tokyo-All-programs-Academy-for-Customer-Success-JAPAN-(Hybrid)-Toky-100-0004/1426534433/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "国内AI本番事例と日本語の設計/構築製品説明あり。"
+    },
+    "sources": [
+      {
+        "id": "P-SAP-ACADEMY",
+        "url": "https://careers.sap.com/job/Tokyo-All-programs-Academy-for-Customer-Success-JAPAN-(Hybrid)-Toky-100-0004/1426534433/",
+        "title": "SAP Academy for Customer Success JAPAN",
+        "published": "2026-09-12",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "公式検索本文に2027-03入社/2026-11-10選考イベント等。直接取得はposition filled。28新卒用ではない。"
+      },
+      {
+        "id": "P-SAP-ACADEMY-GUIDE",
+        "url": "https://jobs.sap.com/en/students-and-graduates/academies/academy-for-customer-success/",
+        "title": "SAP Academy for Customer Success",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "Solution Advisoryをビジネス知見・技術知見を使う職務として説明。一般要項は通常2–3年経験を想定。国内28新卒の入口とはしない。"
+      },
+      {
+        "id": "P-SAP-TOYOTA",
+        "url": "https://news.sap.com/japan/2026/06/sap-japan-customer-award-2025/",
+        "title": "SAP Japan Customer Award 2025",
+        "published": "2026-06-09",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "トヨタの人事でSAP FDE枠組みを使いSamurAIのAI新機能本番稼働。SAPエンジニアが現場で共創するアプローチと説明。"
+      },
+      {
+        "id": "P-SAP-JOULE",
+        "url": "https://www.sap.com/japan/products/artificial-intelligence/joule-studio.html",
+        "title": "Joule Studio",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "SAP/非SAPシステムにまたがるエージェント・ワークフロー構築、データと業務コンテキスト、運用ガバナンスを公式日本語で説明。製品説明。"
+      }
+    ],
+    "suggested_tier": 3,
+    "rank_label": "添付例 SAP 67"
+  },
+  {
+    "id": "P13",
+    "company": "日本オラクル",
+    "unit": "Cloud／Solution Engineering",
+    "role": "Solution Engineer",
+    "track": "both",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "営業と協働し、顧客課題に合うOracle技術の提案を設計する。",
+    "facts": [
+      {
+        "claim": "日本語の学生・新卒向けページにSEを紹介し、技術とビジネスの両方を必要とする。",
+        "source_id": "P-ORACLE-GRAD"
+      },
+      {
+        "claim": "国内の厚労省事例は意味検索稼働とRAGの段階的構築、DB/クラウド/アプリ/権限を説明。",
+        "source_id": "P-ORACLE-MHLW"
+      }
+    ],
+    "fit_ai": "高い可能性：AI・データ・業務システムを結ぶ構成提案。ただしAI担当未確約。",
+    "fit_it": "高い：DB/クラウド/業務の組合せを考える。",
+    "recommendation": "技術を企業・行政の業務成果へ変える点が合う。ITとAIの接点を具体案件で見られる。",
+    "difference": "Oracle製品群の価値提案が中心。製品中立性より自社技術への深さ。実装の責任範囲は個別確認。",
+    "limitations": [
+      "国内28新卒SEの現在受付・専門配属は未確認。",
+      "厚労省の対話RAGは記事時点で稼働目標であり完了と書かない。"
+    ],
+    "japan_evidence": "日本語新卒入口と国内行政の構成事例。",
+    "entry": {
+      "status": "新卒制度あり・国内28職種別受付未確認",
+      "detail": "学生新卒ページから求人検索へ。28卒専用国内SE要項未確認。",
+      "url": "https://www.oracle.com/jp/careers/students-grads/"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "国内の意味検索/RAG構成とセキュリティ説明が具体的。"
+    },
+    "sources": [
+      {
+        "id": "P-ORACLE-GRAD",
+        "url": "https://www.oracle.com/jp/careers/students-grads/",
+        "title": "Oracle 学生・新卒向け",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "日本語新卒入口にITコンサル・ソリューションエンジニアを紹介。SEは技術とビジネスを使い営業とニーズを結ぶ。国内28職種別受付は未確認。"
+      },
+      {
+        "id": "P-ORACLE-SE",
+        "url": "https://www.oracle.com/jp/careers/opportunities/sales/",
+        "title": "Oracle セールスとソリューションエンジニア",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "クラウド/DB/アプリ等の営業組織と技術専門家によるビジネス課題対応を紹介。新卒SEの製品配属とは別。"
+      },
+      {
+        "id": "P-ORACLE-MHLW",
+        "url": "https://www.oracle.com/jp/news/announcement/ministry-of-health-labour-and-welfare-to-otptimize-information-by-oracle-ai-services-2026-07-07/",
+        "title": "厚生労働省、OracleのAIサービスで情報公開等事務を効率化",
+        "published": "2026-07-07",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "意味検索は2026-04稼働。対話RAGは7月稼働目標と記載。Database/OCI/APEX/権限制御まで構成説明。後者の完了は本記事から断定しない。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付例 日本Oracle 65"
+  },
+  {
+    "id": "P14",
+    "company": "シスコシステムズ",
+    "unit": "Sales Engineering",
+    "role": "Associate Solutions Engineer",
+    "track": "IT",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "課題ヒアリング、設計・PoC・デモで最適なネットワーク/セキュリティ/クラウド等を提案する。",
+    "facts": [
+      {
+        "claim": "国内28新卒本選考にSEを掲載。",
+        "source_id": "P-CISCO-GRAD"
+      },
+      {
+        "claim": "要件整理、設計検証PoC、製品デモの活動を職務に明記。",
+        "source_id": "P-CISCO-SE"
+      }
+    ],
+    "fit_ai": "中：AI基盤/自動化は対象に入るが、業務AIの実装が中心とは未確認。",
+    "fit_it": "高い：技術を検証して構想を裏付けるプリセールス。",
+    "recommendation": "IT側の構想志向に合う。CEと比較して提案の比率を重視する場合に選ぶ。",
+    "difference": "Cisco技術を用いた提案へ集中。製品導入後の構築・運用リードはCEと役割が異なる。",
+    "limitations": [
+      "本人の希望専門領域・AI案件比率は未確認。"
+    ],
+    "japan_evidence": "日本語の国内職務と東京28採用。",
+    "entry": {
+      "status": "28卒本選考公開",
+      "detail": "東京・全学部・就業0–3年未満等。応募後2週間以内ES。定員終了の可能性あり。",
+      "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/cisco-new-graduate-recruitment.html"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 2,
+      "japanese": "あり",
+      "detail": "職務とPoCの活動が具体的。今回の主証拠は採用/社員記事。"
+    },
+    "sources": [
+      {
+        "id": "P-CISCO-GRAD",
+        "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/cisco-new-graduate-recruitment.html",
+        "title": "Cisco 2028年度新卒本選考",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "東京勤務、28年3月まで卒業、ビジネス日本語、就業0–3年未満、全学部。SE/CE/TCEを募集。定員等で予告なく終了あり。"
+      },
+      {
+        "id": "P-CISCO-SE",
+        "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/associate-solutions-engineer.html",
+        "title": "Cisco ソリューションズエンジニア職",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "ビジネス課題把握、IT環境分析、設計・PoC・デモ・提案を担うプリセールス。"
+      },
+      {
+        "id": "P-CISCO-INTERVIEW",
+        "url": "https://gblogs.cisco.com/jp/2024/02/interview-with-employees-why-i-chose-cisco/",
+        "title": "Cisco CX社員インタビュー",
+        "published": "2024-02-08",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "新卒のCEが実機検証の蓄積で提案力を得た経験、AI研究出身者の導入/運用支援、チーム成果を語る。個人証言で全職場保証ではない。"
+      },
+      {
+        "id": "P-CISCO-HOSPITAL",
+        "url": "https://www.cisco.com/c/dam/global/ja_jp/about/case-studies-customer-success-stories/pdf/kasugai-municipal-hospital.pdf",
+        "title": "Cisco UCS導入事例：春日井市民病院",
+        "published": "2025（資料著作権表示）",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "国内病院でUCS/NVIDIA GPU/オープンLLM/データ統合を組み合わせて生成AIサービスを内製運用。Ciscoが構成検証と開発時の技術課題を支援。本人職種の担当保証とは別。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付例 Cisco 69"
+  },
+  {
+    "id": "P15",
+    "company": "シスコシステムズ",
+    "unit": "Customer Experience（CX）／Professional Services",
+    "role": "Consulting Engineer",
+    "track": "IT",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "課題言語化、要件定義・設計、実機検証・構築支援から運用改善まで一貫して担当する。",
+    "facts": [
+      {
+        "claim": "職務に上流整理、設計、AI/自動化を使う運用改善を明記。",
+        "source_id": "P-CISCO-CE"
+      },
+      {
+        "claim": "国内新卒CE社員は実機検証で知識を積み、AI研究出身者も導入/運用を担当したと語る。",
+        "source_id": "P-CISCO-INTERVIEW"
+      },
+      {
+        "claim": "28年度の国内新卒募集にCEを掲載。",
+        "source_id": "P-CISCO-GRAD"
+      }
+    ],
+    "fit_ai": "中～高：AI/自動化の活用余地はあるが、基盤・ネットワーク側が主。",
+    "fit_it": "非常に高い：開発メーカーの技術知見を得て構想・設計・運用へ接続できる。",
+    "recommendation": "IT側では非常に有力。手を動かして初めて深く理解できるという本人の考えに、若手の具体的な実機経験が合う。",
+    "difference": "コンサル企業ではないが当該職務は有償技術コンサル。経営全般よりインフラの設計/実現が中心。",
+    "limitations": [
+      "生成AI業務変革の専任を保証しない。",
+      "個人インタビューの裁量や文化を全CEの保証にしない。"
+    ],
+    "japan_evidence": "日本顧客向け職務・28東京採用・国内新卒一次証言。",
+    "entry": {
+      "status": "28卒本選考公開",
+      "detail": "28年3月まで卒業等、全学部。希望職種は書類通過後提出。",
+      "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/cisco-new-graduate-recruitment.html"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "設計/検証/運用の具体、若手の実機学習を確認。"
+    },
+    "sources": [
+      {
+        "id": "P-CISCO-GRAD",
+        "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/cisco-new-graduate-recruitment.html",
+        "title": "Cisco 2028年度新卒本選考",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "東京勤務、28年3月まで卒業、ビジネス日本語、就業0–3年未満、全学部。SE/CE/TCEを募集。定員等で予告なく終了あり。"
+      },
+      {
+        "id": "P-CISCO-CE",
+        "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/consulting-engineer.html",
+        "title": "Cisco コンサルティングエンジニア職",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "上流の言語化、要件定義・設計、運用改善、検証・構築支援を日本顧客へ提供。ネットワーク中心にAI/自動化等と協働。"
+      },
+      {
+        "id": "P-CISCO-INTERVIEW",
+        "url": "https://gblogs.cisco.com/jp/2024/02/interview-with-employees-why-i-chose-cisco/",
+        "title": "Cisco CX社員インタビュー",
+        "published": "2024-02-08",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "新卒のCEが実機検証の蓄積で提案力を得た経験、AI研究出身者の導入/運用支援、チーム成果を語る。個人証言で全職場保証ではない。"
+      },
+      {
+        "id": "P-CISCO-HOSPITAL",
+        "url": "https://www.cisco.com/c/dam/global/ja_jp/about/case-studies-customer-success-stories/pdf/kasugai-municipal-hospital.pdf",
+        "title": "Cisco UCS導入事例：春日井市民病院",
+        "published": "2025（資料著作権表示）",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "国内病院でUCS/NVIDIA GPU/オープンLLM/データ統合を組み合わせて生成AIサービスを内製運用。Ciscoが構成検証と開発時の技術課題を支援。本人職種の担当保証とは別。"
+      }
+    ],
+    "suggested_tier": 1,
+    "rank_label": "添付例 Cisco 69"
+  },
+  {
+    "id": "P16",
+    "company": "シスコシステムズ",
+    "unit": "Customer Experience／Technical Assistance Center",
+    "role": "Technical Consulting Engineer（TCE）",
+    "track": "IT",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "運用中の高度な障害をログ分析・再現検証で究明し、海外開発と解決する。",
+    "facts": [
+      {
+        "claim": "TCEの主務は運用フェーズの高度な技術課題・トラブルシューティング。",
+        "source_id": "P-CISCO-TCE"
+      },
+      {
+        "claim": "国内28新卒職種としてTCEを掲載。",
+        "source_id": "P-CISCO-GRAD"
+      }
+    ],
+    "fit_ai": "低～中：AI/自動化の利用はあるがAI導入構想の中心職務ではない。",
+    "fit_it": "高い：実践的な技術深度を得る。",
+    "recommendation": "研究での検証・根本原因追究を仕事に生かせる。IT構想へ進みたい志向との距離も明示して比較する。",
+    "difference": "戦略・新規設計より障害解決が中心。社会への価値は主に業務継続性・品質から生まれる。",
+    "limitations": [
+      "構想/全社変革を本人が直接担う道筋は未確認。"
+    ],
+    "japan_evidence": "日本語詳細職務と東京28募集。",
+    "entry": {
+      "status": "28卒本選考公開",
+      "detail": "国内28新卒募集の技術職の一つ。",
+      "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/cisco-new-graduate-recruitment.html"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "あり",
+      "detail": "ログ/再現検証・海外開発連携を具体化。"
+    },
+    "sources": [
+      {
+        "id": "P-CISCO-GRAD",
+        "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/cisco-new-graduate-recruitment.html",
+        "title": "Cisco 2028年度新卒本選考",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "東京勤務、28年3月まで卒業、ビジネス日本語、就業0–3年未満、全学部。SE/CE/TCEを募集。定員等で予告なく終了あり。"
+      },
+      {
+        "id": "P-CISCO-TCE",
+        "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/technical-consulting-engineer.html",
+        "title": "Cisco テクニカルコンサルティングエンジニア職",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "運用フェーズの高度な障害対応。ログ分析・再現検証で原因特定し、海外開発/サポートと協働。"
+      },
+      {
+        "id": "P-CISCO-TAC",
+        "url": "https://gblogs.cisco.com/jp/2024/03/interview-with-employees-why-i-chose-cisco-vol2/",
+        "title": "Cisco TAC社員インタビュー",
+        "published": "2024-03",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "CXテクニカルアシスタンスセンターの社員による仕事と働き方。"
+      },
+      {
+        "id": "P-CISCO-HOSPITAL",
+        "url": "https://www.cisco.com/c/dam/global/ja_jp/about/case-studies-customer-success-stories/pdf/kasugai-municipal-hospital.pdf",
+        "title": "Cisco UCS導入事例：春日井市民病院",
+        "published": "2025（資料著作権表示）",
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "国内病院でUCS/NVIDIA GPU/オープンLLM/データ統合を組み合わせて生成AIサービスを内製運用。Ciscoが構成検証と開発時の技術課題を支援。本人職種の担当保証とは別。"
+      }
+    ],
+    "suggested_tier": 3,
+    "rank_label": "添付例 Cisco 69"
+  },
+  {
+    "id": "P17",
+    "company": "アマゾンジャパン",
+    "unit": "International Stores／JP Manga・Search・Stores Tech等",
+    "role": "Software Development Engineer",
+    "track": "IT",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "自社ECの検索・決済・越境購買等の製品/基盤を設計・開発・運用し、AI開発手法も使う。",
+    "facts": [
+      {
+        "claim": "28/29卒向け2027夏東京8–12週SDEインターンを公式公開。",
+        "source_id": "P-AMAZON-SDE"
+      },
+      {
+        "claim": "日本の開発チームが多地域共通能力を作り、設計・実装・CI/CD・本番運用を担当。",
+        "source_id": "P-AMAZON-SDE"
+      }
+    ],
+    "fit_ai": "中～高：AIで開発/運用を変える。ただし業務AI構想そのものが主務とは限らない。",
+    "fit_it": "非常に高い：実装運用の知見をシステムの設計に戻す自社プロダクト開発。",
+    "recommendation": "今回前提を外すことで現れる有力候補。外部顧客の導入支援を介さず、作ったシステムが利用者へ直接届く。",
+    "difference": "プロダクトを長く所有し改善する立場。複数企業への助言ではなく、一つの事業/製品と本番運用への責任が強い。",
+    "limitations": [
+      "インターンは正社員オファー・特定チーム配属の保証ではない。",
+      "データ構造/アルゴリズム/OOP等の基礎準備が必要。"
+    ],
+    "japan_evidence": "東京の日本開発組織と28/29卒求人が明示。",
+    "entry": {
+      "status": "28/29卒インターン公開",
+      "detail": "2027年6–9月の8–12週、東京オンサイト。正社員28卒応募とは別。",
+      "url": "https://www.amazon.jobs/en/jobs/10503558/class-of-2028-2029-internship-software-development-engineers-amazon-international-stores"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "一部あり",
+      "detail": "公式求人は英語で設計/運用要件が具体的。日本語の同チーム技術本文は今回未確認。"
+    },
+    "sources": [
+      {
+        "id": "P-AMAZON-SDE",
+        "url": "https://www.amazon.jobs/en/jobs/10503558/class-of-2028-2029-internship-software-development-engineers-amazon-international-stores",
+        "title": "Amazon International Stores SDE 28/29卒インターン 10503558",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "東京、2027夏8–12週。JP Manga/Search/Stores Tech等の日本開発組織。設計開発運用、AI開発支援、CI/CD・オンコール。正社員オファー保証ではない。"
+      },
+      {
+        "id": "P-AWS-JOBS-GRADS",
+        "url": "https://www.amazon.jobs/content/jp/career-programs/university/jobs-for-grads",
+        "title": "Amazon 新卒向けの職務",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "SDEとCloud Support Associateを学生・卒業者向けの機会として紹介。グローバル説明であり国内28専用募集の証明ではない。"
+      },
+      {
+        "id": "P-AMAZON-TOKYO",
+        "url": "https://www.amazon.jobs/en/location/tokyo-area-japan",
+        "title": "Amazon 東京エリア",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "東京の採用一覧・拠点を確認。個別職務/専攻要件は各求人で判断。"
+      }
+    ],
+    "suggested_tier": 1,
+    "rank_label": "添付例 Amazon Consumer 69"
+  },
+  {
+    "id": "P18",
+    "company": "アマゾンジャパン",
+    "unit": "Japan Store Tech／International Stores",
+    "role": "Applied Scientist",
+    "track": "AI",
+    "sectors": [
+      "テクノロジー・プラットフォーム"
+    ],
+    "activities": "検索・推薦・LLM等を自社購買体験へ組み込み、オンライン実験と本番コードで改善する。",
+    "facts": [
+      {
+        "claim": "28卒東京正社員求人があり、定量系研究・Python等の経験を要求。",
+        "source_id": "P-AMAZON-AS"
+      },
+      {
+        "claim": "ライブトラフィックの実験、ML/LLM、SWEとの協働でプロトタイプから本番まで扱う。",
+        "source_id": "P-AMAZON-AS"
+      }
+    ],
+    "fit_ai": "高いが方向差：AIで事業成果を作る一方、モデル/アルゴリズム研究の比率が大きい。",
+    "fit_it": "中：システム全体の設計より科学/MLが中心。",
+    "recommendation": "研究の仮説検証と技術を実社会へ適用する点は強く合う。AIモデル研究自体を主目的にしない本人には、SDEやAI活用企画との違いを意識して次点に置く。",
+    "difference": "顧客企業の改革ではなく、自社サービスの体験・事業指標を科学と実装で改善する。独自モデル/新アルゴリズムも仕事に含む。",
+    "limitations": [
+      "求人のタイトルは研究職だが分析専業ではなく本番実装あり。",
+      "専攻関連性、ML/データ構造/アルゴリズムの要件充足は未判定。",
+      "日本語技術本文は今回未確認、英語必須。"
+    ],
+    "japan_evidence": "東京のJapan Store Techと28卒入社時期を明記。",
+    "entry": {
+      "status": "28卒正社員求人公開",
+      "detail": "2028年4月1日または10月1日入社。選考連絡2026-10-05開始、オファー2026-12～2027-03。",
+      "url": "https://amazon.jobs/en/jobs/10506482/class-of-2028-full-time-applied-scientists-amazon-international-stores-amazon-japan-store-tech"
+    },
+    "tech": {
+      "quantity": 3,
+      "quality": 3,
+      "japanese": "今回未確認",
+      "detail": "職務がML/LLM/実験/本番実装まで具体的。日本組織だが求人本文英語。"
+    },
+    "sources": [
+      {
+        "id": "P-AMAZON-AS",
+        "url": "https://amazon.jobs/en/jobs/10506482/class-of-2028-full-time-applied-scientists-amazon-international-stores-amazon-japan-store-tech",
+        "title": "Amazon Japan Store Tech Applied Scientists 28卒 10506482",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "東京28卒正社員。ML/LLM・検索/推薦/因果推論・オンライン実験、プロトタイプから本番実装まで。研究/モデル開発の比重がある。"
+      },
+      {
+        "id": "P-AMAZON-SDE",
+        "url": "https://www.amazon.jobs/en/jobs/10503558/class-of-2028-2029-internship-software-development-engineers-amazon-international-stores",
+        "title": "Amazon International Stores SDE 28/29卒インターン 10503558",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "full_text",
+        "summary": "東京、2027夏8–12週。JP Manga/Search/Stores Tech等の日本開発組織。設計開発運用、AI開発支援、CI/CD・オンコール。正社員オファー保証ではない。"
+      },
+      {
+        "id": "P-AMAZON-TOKYO",
+        "url": "https://www.amazon.jobs/en/location/tokyo-area-japan",
+        "title": "Amazon 東京エリア",
+        "published": null,
+        "accessed": "2026-11-30",
+        "type": "official",
+        "read_status": "partial",
+        "summary": "東京の採用一覧・拠点を確認。個別職務/専攻要件は各求人で判断。"
+      }
+    ],
+    "suggested_tier": 2,
+    "rank_label": "添付例 Amazon Consumer 69"
+  }
+]

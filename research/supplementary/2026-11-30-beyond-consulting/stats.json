@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-30",
+  "main_roles": 50,
+  "tier_counts": {
+    "1": 20,
+    "2": 15,
+    "3": 15
+  },
+  "main_companies": 32,
+  "investigated_roles": 71,
+  "investigated_companies": 41,
+  "reserve_roles": 21,
+  "official_unique_urls": 154,
+  "source_read_status": {
+    "full_text": 42,
+    "partial": 94,
+    "full_text_via_curl": 3,
+    "search_only": 14,
+    "mixed_direct_and_official_search": 1,
+    "image_read": 1,
+    "ranking_table_and_method": 2
+  },
+  "rank_conflict_companies": [
+    "ENEOS",
+    "LINEヤフー",
+    "SAPジャパン",
+    "サントリーホールディングス",
+    "セールスフォース・ジャパン",
+    "トヨタ自動車",
+    "リクルート",
+    "任天堂",
+    "味の素",
+    "日本オラクル",
+    "日本銀行",
+    "東京ガス",
+    "東京海上日動火災保険",
+    "武田薬品"
+  ]
+}

@@ -1,0 +1,2250 @@
+{
+  "checked": "2026-11-30",
+  "initial_index": {
+    "source_id": "RANK-T",
+    "listed_by_band_read": 493,
+    "at_or_above_accenture": 149,
+    "meaning": "ランキング表の企業表記確認。全社の職務を詳細調査した件数ではない。"
+  },
+  "gate_positive_index": [
+    {
+      "company": "財務省",
+      "source_id": "RANK-T",
+      "value_band": 78,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "日本NVIDIA",
+      "source_id": "RANK-T",
+      "value_band": 78,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "Preferred Networks",
+      "source_id": "RANK-T",
+      "value_band": 76,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ブラックストーン・グループ・ジャパン",
+      "source_id": "RANK-T",
+      "value_band": 76,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "経済産業省",
+      "source_id": "RANK-T",
+      "value_band": 76,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "マッキンゼー・アンド・カンパニー",
+      "source_id": "RANK-T",
+      "value_band": 75,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "外務省",
+      "source_id": "RANK-T",
+      "value_band": 75,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ゴールドマン・サックス",
+      "source_id": "RANK-T",
+      "value_band": 74,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "バンク・オブ・アメリカ",
+      "source_id": "RANK-T",
+      "value_band": 74,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "日本銀行",
+      "source_id": "RANK-T",
+      "value_band": 74,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ブラックロック・ジャパン",
+      "source_id": "RANK-T",
+      "value_band": 73,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ボストン コンサルティング グループ",
+      "source_id": "RANK-T",
+      "value_band": 73,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "厚生労働省",
+      "source_id": "RANK-T",
+      "value_band": 73,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ByteDance Japan",
+      "source_id": "RANK-T",
+      "value_band": 72,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "Google Japan",
+      "source_id": "RANK-T",
+      "value_band": 72,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ノバルティスファーマ",
+      "source_id": "RANK-T",
+      "value_band": 72,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "バークレイズ証券",
+      "source_id": "RANK-T",
+      "value_band": 72,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ファイザー",
+      "source_id": "RANK-T",
+      "value_band": 72,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "フーリハン・ローキー",
+      "source_id": "RANK-T",
+      "value_band": 72,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ベイン・アンド・カンパニー",
+      "source_id": "RANK-T",
+      "value_band": 72,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "モルガン・スタンレー",
+      "source_id": "RANK-T",
+      "value_band": 72,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "日本ロレアル",
+      "source_id": "RANK-T",
+      "value_band": 72,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "JPモルガン証券",
+      "source_id": "RANK-T",
+      "value_band": 71,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ZSアソシエイツ",
+      "source_id": "RANK-T",
+      "value_band": 71,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ジョンソン・エンド・ジョンソン",
+      "source_id": "RANK-T",
+      "value_band": 71,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "HSBC証券",
+      "source_id": "RANK-T",
+      "value_band": 70,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "MSD（メルク）",
+      "source_id": "RANK-T",
+      "value_band": 70,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "アストラゼネカ",
+      "source_id": "RANK-T",
+      "value_band": 70,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "エクソンモービル",
+      "source_id": "RANK-T",
+      "value_band": 70,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "コーポレイトディレクション（CDI）",
+      "source_id": "RANK-T",
+      "value_band": 70,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "フィリップ モリス ジャパン",
+      "source_id": "RANK-T",
+      "value_band": 70,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ブリストル マイヤーズ スクイブ",
+      "source_id": "RANK-T",
+      "value_band": 70,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ユニリーバ・ジャパン",
+      "source_id": "RANK-T",
+      "value_band": 70,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "宇宙航空研究開発機構（JAXA）",
+      "source_id": "RANK-T",
+      "value_band": 70,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "三菱商事",
+      "source_id": "RANK-T",
+      "value_band": 70,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "東京エレクトロン",
+      "source_id": "RANK-T",
+      "value_band": 70,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "日本取引所グループ",
+      "source_id": "RANK-T",
+      "value_band": 70,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "シティグループ証券",
+      "source_id": "RANK-T",
+      "value_band": 69,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "伊藤忠商事",
+      "source_id": "RANK-T",
+      "value_band": 69,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "Amazon Japan",
+      "source_id": "RANK-T",
+      "value_band": 68,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "UBS証券",
+      "source_id": "RANK-T",
+      "value_band": 68,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "オリエンタルランド",
+      "source_id": "RANK-T",
+      "value_band": 68,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "キーエンス",
+      "source_id": "RANK-T",
+      "value_band": 68,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ドリームインキュベータ",
+      "source_id": "RANK-T",
+      "value_band": 68,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ファナック",
+      "source_id": "RANK-T",
+      "value_band": 68,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "マーサージャパン",
+      "source_id": "RANK-T",
+      "value_band": 68,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ラザード",
+      "source_id": "RANK-T",
+      "value_band": 68,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ローランド・ベルガー",
+      "source_id": "RANK-T",
+      "value_band": 68,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "国際協力機構（JICA）",
+      "source_id": "RANK-T",
+      "value_band": 68,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "三井物産",
+      "source_id": "RANK-T",
+      "value_band": 68,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "日建設計",
+      "source_id": "RANK-T",
+      "value_band": 68,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "日本たばこ産業（JT）",
+      "source_id": "RANK-T",
+      "value_band": 68,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "A.T. カーニー",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "EY新日本有限責任監査法人",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "INPEX",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "KPMG FAS",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "オリバー・ワイマン",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "コーンフェリー",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ジャフコ グループ（JAFCO）",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ソニーグループ",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ディスコ",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "デロイト トーマツ ファイナンシャルアドバイザリー",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ドイツ銀行",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ロスチャイルド",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "三井住友信託銀行",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "三井不動産",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "三菱UFJアセットマネジメント",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "三菱UFJ信託銀行",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "三菱地所",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "住友商事",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "電通",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "日本貿易振興機構（JETRO）",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "任天堂",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "野村アセットマネジメント",
+      "source_id": "RANK-T",
+      "value_band": 67,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "Apple Japan",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "BNPパリバ証券",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "Cygames",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "HOYA",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "JERA",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "L.E.K.コンサルティング",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "SMC",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "Strategy&",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "アーサー・D・リトル",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ソニー生命保険",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "チームラボ",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "デル・テクノロジーズ",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "トヨタ自動車",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "トレンドマイクロ",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ヒューレット・パッカード エンタープライズ",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "リクルート",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "レーザーテック",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "丸紅",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "三井住友トラスト・アセットマネジメント",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "三菱UFJ銀行",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "森トラスト",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "日揮ホールディングス",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "日本マイクロソフト",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "日本政策投資銀行（DBJ）",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "日本総合研究所",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "日本貿易保険（NEXI）",
+      "source_id": "RANK-T",
+      "value_band": 66,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "AIG損害保険",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "GMOペイメントゲートウェイ",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "JCB",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "JSR",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "LINEヤフー",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "Meta Japan",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "Netflix Japan",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "P&G Japan",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "アクセンチュア",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "アセットマネジメントOne",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "アドバンテスト",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "インキュベイトファンド",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "キャップジェミニ",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "シグマクシス",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "シンプレクス・ホールディングス",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ソニーミュージックグループ",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ネスレ日本",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "バンダイ",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "バンダイナムコエンターテインメント",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ファーストリテイリング",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "マーシュジャパン",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "みずほ証券",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "みずほ信託銀行",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ミスミグループ本社",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "ユニ・チャーム",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "国際協力銀行（JBIC）",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "阪急阪神ホールディングス",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "三井住友カード",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "三井住友銀行",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "住友金属鉱山",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "住友生命保険",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "住友不動産",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "信越化学工業",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "中外製薬",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "帝国ホテル",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "電通デジタル",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "島津製作所",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "東急",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "東京海上日動あんしん生命保険",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "東京海上日動火災保険",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "東京建物",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "日産化学",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "日本郵船",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "博報堂",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "富士フイルム",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "武田薬品工業",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "豊田自動織機",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "明治安田生命保険",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    },
+    {
+      "company": "野村証券",
+      "source_id": "RANK-T",
+      "value_band": 65,
+      "reference": 65,
+      "depth": "ranking_table_only"
+    }
+  ],
+  "investigated_companies": [
+    {
+      "company": "ENEOS",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 65,
+          "reference": 65,
+          "label": "ENEOS",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 60,
+          "reference": 65,
+          "label": "ENEOS",
+          "comparison": "below"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 61.0,
+          "reference": 60.9,
+          "label": "ENEOS",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 0,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "Goldman Sachs",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 75,
+          "reference": 65,
+          "label": "Goldman Sachs",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 74,
+          "reference": 65,
+          "label": "ゴールドマン・サックス",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 1,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "Google",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 73,
+          "reference": 65,
+          "label": "Google",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 72,
+          "reference": 65,
+          "label": "Google Japan",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 64.0,
+          "reference": 60.9,
+          "label": "グーグル",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 1,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "INPEX",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 68,
+          "reference": 65,
+          "label": "国際石油開発帝石 INPEX",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 67,
+          "reference": 65,
+          "label": "INPEX",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 62.6,
+          "reference": 60.9,
+          "label": "INPEX",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 1,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "JPMorganChase",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 75,
+          "reference": 65,
+          "label": "JP Morgan",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 71,
+          "reference": 65,
+          "label": "JPモルガン証券",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 0,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "LINEヤフー",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 62,
+          "reference": 65,
+          "label": "LINEヤフー",
+          "comparison": "below"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 65,
+          "reference": 65,
+          "label": "LINEヤフー",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 2,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "Morgan Stanley",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 75,
+          "reference": 65,
+          "label": "Morgan Stanley",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 72,
+          "reference": 65,
+          "label": "モルガン・スタンレー",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 1,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "P&Gジャパン",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 65,
+          "reference": 65,
+          "label": "P&G マーケ以外",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 65,
+          "reference": 65,
+          "label": "P&G Japan",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 62.4,
+          "reference": 60.9,
+          "label": "P&Gジャパン",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 1,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "Preferred Networks",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-T",
+          "value": 76,
+          "reference": 65,
+          "label": "Preferred Networks",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 2,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "SAPジャパン",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 67,
+          "reference": 65,
+          "label": "SAP",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 61,
+          "reference": 65,
+          "label": "SAPジャパン",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 0,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "みずほフィナンシャルグループ",
+      "eligible": false,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 63,
+          "reference": 65,
+          "label": "みずほFG ITシステム",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上の根拠未充足",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 0,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "みずほ銀行",
+      "eligible": false,
+      "comparisons": [
+        {
+          "source_id": "RANK-T",
+          "value": 64,
+          "reference": 65,
+          "label": "みずほ銀行",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上の根拠未充足",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 0,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "アマゾンウェブサービスジャパン",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 70,
+          "reference": 65,
+          "label": "AmazonWebServices AWS",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。 Amazon Japanの店舗系スコアは別主体として未転用。添付AWS表記を使用。",
+      "recommended_count": 2,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "アマゾンジャパン",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 69,
+          "reference": 65,
+          "label": "Amazon Consumer",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 68,
+          "reference": 65,
+          "label": "Amazon Japan",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 61.2,
+          "reference": 60.9,
+          "label": "アマゾンジャパン",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 1,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "サントリーホールディングス",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 65,
+          "reference": 65,
+          "label": "サントリー",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 63,
+          "reference": 65,
+          "label": "サントリーホールディングス",
+          "comparison": "below"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 60.1,
+          "reference": 60.9,
+          "label": "サントリーグループ",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 4,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "シスコシステムズ",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 69,
+          "reference": 65,
+          "label": "Cisco",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 2,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "セールスフォース・ジャパン",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 66,
+          "reference": 65,
+          "label": "Salesforce",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 63,
+          "reference": 65,
+          "label": "セールスフォース・ジャパン",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 1,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "ソニーグループ",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 66,
+          "reference": 65,
+          "label": "SONYグループ",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 67,
+          "reference": 65,
+          "label": "ソニーグループ",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 61.1,
+          "reference": 60.9,
+          "label": "ソニーグループ",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 2,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "ディスコ",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 66,
+          "reference": 65,
+          "label": "ディスコ",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 67,
+          "reference": 65,
+          "label": "ディスコ",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 1,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "トヨタ自動車",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 65,
+          "reference": 65,
+          "label": "トヨタ",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 66,
+          "reference": 65,
+          "label": "トヨタ自動車",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 59.6,
+          "reference": 60.9,
+          "label": "トヨタ自動車",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 2,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "リクルート",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 64,
+          "reference": 65,
+          "label": "リクルート",
+          "comparison": "below"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 66,
+          "reference": 65,
+          "label": "リクルート",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 59.5,
+          "reference": 60.9,
+          "label": "リクルート",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 3,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "三井不動産",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 73,
+          "reference": 65,
+          "label": "三井不動産",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 67,
+          "reference": 65,
+          "label": "三井不動産",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 61.3,
+          "reference": 60.9,
+          "label": "三井不動産",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 0,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "三井住友銀行",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 65,
+          "reference": 65,
+          "label": "三井住友銀行 IT・デジタル",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 65,
+          "reference": 65,
+          "label": "三井住友銀行",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 61.3,
+          "reference": 60.9,
+          "label": "三井住友銀行",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 2,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "三井物産",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 73,
+          "reference": 65,
+          "label": "三井物産",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 68,
+          "reference": 65,
+          "label": "三井物産",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 64.1,
+          "reference": 60.9,
+          "label": "三井物産",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 1,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "三菱UFJ銀行",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 65,
+          "reference": 65,
+          "label": "三菱UFJ銀行 一般",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 66,
+          "reference": 65,
+          "label": "三菱UFJ銀行",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 61.7,
+          "reference": 60.9,
+          "label": "三菱UFJ銀行",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 3,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "三菱商事",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 73,
+          "reference": 65,
+          "label": "三菱商事",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 70,
+          "reference": 65,
+          "label": "三菱商事",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 62.7,
+          "reference": 60.9,
+          "label": "三菱商事",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 1,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "三菱地所",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 72,
+          "reference": 65,
+          "label": "三菱地所",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 67,
+          "reference": 65,
+          "label": "三菱地所",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 64.1,
+          "reference": 60.9,
+          "label": "三菱地所",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 0,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "丸紅",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 71,
+          "reference": 65,
+          "label": "丸紅",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 66,
+          "reference": 65,
+          "label": "丸紅",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 62.3,
+          "reference": 60.9,
+          "label": "丸紅",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 1,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "任天堂",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 66,
+          "reference": 65,
+          "label": "任天堂",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 67,
+          "reference": 65,
+          "label": "任天堂",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 59.2,
+          "reference": 60.9,
+          "label": "任天堂",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 2,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "伊藤忠商事",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 72,
+          "reference": 65,
+          "label": "伊藤忠商事",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 69,
+          "reference": 65,
+          "label": "伊藤忠商事",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 62.6,
+          "reference": 60.9,
+          "label": "伊藤忠商事",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 1,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "住友商事",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 71,
+          "reference": 65,
+          "label": "住友商事",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 67,
+          "reference": 65,
+          "label": "住友商事",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 63.7,
+          "reference": 60.9,
+          "label": "住友商事",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 1,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "味の素",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 66,
+          "reference": 65,
+          "label": "味の素",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 64,
+          "reference": 65,
+          "label": "味の素",
+          "comparison": "below"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 61.9,
+          "reference": 60.9,
+          "label": "味の素",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 1,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "富士フイルム",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 65,
+          "reference": 65,
+          "label": "富士フイルム",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 65,
+          "reference": 65,
+          "label": "富士フイルム",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 62.6,
+          "reference": 60.9,
+          "label": "富士フィルム",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 2,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "日本オラクル",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 65,
+          "reference": 65,
+          "label": "日本Oracle",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 61,
+          "reference": 65,
+          "label": "日本オラクル",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 1,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "日本マイクロソフト",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 71,
+          "reference": 65,
+          "label": "Microsoft",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 66,
+          "reference": 65,
+          "label": "日本マイクロソフト",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 62.0,
+          "reference": 60.9,
+          "label": "日本マイクロソフト",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 2,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "日本取引所グループ（JPX）",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 69,
+          "reference": 65,
+          "label": "JPX",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 70,
+          "reference": 65,
+          "label": "日本取引所グループ",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 62.1,
+          "reference": 60.9,
+          "label": "日本取引所グループ",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上を確認",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 1,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "日本生命保険",
+      "eligible": false,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 64,
+          "reference": 65,
+          "label": "日本生命 一般",
+          "comparison": "below"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 63,
+          "reference": 65,
+          "label": "日本生命保険",
+          "comparison": "below"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 55.3,
+          "reference": 60.9,
+          "label": "日本生命保険",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": false,
+      "label": "同等以上の根拠未充足",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 0,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "日本銀行",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 70,
+          "reference": 65,
+          "label": "日本銀行",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 74,
+          "reference": 65,
+          "label": "日本銀行",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 59.1,
+          "reference": 60.9,
+          "label": "日本銀行",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 0,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "東京ガス",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 67,
+          "reference": 65,
+          "label": "東京ガス",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 62,
+          "reference": 65,
+          "label": "東京ガス",
+          "comparison": "below"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 62.6,
+          "reference": 60.9,
+          "label": "東京ガス",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 2,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "東京海上日動火災保険",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 65,
+          "reference": 65,
+          "label": "東京海上日動 一般",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 65,
+          "reference": 65,
+          "label": "東京海上日動火災保険",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 58.9,
+          "reference": 60.9,
+          "label": "東京海上日動火災保険",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 1,
+      "detail_status": "official_role_investigated"
+    },
+    {
+      "company": "武田薬品",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 65,
+          "reference": 65,
+          "label": "武田薬品工業",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 65,
+          "reference": 65,
+          "label": "武田薬品工業",
+          "comparison": "above_or_equal"
+        },
+        {
+          "source_id": "RANK-R-overall",
+          "value": 59.5,
+          "reference": 60.9,
+          "label": "武田薬品工業",
+          "comparison": "below"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり",
+      "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
+      "recommended_count": 1,
+      "detail_status": "official_role_investigated"
+    }
+  ],
+  "extra_exploration": [
+    "JT：公式採用から具体的IT職務を十分に確認できず",
+    "NVIDIA：Agentic AI東京経験者職務の検索情報、現行求人本文取得不足。主表へ未採用",
+    "Apple：技術企業として探索候補だが国内新卒と今回の構想実装職務の詳細照合は未完了",
+    "NTTデータ：添付64、既存IT志向資料は維持。今回の主表へ新規追加せず",
+    "キーエンス：技術営業と開発の重心、AI全社変革の職務接続の根拠が不足"
+  ],
+  "uninvestigated_scope": "149表記すべての採用・技術記事を精読したわけではない。表のみの企業と職務調査企業を区別。インターネット全体の完全網羅は主張しない。"
+}
