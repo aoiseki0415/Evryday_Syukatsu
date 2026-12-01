@@ -2291,5 +2291,1345 @@
       "R04",
       "R05"
     ]
+  },
+  {
+    "id": "V2R001",
+    "url": "https://www.preferred.jp/ja/careers/interviews/954",
+    "title": "PFN：ソリューションアーキテクトとエンジニアの分担",
+    "summary": "技術選定・要件定義を担うSAを新設。小規模チームの製造業設計効率化例があり、全社経営変革の完了例ではない。2026/6/4外部掲載記事を公式転載。",
+    "published": "2026-06-04",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2R002",
+    "url": "https://www.preferred.jp/ja/news/pr20261102",
+    "title": "PFN：2028年新卒採用",
+    "summary": "エンジニア・リサーチャー募集。第1期11/30終了、第2期12/20 23:59、第3期1/31、第4期2/28。SA専用新卒採用は確認していない。",
+    "published": "2026-11-02",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2R003",
+    "url": "https://www.preferred.jp/ja/industries/manufacturing/plantpilot-details",
+    "title": "PFN：PlantPilot",
+    "summary": "操業データと運転ノウハウから予測し操作を最適化するプラント自動運転AI。制御の刷新であり会社全体の方針転換とは別。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2R004",
+    "url": "https://www.preferred.jp/ja/careers/interviews/618",
+    "title": "PFN：教育プロダクトの新卒エンジニア",
+    "summary": "2023新卒が教育機能の企画設計実装を担当し、生成AI教育サービスは試作段階と説明。",
+    "published": "2025-07",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2R005",
+    "url": "https://blog.recruit.co.jp/data/articles/interview5/",
+    "title": "リクルート：データ推進室部長と事業の当事者性",
+    "summary": "事業目的から課題を定義し、投資判断や営業優先順位をデータで支える考えと例。部長の経験を全新卒の権限へ一般化しない。",
+    "published": "2026-03-30",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2R006",
+    "url": "https://www.recruit.co.jp/employment/students/data_specialist/",
+    "title": "リクルート：データスペシャリスト新卒職務",
+    "summary": "DSは意思決定・戦略推進とモデル実装、MLEは短中期施策と開発、DEは分析基盤運営等。27卒受付終了、28受付未確認。web403後curlで公開HTML本文取得。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text_via_curl"
+  },
+  {
+    "id": "V2R007",
+    "url": "https://blog.recruit.co.jp/data/articles/interview8/",
+    "title": "リクルート：飲食データ案件の立上げと発展",
+    "summary": "2019新卒の社員が推薦案件を提案し、事業側と協働して検索基盤等へ拡張した経験。現在の責任者職と初年度の役割は別。",
+    "published": "2026-11-04",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2R008",
+    "url": "https://www.recruit.co.jp/employment/students/engineer/",
+    "title": "リクルート：エンジニア新卒職務",
+    "summary": "開発職初期配属、将来アーキテクト/PM/BA等。27受付終了、28不明。公開HTMLをcurlで本文再読。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text_via_curl"
+  },
+  {
+    "id": "V2R009",
+    "url": "https://www.recruit.co.jp/employment/students/people/interview/kokubo/",
+    "title": "リクルート：ネイティブアプリ社員",
+    "summary": "アプリUXと開発生産性改善の例。企画と技術方針の判断があるが全社戦略の決定とは別。公開HTMLをcurlで本文再読。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text_via_curl"
+  },
+  {
+    "id": "V2R010",
+    "url": "https://www.lycorp.co.jp/ja/recruit/interview/20890/",
+    "title": "LINEヤフー：若手によるAIエージェント開発",
+    "summary": "2023新卒の4年目テックリード。設計実装・品質評価・案件判断を説明。取材2026/9、役割やサービス名は取材当時。",
+    "published": "2026-09",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2R011",
+    "url": "https://www.lycorp.co.jp/ja/recruit/newgrads/engineer/jd0001/",
+    "title": "LINEヤフー：Software Engineering Specialist",
+    "summary": "28入社要件、ML領域のみ募集終了、適性配属。Server-sideの募集表示はAI担当保証と別。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2R012",
+    "url": "https://www.lycorp.co.jp/ja/recruit/newgrads/engineer/jd0002/",
+    "title": "LINEヤフー：Infra Engineering Expert",
+    "summary": "28要件。システム/ネットワークの設計構築運用自動化。CloudPlatform領域終了。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2R013",
+    "url": "https://www.lycorp.co.jp/ja/story/20260220/ai_policy.html",
+    "title": "LINEヤフー：全社AI戦略と組織変革",
+    "summary": "経営戦略CBU責任者が旧生成AI統括の機能を2025/10経営戦略部門へ統合したと説明。業務再設計、人材・ツール制度と連携。全社利用の普及と変革完成を区別。web一部取得後curlで本文全体再読。",
+    "published": "2026-02-20",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text_via_curl"
+  },
+  {
+    "id": "V2R014",
+    "url": "https://www.lycorp.co.jp/ja/story/20260707/ai_transformation.html",
+    "title": "LINEヤフー：社内AI推進担当の仕事",
+    "summary": "CTOドメインAI CBU AI Strategy & EnablementユニットAI推進ディビジョンの担当者による教育・利用環境・情報集約の実例。経営戦略部門とは同一職務に合成しない。",
+    "published": "2026-07-07",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2R015",
+    "url": "https://www.lycorp.co.jp/ja/technology-design/cto/",
+    "title": "LINEヤフー：CTOメッセージ",
+    "summary": "AIとデータでサービス横断のユーザー体験を再設計する方針。会社方針は個人の戦略権限証拠ではない。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2R016",
+    "url": "https://www.fastretailing.com/employment/contents/ja/fastretailing/jp/gfs/events/global-business-internship/",
+    "title": "FR：デジタル業務改革サービス部の学生実務体験",
+    "summary": "業務・システムの定義から活用まで横断的に担当し中核は内製。AIとEC等の学生実務。掲載IT回締切2026/6/15・8-10月実施は経過済み。部署横断型12月予定をIT部署回の受付と混ぜない。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2R017",
+    "url": "https://www.fastretailing.com/jp/sustainability/employee/training.html",
+    "title": "FR：人材確保と育成",
+    "summary": "グループ一括採用とデジタル/IT高度専門人材の新卒採用方針。28専門枠の現在受付や法人・配属確約とは別。",
+    "published": "2026-03-02",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2R018",
+    "url": "https://cloud.google.com/blog/topics/customers/how-trustpilot-built-a-real-time-architecture-for-data-enrichment-using-gemma",
+    "title": "Google FDE：Trustpilotの生成AI基盤刷新",
+    "summary": "Google FDEと顧客技術者の共同執筆。Gemma調整・ストリーミング推論構成を解説する海外顧客例。日本の求人・配属の証明ではない。",
+    "published": "2026-06-01",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2R019",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/how-to-build-onboarding-agents-with-gemini-enterprise",
+    "title": "Google FDE：業務システム連携エージェント",
+    "summary": "FDEがADKと業務連携を用いたオンボーディングの実装構成を解説。説明用例であり顧客全社改革の実績とはしない。",
+    "published": "2026-02-02",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I001",
+    "url": "https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/coursese/27e/",
+    "title": "Sony D05 データサイエンティスト＆AIエンジニア",
+    "summary": "事業横断分析、生成AIアーキテクチャ、数年のAIオペレーション改革。3-5年後は分析PJリードと事業社員とのクロス分析。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I002",
+    "url": "https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/coursese/27f/",
+    "title": "Sony D06 DevSecOpsエンジニア",
+    "summary": "Sony accountとSony Data Oceanのグループ横断プラットフォーム開発運用。規模は大きいが職務の中心は基盤。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I004",
+    "url": "https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/",
+    "title": "Sony Group新卒採用",
+    "summary": "28マイページ登録あり。公開D05/D06詳細は27系列で28受付や専門配属を保証しない。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I005",
+    "url": "https://www.suntory.co.jp/recruit/dx/topinterview/",
+    "title": "サントリー デジタル＆AI本部長 宮脇潤治インタビュー",
+    "summary": "2026/4デジタルマーケティングと情報システム統合・約400人横断型へ。事業と変革プランを描き実行。AI民主化と各VC高度化を区別。生活者AIによる商品アイデア検証を紹介。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I006",
+    "url": "https://www.suntory.co.jp/recruit/fresh/",
+    "title": "サントリー2028新卒募集要項",
+    "summary": "28D&TのDX戦略企画、新事業開発、DS/AI、IT、先端技術等の職務。DX戦略は各事業戦略に基づく。11/9-12/6 23:59のES受付表示。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I007",
+    "url": "https://www.suntory.co.jp/recruit/media/articles/000153.html",
+    "title": "生成AIの活用を任された新人が語るD&T職",
+    "summary": "新人が事業ヒアリング・生成AI技術検証・課題抽出・活用方法整理。本人は技術を生むより使うことへ関心。2025/4組織変更注記あり、現部署保証ではない。",
+    "published": "2024-01-01",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text"
+  },
+  {
+    "id": "V2I008",
+    "url": "https://www.suntory.co.jp/recruit/media/articles/000136.html",
+    "title": "新技術をビジネスに最適化",
+    "summary": "自ら試作して事業へ提案。生成AIの研究文書自動作成は2023年時点で実用化間近。旧先端技術GのPoCと2万人NW刷新を紹介。",
+    "published": "2023-12-01",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I009",
+    "url": "https://www.suntory.co.jp/recruit/media/articles/000134.html",
+    "title": "ユーザーの声が原動力に。IT未経験からの挑戦",
+    "summary": "共通基盤の将来構造、支払システム要件定義など企画事例と、入社後営業システム運用の経験を紹介。プログラミング経験が技術判断に有用との説明。",
+    "published": "2023-12-01",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I010",
+    "url": "https://www.suntory.co.jp/recruit/media/articles/000023.html",
+    "title": "DX戦略部は大企業の中のベンチャー",
+    "summary": "2021当時全社DX戦略・人材育成と新規デジタル事業を担当。外食部門と提供価値・事業モデル検討。職務・所属は取材当時と明記。",
+    "published": "2021-11-01",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I011",
+    "url": "https://recruit.toyota/saiyo/project/course_2027/information_system/",
+    "title": "トヨタ2027 デジタル情報通信",
+    "summary": "開発生産販売の変革と企画開発運用、デジタルツイン・生成AI・車両起点データ連携を列挙。コネクティッドサービスの新価値と基盤の職務を区別。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I012",
+    "url": "https://recruit.toyota/interview/120/",
+    "title": "トヨタ デジタル変革推進部 AI・クラウド技術者",
+    "summary": "2024キャリア入社者がAI基盤・コンタクトセンター回答支援・新技術検証の3PJ。POとして取りまとめ、現場の試用と改善。新卒事例ではない。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I013",
+    "url": "https://recruit.toyota/saiyo/info/",
+    "title": "トヨタ新卒募集要項",
+    "summary": "28登録導線あるが資格本文は国内2027/3、海外2027/9まで。博士は通年キャリア採用の説明。28専用職務受付は未確認。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I014",
+    "url": "https://www.tokyo-gas-dx.com/recruitment/engineer/index.html",
+    "title": "東京ガス ソフトウェアエンジニア採用",
+    "summary": "事業部所属プロダクト開発とDX推進部デジタル開発G(CoE)の2フィールド。後者は全社横断支援。脱炭素経営支援サービスに事業と8名スクラムで実装参画。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text"
+  },
+  {
+    "id": "V2I015",
+    "url": "https://www.tokyo-gas-dx.com/message/index.html",
+    "title": "東京ガスCDOトップメッセージ",
+    "summary": "CDO本文名清水精太（画像alt旧名と差あり）。全ビジネスプロセスへのAI・内製外販の方向、2023全社チャット/2024AIGNIS独自開発。方針と完了実績を分ける。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text"
+  },
+  {
+    "id": "V2I016",
+    "url": "https://www.tokyo-gas.co.jp/recruit/newgrads/dx/index.html",
+    "title": "東京ガス新卒 DX人材採用",
+    "summary": "DS/ソフトウェア2コース、初期デジタル職場。DSはデータAI活用と基盤、開発は基盤/アプリ/AIモデル。日程2025/12-2026/3の旧回。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text"
+  },
+  {
+    "id": "V2I017",
+    "url": "https://js02.jposting.net/fujifilm/u/recruitment/job.phtml?job_code=84",
+    "title": "富士フイルム C-DX-01 ICT戦略部 IT戦略企画立案・推進(アプリ領域)",
+    "summary": "グローバル基幹統合・データ活用の戦略策定実装、M&A方針やガバナンス。PL/PM経験必須、経験5年以上望ましい。富士フイルム採用後HD出向。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text"
+  },
+  {
+    "id": "V2I018",
+    "url": "https://holdings.fujifilm.com/ja/about/dx/structure",
+    "title": "富士フイルムDX推進体制",
+    "summary": "CEO議長/CDO副議長DX戦略会議。各事業DXチームとICT・経営企画・人事の横断支援。意思決定機関と各個人の権限は別。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text"
+  },
+  {
+    "id": "V2I019",
+    "url": "https://careers.fujifilm.com/graduates/work/",
+    "title": "富士フイルム新卒仕事紹介",
+    "summary": "医療ITソフト開発、ITエンジニアリング等。企業活動全般へ情報科学・DS・AI研究開発を応用。小組織の配属は保証しない。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I020",
+    "url": "https://reili.fujifilm.com/development/index.html",
+    "title": "REiLI AI Development Platform",
+    "summary": "SYNAPSE Creative Spaceは画像診断AI開発の管理・アノテーション・学習・実行を提供する日本語サービス。顧客医療業務への価値と全社方針関与は別。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text"
+  },
+  {
+    "id": "V2I021",
+    "url": "https://careers.fujifilm.com/graduates/recruit/",
+    "title": "富士フイルム新卒技術系採用",
+    "summary": "28登録あり。ICT戦略専用の28配属コースは公開本文で未確認。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I022",
+    "url": "https://www.ajinomoto.co.jp/company/jp/recruit/fresh/work/job-digital.html",
+    "title": "味の素 デジタル・情報システムの職務",
+    "summary": "DX=経営高度化・事業変革・新規事業開拓。情報システム=基盤基幹の企画設計運用。同じ入口名でも職務2系統。28マイページ導線あり。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text"
+  },
+  {
+    "id": "V2I023",
+    "url": "https://www.ajinomoto.co.jp/company/jp/aboutus/dx/strategy.html",
+    "title": "味の素DX戦略",
+    "summary": "DX経営KPI連動。ADAMS内製アジャイル開発保守を核に、2024から国内食品SCMデータ実務利用。流通在庫推計・生産計画/在庫削減等の取り組み。全社方針と個々の配属は別。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I024",
+    "url": "https://www.ajinomoto.co.jp/company/jp/recruit/fresh/interview/rintaro.html",
+    "title": "味の素 DX推進部 Rintaro社員インタビュー",
+    "summary": "2017新卒、1-2年目はITインフラ維持管理。現在コミュニケーションツール導入/自動化、利用者課題を聞いて解く。AI全員活用は本人の目標。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text"
+  },
+  {
+    "id": "V2I025",
+    "url": "https://www.ajinomoto.co.jp/company/jp/recruit/fresh/recruit/requirements-digital.html",
+    "title": "味の素デジタル情報システム募集要項(2027)",
+    "summary": "27は情報システムのみ、DX募集なしと明記。締切2026/2/3正午経過。28DX専用募集・配属へ流用不可。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text"
+  },
+  {
+    "id": "V2I026",
+    "url": "https://www.disco.co.jp/recruit/information/kyujin/detail.html?id=47",
+    "title": "DISCO 情報システム部Webアプリケーション開発",
+    "summary": "新規フルスクラッチ多く、利用者提案から開発/運用保守。3年以上実務要件。全社事業方針を変える職責は未確認。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I027",
+    "url": "https://www.nintendo.co.jp/jobs/introduction/engineer/soft-it.html",
+    "title": "任天堂コーポレートIT職種",
+    "summary": "基幹社内システム開発運用・利用者効率化・横断品質維持。内製Java/パッケージ/SaaS選択。新卒は京都予定。全社事業方針の改革ではなくビジネス支援の比重。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I028",
+    "url": "https://www.nintendo.co.jp/jobs/introduction/engineer/soft-network.html",
+    "title": "任天堂ネットワークサービス開発",
+    "summary": "データ基盤の開発運用だけでなく自ら分析し顧客向けゲーム連携サービス開発。サービス全体を見るが全社戦略決定とは未確認。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I029",
+    "url": "https://js01.jposting.net/inpex/u/job.phtml?job_code=237",
+    "title": "INPEX AIエンジニア",
+    "summary": "全社課題を問いに再定義、ロードマップ、技術選定実装、本番横展開、経営/事業戦略意思決定支援。グループに新卒/キャリア混在。求人は実務5年等必須。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text"
+  },
+  {
+    "id": "V2I030",
+    "url": "https://www.eneos.co.jp/rd/research/digital/ai-plant.html",
+    "title": "ENEOS AIプラント自動運転",
+    "summary": "PFN共同AIを川崎常圧蒸留装置で使用。24制御要素/930センサーの実操業。特定装置変革の実例で全社方針改革完了ではない。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I031",
+    "url": "https://www.takeda.com/jp/about/digital/",
+    "title": "タケダのデジタルの取り組み",
+    "summary": "AI Forward・Takami全社E2E標準化とERP刷新。DD&T/事業部が課題からユースケース実装、ICC実証実装、国内TJICと海外連携。組織方針と新人担当は別。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I032",
+    "url": "https://www.takeda.com/our-impact/our-stories/create-the-future-ready-takeda/",
+    "title": "Creating the future-ready Takeda",
+    "summary": "2026/6/24公開。TakamiでSAP S/4HANA基盤、製造SCM財務等のE2E標準化。効果の多くは将来実現の見通しで完了成果としない。",
+    "published": "2026-06-24",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I033",
+    "url": "https://www.takeda.com/jp/careers/new-grads/",
+    "title": "武田薬品新卒採用",
+    "summary": "28見出し/登録はあるが公開職種本文に27要件を含む。DD&T直接28新卒コースは未確認。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I034",
+    "url": "https://www.pgcareers.com/jp/ja/informationtechnology-r",
+    "title": "P&G IT情報戦略本部",
+    "summary": "CEOのグローバル戦略を前提に自らビジネス課題をプロジェクト化しプロセス変革主導、成果まで責任。PMはソリューション/フロー/アプリ統括。コード実作業は主期待でない。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text"
+  },
+  {
+    "id": "V2I035",
+    "url": "https://www.pgcareers.com/jp/ja/recent-grads",
+    "title": "P&G2028新卒採用",
+    "summary": "職種別原則1職種、基本的に職種を変えず専門性育成。IT一覧は28夏職種。冬1/7締切・28本選考導線あるが冬IT有無は未確認。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I036",
+    "url": "https://www.nintendo.co.jp/jobs/recruit/requirements/index.html",
+    "title": "任天堂2028新卒募集要項",
+    "summary": "ネットワークサービス/コーポレートITあり。2025/4-2028/3卒、28/4/1入社可、専攻以外に特性適性も考慮。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I037",
+    "url": "https://www.eneos.co.jp/recruit/recruit/info_new.html",
+    "title": "ENEOS大学大学院卒募集要項",
+    "summary": "研究開発にAI。確認した27卒でIT企画等見送り。28受付やAI小職務配属は未確認。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text"
+  },
+  {
+    "id": "V2I038",
+    "url": "https://www.inpex-recruit.com/people/non_tech/",
+    "title": "INPEX ビジネス総合職職種紹介",
+    "summary": "28登録とマイページ導線。広い総合職の説明をAIグループ配属保証にしない。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I039",
+    "url": "https://www.disco.co.jp/recruit/information/tokyo/new.html",
+    "title": "DISCO東京本社新卒採用",
+    "summary": "2026/1-2027/1末選考、27/4以降出社可能等。総合職の広い戦略/企画期待はWeb職専用配属証拠ではない。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I040",
+    "url": "https://www.nintendo.co.jp/jobs/recruit/process/index.html",
+    "title": "任天堂2028選考の流れ",
+    "summary": "理工1回ES2026/12/15正午-2027/1/6正午JST、Web1/12 23:59。28専用小分野の配属保証は未確認。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2I041",
+    "url": "https://careers.fujifilm.com/experienced/person/okubo.html",
+    "title": "富士フイルムICT戦略部 戦略グループ 大久保インタビュー",
+    "summary": "2021キャリア入社、全社視点でヘルスケアDX新事業/ビジネスモデル開発。SYNAPSE Creative Spaceの利用申込/サポートというデリバリー部分を3か月弱でゼロから立上げ。AIアルゴリズム開発担当と混同しない。経営層との近さも証言。",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial"
+  },
+  {
+    "id": "V2P001",
+    "url": "https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-tech",
+    "title": "Microsoft 28卒夏インターン募集要項",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "CSA/CSAMはビジネス・IT意思決定者と価値実現、SEはビジネスニーズの技術具体化を担う。対象28卒の夏回終了表示を再確認。"
+  },
+  {
+    "id": "V2P002",
+    "url": "https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-work-support-tam",
+    "title": "Microsoft 新卒CSA職務",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "ヒアリング、アーキテクチャ設計・展開・提案、技術課題解決。ビジネス成果を支援するが顧客全社経営方針決定の責任者とは書かれていない。"
+  },
+  {
+    "id": "V2P003",
+    "url": "https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-work-tech-sales",
+    "title": "Microsoft 新卒大手法人技術営業",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "営業とプリセールスSEが提案を分担。大企業・行政のIT投資と業務改善・ワークスタイル改革への貢献を説明。"
+  },
+  {
+    "id": "V2P004",
+    "url": "https://www.microsoft.com/ja-jp/mscorp/mid-career/interview-mauricio",
+    "title": "Copilot CSA Mauricio社員記事",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "技術説明に加えチェンジマネジメントによる利活用促進計画・施策実施を担当。経験者の官公庁担当例で、新卒の同一配属保証ではない。"
+  },
+  {
+    "id": "V2P005",
+    "url": "https://aws.amazon.com/jp/careers/newgraduate/Proserve/",
+    "title": "AWS ProServe新卒ページ",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "ML Engineer、Professional Services Business等の社員へのリンクを掲載。インターン説明会は未定。28専用募集・受付・配属は掲載を確認できない。",
+    "access_note": "web抽出はナビ中心。curl取得HTMLをstdlib HTMLParserで本文確認。"
+  },
+  {
+    "id": "V2P006",
+    "url": "https://aws.amazon.com/jp/careers/teams/professionalservices/employee2/",
+    "title": "AWS ProServe ML Engineer社員記事",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "2022新卒、ML基盤から業務アプリまで一貫支援を志向。現職は業務フロー聴取から生成AI適用のソリューションを提案・提供。約3年時のGroup Leadであり初任職責とは区別。",
+    "access_note": "curl取得本文で人物記事全体を確認。"
+  },
+  {
+    "id": "V2P007",
+    "url": "https://aws.amazon.com/jp/blogs/news/ai-bpr/",
+    "title": "AWS AI駆動の業務変革手法",
+    "published": "2026-04-21",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "DevRel発AI-BPRは業務の強み・顧客価値から役割を組み替え、経営層参加事例も公表。全社KPI/部署調整が必要な規模へのProServe専用メニューは構築予定。全社改革完了の実績とはしない。"
+  },
+  {
+    "id": "V2P008",
+    "url": "https://amazon.jobs/en-gb/jobs/10503564/2028-aws-solution-architect-field-ags-apj-tech-cs",
+    "title": "AWS 28卒SA求人10503564",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "search_only",
+    "summary": "顧客課題からシステム全体のボトルネックを特定し、AWSサービスを選択設計して導入完了まで伴走と説明。学士以上28/9まで、英語ビジネス、日本語ネイティブ。同時複数選考不可。",
+    "access_note": "公式検索本文を再確認。直接openはUnexpectedStatusCode、提出可能性は未確認。"
+  },
+  {
+    "id": "V2P009",
+    "url": "https://aws.amazon.com/jp/careers/newgraduate/solutionsarchitect/",
+    "title": "AWS新卒SAページ",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "新卒SAのページは存在するが、今回取得本文にはオフィス紹介のみで2028/受付開始の記載なし。個別28求人は公式検索本文に残るが直接取得失敗、現在受付を確定できない。",
+    "access_note": "webに加えcurl HTML本文も確認。前回の28受付表示を現在値として継承しない。"
+  },
+  {
+    "id": "V2P010",
+    "url": "https://aws.amazon.com/jp/careers/teams/professionalservices/employee5/",
+    "title": "AWS ProServe Cloud Architect社員記事",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "プリセールスとコンサルタントを兼務し、顧客課題を捉えて生成AI・大規模移行・モダナイズの案件を立ち上げ遂行。12年ほどのエンジニア経験等を持つ人物例。"
+  },
+  {
+    "id": "V2P011",
+    "url": "https://aws.amazon.com/jp/careers/teams/supportengineering/",
+    "title": "AWS Support Engineering",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "技術課題の解決と効果的な利用の提案を担う。調査・検証で技術的障害を取り除く価値はあるが、全社方針の再設計を主務とする記述ではない。"
+  },
+  {
+    "id": "V2P012",
+    "url": "https://www.salesforce.com/jp/company/careers/university-homepage/",
+    "title": "Salesforce Futureforce職種紹介",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "SEは導入前の業務に合わせた製品デモ・提案、CSGは導入後の技術サポート/活用支援。新卒制度は確認、28現行専用受付は未確認。",
+    "access_note": "職種タブは直接本文と公式検索本文を照合。"
+  },
+  {
+    "id": "V2P013",
+    "url": "https://www.salesforce.com/jp/blog/jp-solution-sketch-vol1/",
+    "title": "新卒SEによる営業AIチーム設計",
+    "published": "2026-09-11",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "2023新卒の国内SEが2026/6イベント用に営業5役のAIソリューションを設計。仕事の文脈・役割・権限・評価・監督の統合を説明。デモであり顧客全社本番変革実績とは別。"
+  },
+  {
+    "id": "V2P014",
+    "url": "https://www.salesforce.com/jp/news/press-releases/2026/06/09/agentforce-world-tour-tokyo2026/",
+    "title": "Agentforce World Tour Tokyo2026",
+    "published": "2026-06-09",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "国内企業に対する人とAIの協働・エージェンティック企業変革の方向を紹介。会社方針とSE個人の責任範囲は分離する。"
+  },
+  {
+    "id": "V2P015",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/ja-JP/External_Career_Site/job/Forward-Deployed-Engineer--Multiple-Levels-_JR355047",
+    "title": "Salesforce東京FDE JR355047",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "search_only",
+    "summary": "5年以上の本番ソリューション実務。Agentforce/LLM、データ統合、初期から本番・継続最適化へ。日本語英語・出張要件あり。新卒枠ではない。",
+    "access_note": "公式検索本文のみ。直接ページは可読本文0行。"
+  },
+  {
+    "id": "V2P016",
+    "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/consulting-engineer.html",
+    "title": "Cisco Consulting Engineer新卒職務",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "課題言語化、要件設計、運用改善の3フェーズ。経験を積んだ後の全社ネットワーク刷新・データセンター設計例を説明。全社インフラ刷新と全社事業方針転換は別。"
+  },
+  {
+    "id": "V2P017",
+    "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/associate-solutions-engineer.html",
+    "title": "Cisco Solutions Engineer新卒職務",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "営業と連携して顧客IT環境を分析し要件整理、設計/PoC、デモ、提案。技術からビジネスの課題に挑むが経営戦略決定や本番実装責任は未記載。"
+  },
+  {
+    "id": "V2P018",
+    "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/technical-consulting-engineer.html",
+    "title": "Cisco TCE新卒職務",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "主に運用中の高度障害対応、ログ分析・再現検証・海外開発との解決。AI自動化の利用もあるが、今回の変革志向との距離は残る。"
+  },
+  {
+    "id": "V2P019",
+    "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/cisco-new-graduate-recruitment.html",
+    "title": "Cisco28年度新卒本選考",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "東京28卒まで・就業0-3年未満・全学部、SE/CE/TCEを掲載。希望職種は書類通過後提出、予告なく募集終了あり。"
+  },
+  {
+    "id": "V2P020",
+    "url": "https://www.oracle.com/jp/careers/opportunities/sales/",
+    "title": "Oracle Sales/Solution Engineer職務",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "SEもTechとApplication等で活動が異なる。Applicationは会計・人事・SCM・CX、戦略顧客/業種、技術/セキュリティ等の組織。経営層との戦略的関係は営業の説明でありSE全員へ転用しない。"
+  },
+  {
+    "id": "V2P021",
+    "url": "https://jobs.sap.com/en/students-and-graduates/academies/academy-for-customer-success/",
+    "title": "SAP Academy Customer Success",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "Solution Advisoryは業務課題をSAP解へ翻訳し価値を示す、顧客セールス過程の専門職。一般要項2-3年経験。日本28新卒枠の証明ではない。"
+  },
+  {
+    "id": "V2P022",
+    "url": "https://careers.sap.com/job/Tokyo-All-programs-Academy-for-Customer-Success-JAPAN-(Hybrid)-Toky-100-0004/1426534433/",
+    "title": "SAP日本Academy個別求人",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "確認求人はposition filledを再確認。"
+  },
+  {
+    "id": "V2P023",
+    "url": "https://jobs.sap.com/job/Tokyo-SAP-Student-Training-and-Rotation-%28STAR%29-Program-Digital-Customer-Engagement-Manager%282028Grads%29-Toky-100-0004/1430643433/",
+    "title": "SAP STAR28 DCEM個別求人",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "unavailable",
+    "summary": "直接取得は総合求人一覧へ転送。今回の本文再取得不可。前回記録のRegular Part Time・選考期限経過を継承し、現行受付とはしない。",
+    "access_note": "jobs.sap.com/en/jobs/へredirect、個別本文なし。"
+  },
+  {
+    "id": "V2P024",
+    "url": "https://www.amazon.jobs/en/jobs/10503558/class-of-2028-2029-internship-software-development-engineers-amazon-international-stores",
+    "title": "Amazon28/29 SDEインターン10503558",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "日本拠点から複数市場のEC機能を設計開発運用。数百万人の利用規模を掲げ、機能の一貫担当とAI開発支援を説明。2027夏8-12週インターン。会社全体の事業方針変更を担当する根拠ではない。"
+  },
+  {
+    "id": "V2P025",
+    "url": "https://amazon.jobs/en/jobs/10506482/class-of-2028-full-time-applied-scientists-amazon-international-stores-amazon-japan-store-tech",
+    "title": "Amazon28 Applied Scientist10506482",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "検索・推薦等のMLモデル/アルゴリズム、ライブ実験、本番化。多数市場への影響がある一方、モデル研究が職責に明記。企業全社変革構想の役割とは異なる。"
+  },
+  {
+    "id": "V2P026",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/135837305460925126-ai-customer-engineer-ai-platform-google-cloud-japanese?catego=&page=24",
+    "title": "Google東京AI CE別ID公式検索本文",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "search_only",
+    "summary": "6年クラウド経験、技術/経営層への説明、AI採用の技術障害除去、デモとGTM技術戦略。顧客企業全社経営戦略ではなく製品採用・技術GTMの役割。",
+    "access_note": "公式検索本文を確認。直接openは求人一覧に遷移、同職名リンクはあるが個別本文・受付現行性未確認。既存94822628547535558も一覧遷移。"
+  },
+  {
+    "id": "V2P027",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/116466339920388806-forward-deployed-engineer-generative-ai-google-cloud-japanese-english?hl=zh-SG&jid=195025001&page=13",
+    "title": "Google東京FDE公式検索本文",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "search_only",
+    "summary": "Python/ML5年、事前学習モデル応用。PoCから本番エージェント、既存システム接続、評価・観測基盤、顧客と共開発。新卒入口ではない。",
+    "access_note": "直接openは求人一覧。受付存続未確認。"
+  },
+  {
+    "id": "V2P028",
+    "url": "https://aws.amazon.com/jp/careers/teams/professionalservices/employee10/",
+    "title": "AWS Associate Professional Services Business新卒社員",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "入社9カ月OJT中の新卒社員。BusinessはITだけでなく企業戦略・事業計画の課題支援を行い、本人もOJTで顧客案件に関与。初日から戦略決定の責任者とはしない。"
+  },
+  {
+    "id": "V2P029",
+    "url": "https://aws.amazon.com/jp/careers/teams/professionalservices/employee7/",
+    "title": "AWS Cloud Strategy & Operations Advisory社員",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "組織横断で全社IT/クラウド/AI戦略・ロードマップ、CCoE/AICoE組成、役割責任、人材育成を支援。本人は主に戦略計画、前職R&Dの経験者。"
+  },
+  {
+    "id": "V2P030",
+    "url": "https://aws.amazon.com/jp/careers/newgraduate/Proserve/employee03/",
+    "title": "AWS新卒Application Modernization社員",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "2023年新卒社員の職務例。本人が業務分析/要件整理からAIエージェント設計構築まで関与し、チームは企画/組織/開発過程を支援。社歴3年10カ月表示は確認日2026/12/1と時系列整合せず、記事時点未確定。",
+    "access_note": "本文該当節を直接確認。入社年と社歴表示に時系列の不整合あり、採用時点・入口の現行証拠には使わない。"
+  },
+  {
+    "id": "V2F001",
+    "url": "https://www.smfg.co.jp/gr2026/transformation/",
+    "title": "SMFG 統合報告書2026 CIOメッセージ",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "経営・業務戦略とIT変革を一体推進。企画開発機能・人材を強化し、企画から実装の一貫性を掲げる。AIによる顧客体験・プロセス・提供価値の変革を目指す。"
+  },
+  {
+    "id": "V2F002",
+    "url": "https://www.smfg.co.jp/dx_link/article/0228.html",
+    "title": "AI-CEO 開発の舞台裏",
+    "published": "2026-03-05",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "業務部門と技術側の橋渡し、アーキテクチャ・データ・リスクの判断を担当者が説明。AI-CEOは文化醸成の第一歩で、AI導入の利益効果は自動的でない。保守データ更新も重要。"
+  },
+  {
+    "id": "V2F003",
+    "url": "https://www.smbc-freshers.com/course07/",
+    "title": "SMBC データサイエンスコース",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "分析・施策化とデータ基盤企画開発、ガバナンス、人材育成を職務として区別。分析専業とも全社戦略専業とも限らない。"
+  },
+  {
+    "id": "V2F004",
+    "url": "https://www.smbc-freshers.com/course06/",
+    "title": "SMBC IT・デジタルコース",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "グループ経営をIT起点で担い、IT戦略企画実行・プロジェクト推進・Olive/Trunk等の新価値を説明。安定社会インフラ提供もミッション。"
+  },
+  {
+    "id": "V2F005",
+    "url": "https://www.smbc-freshers.com/job/",
+    "title": "SMBC 募集要項",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "28MyPageリンクはあるが公開募集本文の学位期限は2027/9末。コース初期配属確約は記載するが28資格・当該受付とは別。"
+  },
+  {
+    "id": "V2F006",
+    "url": "https://www.mufg.jp/profile/strategy/dx/articles/0135/index.html",
+    "title": "MUFG コンサルティング&デリバリーチーム",
+    "published": "2026-02-03",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "40超の本部各部を対象にニーズ構造化・企画要件整理・実装定着。約30AIユースケース、個別業務改善と横断組織を区別。"
+  },
+  {
+    "id": "V2F007",
+    "url": "https://www.mufg.jp/profile/strategy/dx/articles/0137/index.html",
+    "title": "MUFG ML/AIガバナンスチーム",
+    "published": "2026-03-03",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "AI/データPoC支援の採択案件を外部専門家と業務適用まで支援。AI推進担当2名とガバナンスも担うリーダーを区別。経験者例であり新卒担当ではない。"
+  },
+  {
+    "id": "V2F008",
+    "url": "https://www.mufg.jp/profile/strategy/dx/articles/0130/index.html?link_id=top_pickup02",
+    "title": "MUFGがAI Nativeな組織をめざす理由",
+    "published": "2025-10-21",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "AI-bowを独自開発し全行展開。新卒は教育・利用分析例、基盤開発は経験者例。会社方針への近さと個人担当を区別。"
+  },
+  {
+    "id": "V2F009",
+    "url": "https://www.saiyo.bk.mufg.jp/job/system/index.html",
+    "title": "MUFG システム・デジタルコース",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "システム/デジタルのミッション・MUIT出向で開発リリース・ビジネス部門との要件策定から、将来の全体IT戦略と超上流への経路を説明。保証された単一経路ではない。"
+  },
+  {
+    "id": "V2F010",
+    "url": "https://www.saiyo.bk.mufg.jp/internship/digital/",
+    "title": "MUFG 夏就労型デジタルインターン",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "現場AsIs/ToBe、ローコード開発・PM、生成AI企画設計試作実装の学生体験。2026夏の期限/実施済み資料で当該本採用保証ではない。"
+  },
+  {
+    "id": "V2F011",
+    "url": "https://www.marubeni.com/jp/news/2026/release/data/202601231-2J.pdf",
+    "title": "丸紅 機構改革および役員人事",
+    "published": "2026-01-23",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "2026/4/1社長直轄VCO新設とDI部廃止を正式公表。古い採用ページの部名を現組織としない。"
+  },
+  {
+    "id": "V2F012",
+    "url": "https://www.marubeni.com/jp/ir/reports/integrated_report/pdf/2026_jp_03.pdf",
+    "title": "丸紅 統合報告書2026 SECTION3",
+    "published": "2026",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "p33旧DI等のVCO集約を明記。VCOがCDIO傘下機能等と連携し、事業会社価値向上を推進。p21投資前価値向上仮説と投資後施策、p33-34内製AIと現場展開。"
+  },
+  {
+    "id": "V2F013",
+    "url": "https://www.marubeni.com/en/ir/reports/ir_day/pdf/ir_day_202609_vco_script_en.pdf",
+    "title": "Marubeni IR Day2026 VCO説明スクリプト",
+    "published": "2026-09",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "約60名のAI/IT・PMI・財務等CoE、経営改善と現場実装。AI分析ツールを約300主要グループ会社に展開予定、内製AI基盤利用者25000超等を会社公表。予定・自社算定効果は独立測定と区別。"
+  },
+  {
+    "id": "V2F014",
+    "url": "https://www.marubeni-recruit.com/new-graduate/career-vision/digital-innovation/",
+    "title": "丸紅 Career Vision DI部（旧表示）",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "公開本文は旧DI部と2027/7末卒資格。事業開発→全社デジタル戦略/事業推進の経路を説明。現VCO28卒配属募集と自動同一視しない。"
+  },
+  {
+    "id": "V2F015",
+    "url": "https://www.marubeni-recruit.com/entry",
+    "title": "丸紅 エントリーページ",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "28年度Entry/MyPageを掲載、募集情報の本文は27年度への導線。28VCO募集要項の代替にはしない。"
+  },
+  {
+    "id": "V2F016",
+    "url": "https://www.mitsui.com/jp/ja/ir/library/online2026/message/cdio.html",
+    "title": "三井物産 統合報告書2026 CDIOメッセージ",
+    "published": "2026",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "グループ共通DDM基盤から100以上組織200件超案件（2026/6末）を推進。新AI戦略推進ユニットをICT事業本部に設け、事業現場で実装展開し事業価値/新機会を生む方針。"
+  },
+  {
+    "id": "V2F017",
+    "url": "https://www.mitsui.com/jp/ja/release/2026/1252734_15330.html",
+    "title": "三井物産 次期中期計画に向けた機構改組",
+    "published": "2026-01-15",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "2026/4/1付AI戦略推進ユニット新設。知見集約し全社戦略を実現する主軸として現場AI実装とビジネス創出。"
+  },
+  {
+    "id": "V2F018",
+    "url": "https://career.mitsui.com/career-jobs/dcs_2401/",
+    "title": "三井物産 デジタル総合戦略部キャリア募集",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "全社DX/AI変革を担う部の職務をDX戦略・価値創造・R&D・データ・基盤PM等へ区分。経験者募集であり新卒R&D確約ではない。"
+  },
+  {
+    "id": "V2F019",
+    "url": "https://career.mitsui.com/recruit/recruit/",
+    "title": "三井物産 新卒採用情報",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "28卒総合職、2028/9末学位取得見込み資格を確認。専門組織/AIユニット配属を記載する専用入口ではない。"
+  },
+  {
+    "id": "V2F020",
+    "url": "https://www.itochu.co.jp/ja/about/dx/ai/index.html",
+    "title": "伊藤忠 生成AI活用",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "生成AIラボ/内製AIを経営支援へ発展。素材提案ユースケース横展開、投資候補探索〜調査〜申請にAIを使い社内知見と組合せる。"
+  },
+  {
+    "id": "V2F021",
+    "url": "https://www.itochu.co.jp/ja/about/dx/organization/index.html",
+    "title": "伊藤忠 AIX推進体制",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "IT・デジタル戦略部はコーポレート/ビジネス横断推進、情報通信部門の事業推進と分ける。内製生成AIラボ・データ活用組織も掲載。"
+  },
+  {
+    "id": "V2F022",
+    "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0132",
+    "title": "住友商事 DAIS全貌",
+    "published": "2026-07-15",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "事業構造の進化、900社事業現場とSCSK等技術の組合せ、事業現場実装経験を重視するDグレード。中長期産業モデルは目標であり実現済みとしない。"
+  },
+  {
+    "id": "V2F023",
+    "url": "https://www.sumitomocorp.com/-/media/Files/hq/ir/explain/irday/20261127-Presentation.pdf?sc_lang=ja",
+    "title": "住友商事 IR Day2026 DAIS更新",
+    "published": "2026-11-27",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "p11Sakana/SCSK/住商3社の研究開発→実装運用→産業展開の分担を明示。住商は事業化・顧客基盤・展開の強み。SCSK技術実装を住商社員の担当と誤認しない。"
+  },
+  {
+    "id": "V2F024",
+    "url": "https://sumitomocorp-recruiting.com/recruit/new-graduate/",
+    "title": "住友商事 新卒採用（本文27）",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "28登録あり、本文27WILL/OPEN選考の説明。28デジタルAI組織配属や受付を証明しない。"
+  },
+  {
+    "id": "V2F025",
+    "url": "https://www.mitsubishicorp.com/jp/en/news/release/2025/files/mcpr251219e.pdf",
+    "title": "三菱商事 FY2026役員・組織改組",
+    "published": "2025-12-19",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "p12AIソリューションTFは事業変革/新事業、ソリューション開発、AI基盤戦略等。AI&IT戦略部はIT運営に加えグループAI基盤開発展開。別組織と明記。"
+  },
+  {
+    "id": "V2F026",
+    "url": "https://www.saiyou.tokiomarine-nichido.co.jp/information/bosyu/sogo_spec_qa2.html",
+    "title": "東京海上日動 SPEC IT戦略Q&A",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "経営課題解決・業務イノベーション・新ビジネスモデルを明記し、稼働追求も行う。事業当事者として戦略から開発運用改善まで関与との採用説明。"
+  },
+  {
+    "id": "V2F027",
+    "url": "https://www.saiyou.tokiomarine-nichido.co.jp/recruiting/oubo/specit.html",
+    "title": "東京海上日動 SPEC IT戦略募集27",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "27年度の正式要項。28募集本文や28受付へ転用しない。"
+  },
+  {
+    "id": "V2F028",
+    "url": "https://www.jpx-recruit.jp/career/crosstalk03/",
+    "title": "JPX DSコース若手社員クロストーク",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "2025入社社員がJ-WSクラウド移行とJ-LAKE新規データ事業を担当。別社員のJ-GATE/J-NET開発維持とは区別。業務理解/ベンダ協働/全体技術俯瞰も説明。"
+  },
+  {
+    "id": "V2F029",
+    "url": "https://www.jpx-recruit.jp/recruit/requirements/",
+    "title": "JPX 募集要項",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "本文2027/3卒資格、28MyPage導線。DSはデジタルソリューションでデータ技術領域を特定、事業多角化/サービス高度化と将来経営人材を期待。"
+  },
+  {
+    "id": "V2F030",
+    "url": "https://aws.amazon.com/jp/blogs/news/jpx-quicksight-dashboard-competition/",
+    "title": "JPX総研寄稿 J-LAKE活用",
+    "published": "2026-05-11",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "search_only",
+    "summary": "JPX社員による日本語技術寄稿、QuickSight/LakeFormationを用いたデータ活用とAIデータ検索ポータル。今回は公式検索本文確認に限定。"
+  },
+  {
+    "id": "V2F031",
+    "url": "https://www.dx-recruit.mitsuifudosan.co.jp/careers/description/",
+    "title": "三井不動産 エキスパートIT募集",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "DXコンサルは課題分析/構想/企画/PoC中心、設計構築運用の関与は案件次第。AIエージェントや営業/マンション管理等変革例、2年以上経験。業務基幹PMは募集休止。"
+  },
+  {
+    "id": "V2F032",
+    "url": "https://www.mitsuifudosan.co.jp/corporate/ir/library/integratedreport/ir2026/dx/",
+    "title": "三井不動産 統合報告書2026 DX戦略",
+    "published": "2026",
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "意思決定支援・業務プロセス/組織共通業務見直しと新顧客価値へAIを広げる方向。役員方針を各社員の権限としない。"
+  },
+  {
+    "id": "V2F033",
+    "url": "https://career.mec.co.jp/dx/job/team01.html",
+    "title": "三菱地所 DXチーム",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "SoRは社内基幹/AI基盤企画開発運用保守、BPRは部門横断業務改革、UX/コンテンツは街プラットフォームの戦略と体験設計。別チームの職責を混ぜない。"
+  },
+  {
+    "id": "V2F034",
+    "url": "https://career.mec.co.jp/dx/occupation/index.html",
+    "title": "三菱地所 デジタルIT職種",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "SoE企画PMと共通機能開発、SoR側PMはBPRから導入へ。実開発は関連会社/ベンダ等という職務もある。リーダー経験等を求める経験者職。"
+  },
+  {
+    "id": "V2F035",
+    "url": "https://www.boj.or.jp/about/recruit/fresh/outline/sub_system.htm",
+    "title": "日本銀行 システム企画開発",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "日銀ネット高度化・政策組織業務IT、企画側要望を技術選定〜設計製造テストへ。運行管理/安全性も対象。"
+  },
+  {
+    "id": "V2F036",
+    "url": "https://www.boj.or.jp/about/recruit/fresh/information/course.htm",
+    "title": "日本銀行28予定コース",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "特定コースにSE分野が独立記載、システム企画開発/運行維持、モデル②SE採用者はシステム情報局経験。28正式募集受付/資格の別確認は必要。"
+  },
+  {
+    "id": "V2F037",
+    "url": "https://www.goldmansachs.com/japan/careers/divisions/engineering",
+    "title": "GS日本 Engineering",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "東京のアジア業務の内製システム、ビジネス要望に基づく開発全工程。自社運用/社内ITも範囲。全社方針変革の職務保証はない。"
+  },
+  {
+    "id": "V2F038",
+    "url": "https://www.goldmansachs.com/japan/careers/students/students-local",
+    "title": "GS28卒新卒情報",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "Engineeringを部門別採用対象に含める。2027/8〜2028/7卒、確認回2026/11/5締切で終了。"
+  },
+  {
+    "id": "V2F039",
+    "url": "https://www.morganstanley.co.jp/ja/people/students-graduates/resources/business-areas/technology",
+    "title": "MS日本 情報技術",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "Applicationは金融業務開発運用、InfrastructureはOS/DB/ネットワーク/共通API/監視ヘルプデスク等。全社経営変革専業という説明ではない。"
+  },
+  {
+    "id": "V2F040",
+    "url": "https://www.morganstanley.co.jp/ja/people/students-graduates/events-programs/2026-technology-summer-analyst-program",
+    "title": "MS東京2026 Technology夏",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "full_text",
+    "summary": "28卒相当国内大学院可、10週実務、システム開発・クラウド化・保守効率化も例。5/7締切済み。"
+  },
+  {
+    "id": "V2F041",
+    "url": "https://www.jpmorganchase.com/careers/explore-opportunities/programs/software-engineer-fulltime",
+    "title": "JPM Global Software Engineer Program",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "新卒はアジャイルチームで設計構築テスト改善、業務/社内機能を支援。global職務でありJapan28SE入口/全社戦略関与の証拠ではない。"
+  },
+  {
+    "id": "V2F042",
+    "url": "https://www.mizuho-fg.co.jp/dx/recruit/index.html",
+    "title": "MIZUHO DX 採用",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "GCDTO配下、全社AIとEndToEnd業務変革。AIEngineer/PM等を区別する経験者職。活動適合は強いが前回同一表ゲート未達を覆す証拠は今回なし。"
+  },
+  {
+    "id": "V2F043",
+    "url": "https://www.mizuho-fg.co.jp/saiyou/job/it/index.html",
+    "title": "みずほ IT業務",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "設計開発/企画・管理/保守運用全域、新規サービス/事業戦略も例。通常業務の変革比率は未公表。"
+  },
+  {
+    "id": "V2F044",
+    "url": "https://www.nissay-saiyo.com/works/job/course/sogo03.html",
+    "title": "日本生命 IT戦略コース",
+    "published": null,
+    "accessed": "2026-12-01",
+    "type": "official",
+    "read_status": "partial",
+    "summary": "IT初期配属確約、全社企画開発と若手大規模案件を説明。ただし当該ITコースの偏差値ゲート未達を覆す証拠なし。"
   }
 ]

@@ -1,706 +1,508 @@
 {
-  "checked_at": "2026-11-30 JST",
-  "notion_root": {
-    "id": "428161f2809780329986ea75dff96c82",
-    "url": "https://app.notion.com/p/428161f2809780329986ea75dff96c82"
+  "date": "2026-12-01",
+  "version": 2,
+  "notion": {
+    "pages_fetched": 68,
+    "fetch_failures": [],
+    "all_full_width": true,
+    "candidate_checks": [
+      {
+        "id": "I06",
+        "tier": 1,
+        "fields_checked": 14,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "F07",
+        "tier": 1,
+        "fields_checked": 14,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "F06",
+        "tier": 1,
+        "fields_checked": 14,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I01",
+        "tier": 1,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I07",
+        "tier": 1,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "F01",
+        "tier": 1,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "F04",
+        "tier": 1,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I19",
+        "tier": 1,
+        "fields_checked": 14,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "F24",
+        "tier": 1,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "F08",
+        "tier": 1,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "P19",
+        "tier": 1,
+        "fields_checked": 12,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "P04",
+        "tier": 1,
+        "fields_checked": 12,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "P01",
+        "tier": 1,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I09",
+        "tier": 1,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I03",
+        "tier": 1,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "F02",
+        "tier": 1,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "R06",
+        "tier": 1,
+        "fields_checked": 14,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "F03",
+        "tier": 1,
+        "fields_checked": 14,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I21",
+        "tier": 1,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "F11",
+        "tier": 1,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "F25",
+        "tier": 2,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "F09",
+        "tier": 2,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I23",
+        "tier": 2,
+        "fields_checked": 14,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I22",
+        "tier": 2,
+        "fields_checked": 14,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "R10",
+        "tier": 2,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "R09",
+        "tier": 2,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "R08",
+        "tier": 2,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "P20",
+        "tier": 2,
+        "fields_checked": 12,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "P08",
+        "tier": 2,
+        "fields_checked": 12,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "P03",
+        "tier": 2,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I12",
+        "tier": 2,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I16",
+        "tier": 2,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I04",
+        "tier": 2,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "F05",
+        "tier": 2,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "F10",
+        "tier": 2,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "R03",
+        "tier": 3,
+        "fields_checked": 14,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "R01",
+        "tier": 3,
+        "fields_checked": 14,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I10",
+        "tier": 3,
+        "fields_checked": 12,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I08",
+        "tier": 3,
+        "fields_checked": 12,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I11",
+        "tier": 3,
+        "fields_checked": 12,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "P02",
+        "tier": 3,
+        "fields_checked": 12,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "P15",
+        "tier": 3,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "P06",
+        "tier": 3,
+        "fields_checked": 12,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "P07",
+        "tier": 3,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I05",
+        "tier": 3,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "F14",
+        "tier": 3,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "F15",
+        "tier": 3,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "R02",
+        "tier": 3,
+        "fields_checked": 14,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "P17",
+        "tier": 3,
+        "fields_checked": 12,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I02",
+        "tier": 3,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "F13",
+        "tier": null,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "F20",
+        "tier": null,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "F21",
+        "tier": null,
+        "fields_checked": 14,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I13",
+        "tier": null,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I14",
+        "tier": null,
+        "fields_checked": 12,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I17",
+        "tier": null,
+        "fields_checked": 13,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "I18",
+        "tier": null,
+        "fields_checked": 12,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "P13",
+        "tier": null,
+        "fields_checked": 12,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "P14",
+        "tier": null,
+        "fields_checked": 12,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "R04",
+        "tier": null,
+        "fields_checked": 14,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "R05",
+        "tier": null,
+        "fields_checked": 14,
+        "missing": [],
+        "missingurls": []
+      },
+      {
+        "id": "R07",
+        "tier": null,
+        "fields_checked": 14,
+        "missing": [],
+        "missingurls": []
+      }
+    ],
+    "containers": {
+      "root": {
+        "children": 5,
+        "tables": 3,
+        "expected_candidates": 50,
+        "missing_candidate_links": []
+      },
+      "tier1": {
+        "children": 20,
+        "tables": 1,
+        "expected_candidates": 20,
+        "missing_candidate_links": []
+      },
+      "tier2": {
+        "children": 15,
+        "tables": 1,
+        "expected_candidates": 15,
+        "missing_candidate_links": []
+      },
+      "tier3": {
+        "children": 15,
+        "tables": 1,
+        "expected_candidates": 15,
+        "missing_candidate_links": []
+      },
+      "reserve": {
+        "children": 12,
+        "tables": 0,
+        "expected_candidates": 0,
+        "missing_candidate_links": []
+      },
+      "method": {
+        "children": 0,
+        "tables": 0,
+        "expected_candidates": 0,
+        "missing_candidate_links": []
+      }
+    },
+    "visual_verification": "Native table/columns/callout serialization and links verified by fetch. No screenshot-based screen inspection.",
+    "candidate_fields_matched": 807,
+    "candidate_field_mismatches": 0,
+    "candidate_url_mismatches": 0
   },
-  "created_pages": 55,
-  "updated_existing_pages": 1,
-  "recommended_candidate_pages": 50,
-  "summary_checks": [
-    {
-      "id": "428161f2809780329986ea75dff96c82",
-      "title": "👨‍🎓 志向性にあったJTC",
-      "full_width": true,
-      "expected_rows": 50,
-      "links_ok": true,
-      "axis_badges": 50,
-      "has_empty_url": false,
-      "table_count": 3,
-      "child_pages": 5,
-      "error": false
-    },
-    {
-      "id": "428161f2809781c6a690ed73ef701a83",
-      "title": "⭐ 01｜特におすすめ：20の活動・職種",
-      "full_width": true,
-      "expected_rows": 20,
-      "links_ok": true,
-      "axis_badges": 20,
-      "has_empty_url": false,
-      "table_count": 1,
-      "child_pages": 20,
-      "error": false
-    },
-    {
-      "id": "428161f2809781b7bd56f35ba38a7ac2",
-      "title": "🔷 02｜次におすすめ：15の活動・職種",
-      "full_width": true,
-      "expected_rows": 15,
-      "links_ok": true,
-      "axis_badges": 15,
-      "has_empty_url": false,
-      "table_count": 1,
-      "child_pages": 15,
-      "error": false
-    },
-    {
-      "id": "428161f28097817f8a43cad153730ddc",
-      "title": "🔎 03｜条件を確認して比較したい：15の活動・職種",
-      "full_width": true,
-      "expected_rows": 15,
-      "links_ok": true,
-      "axis_badges": 15,
-      "has_empty_url": false,
-      "table_count": 1,
-      "child_pages": 15,
-      "error": false
-    },
-    {
-      "id": "428161f2809781af8d32f71bfa9170ae",
-      "title": "📚 調査方法・偏差値の照合・確認範囲",
-      "full_width": true,
-      "expected_rows": 0,
-      "links_ok": true,
-      "axis_badges": 0,
-      "has_empty_url": false,
-      "table_count": 0,
-      "child_pages": 0,
-      "error": false
-    },
-    {
-      "id": "428161f28097811d95f4cf4c639709a8",
-      "title": "🗂️ 保留・追加比較｜推薦表へ入れなかった候補",
-      "full_width": true,
-      "expected_rows": 0,
-      "links_ok": true,
-      "axis_badges": 0,
-      "has_empty_url": false,
-      "table_count": 0,
-      "child_pages": 0,
-      "error": false
-    }
-  ],
-  "candidate_checks": [
-    {
-      "id": "I01",
-      "page_id": "428161f2-8097-81c9-8968-f8c2cdc3b643",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "I05",
-      "page_id": "428161f2-8097-81e9-9c27-e2fc88961963",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "I03",
-      "page_id": "428161f2-8097-8143-8024-fd5a3f79c365",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "I07",
-      "page_id": "428161f2-8097-810b-ac56-edeba114e515",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "F03",
-      "page_id": "428161f2-8097-81d4-a722-ce415b45d56d",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "F04",
-      "page_id": "428161f2-8097-812e-9be5-cf3e7f655a55",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "F01",
-      "page_id": "428161f2-8097-813d-95c8-d733515989e4",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "F07",
-      "page_id": "428161f2-8097-8125-ae3c-eefd3515b7ce",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "F06",
-      "page_id": "428161f2-8097-8133-8da7-c827ed71ede2",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "R01",
-      "page_id": "428161f2-8097-81d0-a739-db976c67cff7",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "R03",
-      "page_id": "428161f2-8097-8111-ab55-da30fde84936",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "R06",
-      "page_id": "428161f2-8097-81c6-9122-c8e4de8d53ab",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "P01",
-      "page_id": "428161f2-8097-8121-a79c-f78fa5c512cb",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "P04",
-      "page_id": "428161f2-8097-81b0-9a4b-f60f14c8f641",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "P03",
-      "page_id": "428161f2-8097-81ce-aa01-e9db056780d1",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "I02",
-      "page_id": "428161f2-8097-8171-8da8-d440182916f6",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "I04",
-      "page_id": "428161f2-8097-81c2-92c1-ecf97117cbe7",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "I09",
-      "page_id": "428161f2-8097-814a-b499-ee8f522d27c1",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "I17",
-      "page_id": "428161f2-8097-8101-aa2a-ddc69c28323d",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "P17",
-      "page_id": "428161f2-8097-8106-861d-c8b689ac53d8",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "P08",
-      "page_id": "428161f2-8097-81a1-86e4-f3ec7fdc8f93",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "P15",
-      "page_id": "428161f2-8097-818c-b428-d3848bdbc632",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "I08",
-      "page_id": "428161f2-8097-81ef-a5a8-f9be13cd8390",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "I10",
-      "page_id": "428161f2-8097-813d-ade8-e540b8bf6e01",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "I11",
-      "page_id": "428161f2-8097-81db-96af-e56c43b6ff65",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "I14",
-      "page_id": "428161f2-8097-81cc-aebc-de9b8d915c4a",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "I13",
-      "page_id": "428161f2-8097-81fe-843c-db2fe26d6a2c",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "F02",
-      "page_id": "428161f2-8097-81ef-ba1f-c5b6eec12c70",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "F05",
-      "page_id": "428161f2-8097-813d-8a63-d665b4d73c0c",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "F08",
-      "page_id": "428161f2-8097-8104-b2e5-e21b08525076",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "F10",
-      "page_id": "428161f2-8097-8150-906a-f82cea4abf70",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "F11",
-      "page_id": "428161f2-8097-8176-bf05-d604ad80dadf",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "F20",
-      "page_id": "428161f2-8097-81bd-8e10-cfab67165768",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "F21",
-      "page_id": "428161f2-8097-8191-bd3c-fd1a80c11b4a",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "R02",
-      "page_id": "428161f2-8097-811a-b63c-eb4cc2a0ec42",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "P02",
-      "page_id": "428161f2-8097-810a-ac86-d098f083bb91",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "P06",
-      "page_id": "428161f2-8097-81de-837f-d87e9e1a0b8e",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "P13",
-      "page_id": "428161f2-8097-81e2-8572-f3032dd6e0df",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "P14",
-      "page_id": "428161f2-8097-8101-b5d1-d2b0a07de5e8",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "I06",
-      "page_id": "428161f2-8097-815c-8d39-d624513700df",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "I12",
-      "page_id": "428161f2-8097-814e-8a08-c9cab010f133",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "I16",
-      "page_id": "428161f2-8097-813a-9a82-dce77665592d",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "I18",
-      "page_id": "428161f2-8097-8125-a96e-da7cf74f2684",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "I19",
-      "page_id": "428161f2-8097-81bf-9e8b-cc942d52433e",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "I21",
-      "page_id": "428161f2-8097-8100-bf4c-d25f158262a3",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "F09",
-      "page_id": "428161f2-8097-81c3-98d0-d587112fff1c",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "F13",
-      "page_id": "428161f2-8097-81e8-ae21-d30c7009f0ee",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "R04",
-      "page_id": "428161f2-8097-815a-b0ee-c0f2ce0d6e0b",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "R05",
-      "page_id": "428161f2-8097-8150-9898-cb1354896264",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    },
-    {
-      "id": "R07",
-      "page_id": "428161f2-8097-8194-bd1d-ee16c1a441b0",
-      "facts_ok": true,
-      "sources_ok": true,
-      "entry_ok": true,
-      "recommendation_ok": true,
-      "difference_ok": true,
-      "limitations_ok": true,
-      "full_width": true,
-      "error": false
-    }
-  ],
-  "all_candidate_checks_pass": true,
-  "scope": "全56ページをfetch読戻し。主要事実、出典URL、推薦理由、採用状態、一覧から詳細の50リンク、20/15/15、独立したAI/IT表示、全幅・列・表タグを確認。Notionの実レンダリングのスクリーンショット検査は行っていない。 最終更新後、全50ページの相違点と留保も保存済み内容へ照合した。",
-  "corrections_applied": [
-    "SMBC募集本文27卒と28登録を分離",
-    "MUFG技術開発担当の経験者と新卒の利用推進を区別",
-    "Suntory職種数と旧部署・旧実証の時点",
-    "AWS ML社員本文の再取得確認",
-    "SAP STAR学生制度・掲載期限経過",
-    "Amazonのインターン/正社員・STEM・言語等を分離",
-    "一覧にAI/ITバッジを追加し、リクルートの27卒終了を表示",
-    "公開面から内部ID F03の表記を具体的な仕事名へ修正",
-    "一般的な外部顧客案件との比較であると明示し、コンサル全職種を短期・助言中心とする断定を避けた"
-  ],
-  "external_writes": "指定のNotion親と配下のみ。既存の自己分析、AI企業分析、企業DBの志望度・選考、Sheet、メール、予定は変更していない。",
-  "runtime_notes": [
-    "insert_contentはcontent引数が必要。初回validation_errorは未実施と確認し、正しい引数で1回挿入。",
-    "replace_contentは子ページのない方法・保留ページだけ。親・区分ページはinsert/update_contentで子ページを保持。"
-  ],
-  "panel_result": "notion_page / handoff prepare",
-  "git_delivery": "別途Git履歴・最終応答でremote一致を報告"
+  "local": {
+    "main": 50,
+    "reserve": 30,
+    "total_activities": 80,
+    "investigated_companies": 42,
+    "recommended_companies": 29,
+    "tier_counts": [
+      20,
+      15,
+      15
+    ],
+    "source_ids": 290,
+    "official_unique_urls": 189,
+    "revision_unique_urls": 133,
+    "new_urls": 35,
+    "rechecked_urls": 98,
+    "unique_activity_triples": true,
+    "all_recommended_gate_eligible": true,
+    "json_valid": true,
+    "current_markdown_count": 80
+  }
 }

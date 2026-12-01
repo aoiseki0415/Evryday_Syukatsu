@@ -1,0 +1,1442 @@
+{
+  "version": "2026-12-01 transformation emphasis",
+  "checked": "2026-12-01",
+  "scope": "金融・商社・不動産・中央銀行25既存活動を再評価し2活動追加。既存資料を継承し44公式URLを今回再読/追加検索。26等既存URLの再読は新URLとは呼ばない。",
+  "principles": [
+    "社会的重要性/規模と、変える範囲を別にする。",
+    "全社共通基盤の導入と、事業/業務/人材等を伴う全社変革を別にする。",
+    "若手実装経験から将来戦略へ進む経路を認め、初日から全社権限を要件にしない。",
+    "経営方針・組織ミッション・具体活動・個人担当・新卒入口を別にする。",
+    "事業会社ITにも変革職があり、SIer/コンサルにも運用がある。業界名だけで決めない。"
+  ],
+  "sources": [
+    {
+      "id": "V2F001",
+      "url": "https://www.smfg.co.jp/gr2026/transformation/",
+      "title": "SMFG 統合報告書2026 CIOメッセージ",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "経営・業務戦略とIT変革を一体推進。企画開発機能・人材を強化し、企画から実装の一貫性を掲げる。AIによる顧客体験・プロセス・提供価値の変革を目指す。"
+    },
+    {
+      "id": "V2F002",
+      "url": "https://www.smfg.co.jp/dx_link/article/0228.html",
+      "title": "AI-CEO 開発の舞台裏",
+      "published": "2026-03-05",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "業務部門と技術側の橋渡し、アーキテクチャ・データ・リスクの判断を担当者が説明。AI-CEOは文化醸成の第一歩で、AI導入の利益効果は自動的でない。保守データ更新も重要。"
+    },
+    {
+      "id": "V2F003",
+      "url": "https://www.smbc-freshers.com/course07/",
+      "title": "SMBC データサイエンスコース",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "分析・施策化とデータ基盤企画開発、ガバナンス、人材育成を職務として区別。分析専業とも全社戦略専業とも限らない。"
+    },
+    {
+      "id": "V2F004",
+      "url": "https://www.smbc-freshers.com/course06/",
+      "title": "SMBC IT・デジタルコース",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "グループ経営をIT起点で担い、IT戦略企画実行・プロジェクト推進・Olive/Trunk等の新価値を説明。安定社会インフラ提供もミッション。"
+    },
+    {
+      "id": "V2F005",
+      "url": "https://www.smbc-freshers.com/job/",
+      "title": "SMBC 募集要項",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "28MyPageリンクはあるが公開募集本文の学位期限は2027/9末。コース初期配属確約は記載するが28資格・当該受付とは別。"
+    },
+    {
+      "id": "V2F006",
+      "url": "https://www.mufg.jp/profile/strategy/dx/articles/0135/index.html",
+      "title": "MUFG コンサルティング&デリバリーチーム",
+      "published": "2026-02-03",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "40超の本部各部を対象にニーズ構造化・企画要件整理・実装定着。約30AIユースケース、個別業務改善と横断組織を区別。"
+    },
+    {
+      "id": "V2F007",
+      "url": "https://www.mufg.jp/profile/strategy/dx/articles/0137/index.html",
+      "title": "MUFG ML/AIガバナンスチーム",
+      "published": "2026-03-03",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "AI/データPoC支援の採択案件を外部専門家と業務適用まで支援。AI推進担当2名とガバナンスも担うリーダーを区別。経験者例であり新卒担当ではない。"
+    },
+    {
+      "id": "V2F008",
+      "url": "https://www.mufg.jp/profile/strategy/dx/articles/0130/index.html?link_id=top_pickup02",
+      "title": "MUFGがAI Nativeな組織をめざす理由",
+      "published": "2025-10-21",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "AI-bowを独自開発し全行展開。新卒は教育・利用分析例、基盤開発は経験者例。会社方針への近さと個人担当を区別。"
+    },
+    {
+      "id": "V2F009",
+      "url": "https://www.saiyo.bk.mufg.jp/job/system/index.html",
+      "title": "MUFG システム・デジタルコース",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "システム/デジタルのミッション・MUIT出向で開発リリース・ビジネス部門との要件策定から、将来の全体IT戦略と超上流への経路を説明。保証された単一経路ではない。"
+    },
+    {
+      "id": "V2F010",
+      "url": "https://www.saiyo.bk.mufg.jp/internship/digital/",
+      "title": "MUFG 夏就労型デジタルインターン",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "現場AsIs/ToBe、ローコード開発・PM、生成AI企画設計試作実装の学生体験。2026夏の期限/実施済み資料で当該本採用保証ではない。"
+    },
+    {
+      "id": "V2F011",
+      "url": "https://www.marubeni.com/jp/news/2026/release/data/202601231-2J.pdf",
+      "title": "丸紅 機構改革および役員人事",
+      "published": "2026-01-23",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "2026/4/1社長直轄VCO新設とDI部廃止を正式公表。古い採用ページの部名を現組織としない。"
+    },
+    {
+      "id": "V2F012",
+      "url": "https://www.marubeni.com/jp/ir/reports/integrated_report/pdf/2026_jp_03.pdf",
+      "title": "丸紅 統合報告書2026 SECTION3",
+      "published": "2026",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "p33旧DI等のVCO集約を明記。VCOがCDIO傘下機能等と連携し、事業会社価値向上を推進。p21投資前価値向上仮説と投資後施策、p33-34内製AIと現場展開。"
+    },
+    {
+      "id": "V2F013",
+      "url": "https://www.marubeni.com/en/ir/reports/ir_day/pdf/ir_day_202609_vco_script_en.pdf",
+      "title": "Marubeni IR Day2026 VCO説明スクリプト",
+      "published": "2026-09",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "約60名のAI/IT・PMI・財務等CoE、経営改善と現場実装。AI分析ツールを約300主要グループ会社に展開予定、内製AI基盤利用者25000超等を会社公表。予定・自社算定効果は独立測定と区別。"
+    },
+    {
+      "id": "V2F014",
+      "url": "https://www.marubeni-recruit.com/new-graduate/career-vision/digital-innovation/",
+      "title": "丸紅 Career Vision DI部（旧表示）",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "公開本文は旧DI部と2027/7末卒資格。事業開発→全社デジタル戦略/事業推進の経路を説明。現VCO28卒配属募集と自動同一視しない。"
+    },
+    {
+      "id": "V2F015",
+      "url": "https://www.marubeni-recruit.com/entry",
+      "title": "丸紅 エントリーページ",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "28年度Entry/MyPageを掲載、募集情報の本文は27年度への導線。28VCO募集要項の代替にはしない。"
+    },
+    {
+      "id": "V2F016",
+      "url": "https://www.mitsui.com/jp/ja/ir/library/online2026/message/cdio.html",
+      "title": "三井物産 統合報告書2026 CDIOメッセージ",
+      "published": "2026",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "グループ共通DDM基盤から100以上組織200件超案件（2026/6末）を推進。新AI戦略推進ユニットをICT事業本部に設け、事業現場で実装展開し事業価値/新機会を生む方針。"
+    },
+    {
+      "id": "V2F017",
+      "url": "https://www.mitsui.com/jp/ja/release/2026/1252734_15330.html",
+      "title": "三井物産 次期中期計画に向けた機構改組",
+      "published": "2026-01-15",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "2026/4/1付AI戦略推進ユニット新設。知見集約し全社戦略を実現する主軸として現場AI実装とビジネス創出。"
+    },
+    {
+      "id": "V2F018",
+      "url": "https://career.mitsui.com/career-jobs/dcs_2401/",
+      "title": "三井物産 デジタル総合戦略部キャリア募集",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "全社DX/AI変革を担う部の職務をDX戦略・価値創造・R&D・データ・基盤PM等へ区分。経験者募集であり新卒R&D確約ではない。"
+    },
+    {
+      "id": "V2F019",
+      "url": "https://career.mitsui.com/recruit/recruit/",
+      "title": "三井物産 新卒採用情報",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "28卒総合職、2028/9末学位取得見込み資格を確認。専門組織/AIユニット配属を記載する専用入口ではない。"
+    },
+    {
+      "id": "V2F020",
+      "url": "https://www.itochu.co.jp/ja/about/dx/ai/index.html",
+      "title": "伊藤忠 生成AI活用",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "生成AIラボ/内製AIを経営支援へ発展。素材提案ユースケース横展開、投資候補探索〜調査〜申請にAIを使い社内知見と組合せる。"
+    },
+    {
+      "id": "V2F021",
+      "url": "https://www.itochu.co.jp/ja/about/dx/organization/index.html",
+      "title": "伊藤忠 AIX推進体制",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "IT・デジタル戦略部はコーポレート/ビジネス横断推進、情報通信部門の事業推進と分ける。内製生成AIラボ・データ活用組織も掲載。"
+    },
+    {
+      "id": "V2F022",
+      "url": "https://www.sumitomocorp.com/ja/jp/enrich/contents/0132",
+      "title": "住友商事 DAIS全貌",
+      "published": "2026-07-15",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "事業構造の進化、900社事業現場とSCSK等技術の組合せ、事業現場実装経験を重視するDグレード。中長期産業モデルは目標であり実現済みとしない。"
+    },
+    {
+      "id": "V2F023",
+      "url": "https://www.sumitomocorp.com/-/media/Files/hq/ir/explain/irday/20261127-Presentation.pdf?sc_lang=ja",
+      "title": "住友商事 IR Day2026 DAIS更新",
+      "published": "2026-11-27",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "p11Sakana/SCSK/住商3社の研究開発→実装運用→産業展開の分担を明示。住商は事業化・顧客基盤・展開の強み。SCSK技術実装を住商社員の担当と誤認しない。"
+    },
+    {
+      "id": "V2F024",
+      "url": "https://sumitomocorp-recruiting.com/recruit/new-graduate/",
+      "title": "住友商事 新卒採用（本文27）",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "28登録あり、本文27WILL/OPEN選考の説明。28デジタルAI組織配属や受付を証明しない。"
+    },
+    {
+      "id": "V2F025",
+      "url": "https://www.mitsubishicorp.com/jp/en/news/release/2025/files/mcpr251219e.pdf",
+      "title": "三菱商事 FY2026役員・組織改組",
+      "published": "2025-12-19",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "p12AIソリューションTFは事業変革/新事業、ソリューション開発、AI基盤戦略等。AI&IT戦略部はIT運営に加えグループAI基盤開発展開。別組織と明記。"
+    },
+    {
+      "id": "V2F026",
+      "url": "https://www.saiyou.tokiomarine-nichido.co.jp/information/bosyu/sogo_spec_qa2.html",
+      "title": "東京海上日動 SPEC IT戦略Q&A",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "経営課題解決・業務イノベーション・新ビジネスモデルを明記し、稼働追求も行う。事業当事者として戦略から開発運用改善まで関与との採用説明。"
+    },
+    {
+      "id": "V2F027",
+      "url": "https://www.saiyou.tokiomarine-nichido.co.jp/recruiting/oubo/specit.html",
+      "title": "東京海上日動 SPEC IT戦略募集27",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "27年度の正式要項。28募集本文や28受付へ転用しない。"
+    },
+    {
+      "id": "V2F028",
+      "url": "https://www.jpx-recruit.jp/career/crosstalk03/",
+      "title": "JPX DSコース若手社員クロストーク",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "2025入社社員がJ-WSクラウド移行とJ-LAKE新規データ事業を担当。別社員のJ-GATE/J-NET開発維持とは区別。業務理解/ベンダ協働/全体技術俯瞰も説明。"
+    },
+    {
+      "id": "V2F029",
+      "url": "https://www.jpx-recruit.jp/recruit/requirements/",
+      "title": "JPX 募集要項",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "本文2027/3卒資格、28MyPage導線。DSはデジタルソリューションでデータ技術領域を特定、事業多角化/サービス高度化と将来経営人材を期待。"
+    },
+    {
+      "id": "V2F030",
+      "url": "https://aws.amazon.com/jp/blogs/news/jpx-quicksight-dashboard-competition/",
+      "title": "JPX総研寄稿 J-LAKE活用",
+      "published": "2026-05-11",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "search_only",
+      "summary": "JPX社員による日本語技術寄稿、QuickSight/LakeFormationを用いたデータ活用とAIデータ検索ポータル。今回は公式検索本文確認に限定。"
+    },
+    {
+      "id": "V2F031",
+      "url": "https://www.dx-recruit.mitsuifudosan.co.jp/careers/description/",
+      "title": "三井不動産 エキスパートIT募集",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "DXコンサルは課題分析/構想/企画/PoC中心、設計構築運用の関与は案件次第。AIエージェントや営業/マンション管理等変革例、2年以上経験。業務基幹PMは募集休止。"
+    },
+    {
+      "id": "V2F032",
+      "url": "https://www.mitsuifudosan.co.jp/corporate/ir/library/integratedreport/ir2026/dx/",
+      "title": "三井不動産 統合報告書2026 DX戦略",
+      "published": "2026",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "意思決定支援・業務プロセス/組織共通業務見直しと新顧客価値へAIを広げる方向。役員方針を各社員の権限としない。"
+    },
+    {
+      "id": "V2F033",
+      "url": "https://career.mec.co.jp/dx/job/team01.html",
+      "title": "三菱地所 DXチーム",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "SoRは社内基幹/AI基盤企画開発運用保守、BPRは部門横断業務改革、UX/コンテンツは街プラットフォームの戦略と体験設計。別チームの職責を混ぜない。"
+    },
+    {
+      "id": "V2F034",
+      "url": "https://career.mec.co.jp/dx/occupation/index.html",
+      "title": "三菱地所 デジタルIT職種",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "SoE企画PMと共通機能開発、SoR側PMはBPRから導入へ。実開発は関連会社/ベンダ等という職務もある。リーダー経験等を求める経験者職。"
+    },
+    {
+      "id": "V2F035",
+      "url": "https://www.boj.or.jp/about/recruit/fresh/outline/sub_system.htm",
+      "title": "日本銀行 システム企画開発",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "日銀ネット高度化・政策組織業務IT、企画側要望を技術選定〜設計製造テストへ。運行管理/安全性も対象。"
+    },
+    {
+      "id": "V2F036",
+      "url": "https://www.boj.or.jp/about/recruit/fresh/information/course.htm",
+      "title": "日本銀行28予定コース",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "特定コースにSE分野が独立記載、システム企画開発/運行維持、モデル②SE採用者はシステム情報局経験。28正式募集受付/資格の別確認は必要。"
+    },
+    {
+      "id": "V2F037",
+      "url": "https://www.goldmansachs.com/japan/careers/divisions/engineering",
+      "title": "GS日本 Engineering",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "東京のアジア業務の内製システム、ビジネス要望に基づく開発全工程。自社運用/社内ITも範囲。全社方針変革の職務保証はない。"
+    },
+    {
+      "id": "V2F038",
+      "url": "https://www.goldmansachs.com/japan/careers/students/students-local",
+      "title": "GS28卒新卒情報",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "Engineeringを部門別採用対象に含める。2027/8〜2028/7卒、確認回2026/11/5締切で終了。"
+    },
+    {
+      "id": "V2F039",
+      "url": "https://www.morganstanley.co.jp/ja/people/students-graduates/resources/business-areas/technology",
+      "title": "MS日本 情報技術",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "Applicationは金融業務開発運用、InfrastructureはOS/DB/ネットワーク/共通API/監視ヘルプデスク等。全社経営変革専業という説明ではない。"
+    },
+    {
+      "id": "V2F040",
+      "url": "https://www.morganstanley.co.jp/ja/people/students-graduates/events-programs/2026-technology-summer-analyst-program",
+      "title": "MS東京2026 Technology夏",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "28卒相当国内大学院可、10週実務、システム開発・クラウド化・保守効率化も例。5/7締切済み。"
+    },
+    {
+      "id": "V2F041",
+      "url": "https://www.jpmorganchase.com/careers/explore-opportunities/programs/software-engineer-fulltime",
+      "title": "JPM Global Software Engineer Program",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "新卒はアジャイルチームで設計構築テスト改善、業務/社内機能を支援。global職務でありJapan28SE入口/全社戦略関与の証拠ではない。"
+    },
+    {
+      "id": "V2F042",
+      "url": "https://www.mizuho-fg.co.jp/dx/recruit/index.html",
+      "title": "MIZUHO DX 採用",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "GCDTO配下、全社AIとEndToEnd業務変革。AIEngineer/PM等を区別する経験者職。活動適合は強いが前回同一表ゲート未達を覆す証拠は今回なし。"
+    },
+    {
+      "id": "V2F043",
+      "url": "https://www.mizuho-fg.co.jp/saiyou/job/it/index.html",
+      "title": "みずほ IT業務",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "設計開発/企画・管理/保守運用全域、新規サービス/事業戦略も例。通常業務の変革比率は未公表。"
+    },
+    {
+      "id": "V2F044",
+      "url": "https://www.nissay-saiyo.com/works/job/course/sogo03.html",
+      "title": "日本生命 IT戦略コース",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "IT初期配属確約、全社企画開発と若手大規模案件を説明。ただし当該ITコースの偏差値ゲート未達を覆す証拠なし。"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "F01",
+      "company": "三井住友銀行",
+      "transformation_scope": "全社横断のAI/データ活用。ただし個人は分析・データ整備・施策化等に分担",
+      "transformation_fact": "コースはビジネス課題の特定から施策化、データ収集活用システムの企画開発を説明。AI-CEOの担当者は業務部門と技術・データ・リスクを橋渡しする。",
+      "fact_source_ids": [
+        "V2F001",
+        "V2F002",
+        "V2F003",
+        "V2F005"
+      ],
+      "decision_connection": "CIO方針は経営戦略とIT一体。DSコース自体に全社戦略意思決定の権限保証はない。",
+      "implementation_connection": "技術/アーキテクチャと本番活用の具体協働例あり。ただしモデル分析/整備にも配属幅。",
+      "junior_connection": "新卒コースからデータマネジメント部への接続は既存証拠。28MyPageと公開27資格を区別。",
+      "impact_evidence": "業務領域横断の施策化が近い。会社の投資額は本人効果としない。",
+      "maintenance_balance": "データ整備・ガバナンス・AI運用も職務。変革が日常業務の何割か未確認。",
+      "verdict": "維持",
+      "recommended_band": 1,
+      "reason": "AIを使い技術と事業判断をつなぐ点を再確認。全社方向へ広がる環境として上位維持。",
+      "caveats": "AI-CEOは全社方針の策定AIではなく社員向け利用促進の一例。全社利用だけを全社改革と数えない。",
+      "new_facts": [
+        {
+          "text": "コースはビジネス課題の特定から施策化、データ収集活用システムの企画開発を説明。AI-CEOの担当者は業務部門と技術・データ・リスクを橋渡しする。",
+          "source_ids": [
+            "V2F001",
+            "V2F002",
+            "V2F003",
+            "V2F005"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "company": "三井住友銀行",
+      "transformation_scope": "IT戦略・グループ経営変革・新金融サービス",
+      "transformation_fact": "公式コースがIT戦略の企画実行と案件推進、Olive等新規デジタルサービスを説明。CIOは経営・業務・IT戦略を一体化し企画実装人材を強化すると説明。",
+      "fact_source_ids": [
+        "V2F001",
+        "V2F004",
+        "V2F005"
+      ],
+      "decision_connection": "経営方針との接続を職種ページとCIOの両方で確認。",
+      "implementation_connection": "企画から実装の環境方向は具体。全員内製実装担当ではない。",
+      "junior_connection": "初期配属確約コースだが現公開資格は27。28専門要項未確認。",
+      "impact_evidence": "安定インフラの規模だけでなく提供価値を変える活動が存在。",
+      "maintenance_balance": "安定稼働・基盤整備もミッション、配属により比重差。",
+      "verdict": "上昇",
+      "recommended_band": 1,
+      "reason": "単なる金融システム管理とするのは不正確。ITを経営の柱として事業価値へつなぐためIT側で上位へ。",
+      "caveats": "企画実装の全社方針と本人担当範囲は別。AI専任ではない。",
+      "new_facts": [
+        {
+          "text": "公式コースがIT戦略の企画実行と案件推進、Olive等新規デジタルサービスを説明。CIOは経営・業務・IT戦略を一体化し企画実装人材を強化すると説明。",
+          "source_ids": [
+            "V2F001",
+            "V2F004",
+            "V2F005"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "company": "三菱UFJ銀行",
+      "transformation_scope": "全行AI利用基盤/活用文化の変化",
+      "transformation_fact": "AI-bowが全行展開され、AI推進チームが開発から利用拡大まで関わる。一方、新卒担当は教育・利用分析、基盤開発者は経験者という原記録を再確認。",
+      "fact_source_ids": [
+        "V2F008",
+        "V2F009",
+        "V2F010"
+      ],
+      "decision_connection": "AI-Native方針につながる共通基盤。ただし企業戦略/事業モデルの決定そのものではない。",
+      "implementation_connection": "製品開発と現場活用が循環する実績。新卒にコード開発を一律保証しない。",
+      "junior_connection": "学生の生成AI企画試作実装体験はあるが夏回終了。新卒の実例は定着/分析。",
+      "impact_evidence": "全行利用という波及は具体、事業収益変革への因果は未測定。",
+      "maintenance_balance": "利用促進・教育・保守改良も大きい。",
+      "verdict": "維持",
+      "recommended_band": 1,
+      "reason": "全社共通の働き方を作る当事者であり前回推薦は妥当。ただし今回、全社戦略直結候補より最上位内で相対優先は抑える。",
+      "caveats": "全社基盤≠全社方針変更。AI Native表現だけで全社変革完了としない。",
+      "new_facts": [
+        {
+          "text": "AI-bowが全行展開され、AI推進チームが開発から利用拡大まで関わる。一方、新卒担当は教育・利用分析、基盤開発者は経験者という原記録を再確認。",
+          "source_ids": [
+            "V2F008",
+            "V2F009",
+            "V2F010"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "company": "三菱UFJ銀行",
+      "transformation_scope": "40超本部各部のAI/BI業務改革",
+      "transformation_fact": "コンサルティング&デリバリーは各部の課題を構造化し、企画要件整理から実装定着まで支援。記事時点約30AI案件を進める。",
+      "fact_source_ids": [
+        "V2F006",
+        "V2F010"
+      ],
+      "decision_connection": "全社DXを担う部門の中で各本部の意思決定と接続。全社戦略再設計を全案件で行う証拠はない。",
+      "implementation_connection": "現場実装と定着まで責任がある具体例、学生体験も対応。",
+      "junior_connection": "2ヶ月15日前後の夏インターンにAsIs/ToBeやローコード開発等。28本採用配属保証とは別。",
+      "impact_evidence": "横断チームの対象は広いが、多数の局所改善を全社一体改革と自動合成しない。",
+      "maintenance_balance": "定着までの泥臭い支援を含むが安定運用専任ではない。",
+      "verdict": "維持",
+      "recommended_band": 1,
+      "reason": "変革を企画して形にする仕事という点は再確認。全社の大方針より各部業務改革寄りという差を強調。",
+      "caveats": "社内コンサルという職名だから上位にするのではなく、活動の根拠で推薦。",
+      "new_facts": [
+        {
+          "text": "コンサルティング&デリバリーは各部の課題を構造化し、企画要件整理から実装定着まで支援。記事時点約30AI案件を進める。",
+          "source_ids": [
+            "V2F006",
+            "V2F010"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "company": "三菱UFJ銀行",
+      "transformation_scope": "システム実務から全行IT戦略への経路",
+      "transformation_fact": "現行システム・デジタルコース紹介はMUITで開発〜リリース、業務側要件策定を経て、将来は全体システム戦略と超上流企画を担う例を明示する。",
+      "fact_source_ids": [
+        "V2F009"
+      ],
+      "decision_connection": "経営戦略/業務戦略に直結した全体IT戦略を将来到達例として説明。",
+      "implementation_connection": "初期実装経験から技術知見を上流へ戻す経路が本人志向に合う。",
+      "junior_connection": "明確な新卒キャリアイメージ。ただし紹介は一例、全員の到達年限・配属保証なし。",
+      "impact_evidence": "社会基盤の規模と全体戦略への経路がある。個人の全社変革実績ではない。",
+      "maintenance_balance": "初期には開発、障害対応、担当機能理解、運用も含む。",
+      "verdict": "上昇",
+      "recommended_band": 2,
+      "reason": "保守管理だけという理解を修正できる。IT側で技術実践→全体戦略を学ぶ長期経路として推す。",
+      "caveats": "初日から全社方針を変える職務ではない。AI軸はF03/F04の方が直接的。",
+      "new_facts": [
+        {
+          "text": "現行システム・デジタルコース紹介はMUITで開発〜リリース、業務側要件策定を経て、将来は全体システム戦略と超上流企画を担う例を明示する。",
+          "source_ids": [
+            "V2F009"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "company": "三井物産",
+      "transformation_scope": "全社DX/AI戦略と事業価値創造の技術側",
+      "transformation_fact": "デジタル総合戦略部の募集は全社DX/AI変革を役割とし、DX戦略・価値創造・R&D・データ・基盤PMを分ける。CDIOは事業課題/成長戦略に直結したDX、100以上組織200件超DDM案件を説明。",
+      "fact_source_ids": [
+        "V2F016",
+        "V2F018",
+        "V2F019"
+      ],
+      "decision_connection": "経営/事業成長との接続が明確。R&D担当が全体方針を決めるとは限らない。",
+      "implementation_connection": "現場実装と価値向上を重視、元の入札契約生成AIアプリ例を継承。",
+      "junior_connection": "一般28総合職資格確認。該当専門職はキャリア求人、R&D初期配属未確約。",
+      "impact_evidence": "多数事業の課題へ技術知見を展開する波及性。200件はグループ全体実績。",
+      "maintenance_balance": "部内にはIT基盤/セキュリティ等もあり、R&D/価値創造の役割指定が重要。",
+      "verdict": "維持",
+      "recommended_band": 1,
+      "reason": "全社変革と実装のつながりを今回さらに強く裏付けた上位候補。",
+      "caveats": "CDIO/DDM事例をR&D担当個人が全て担うように合成しない。",
+      "new_facts": [
+        {
+          "text": "デジタル総合戦略部の募集は全社DX/AI変革を役割とし、DX戦略・価値創造・R&D・データ・基盤PMを分ける。CDIOは事業課題/成長戦略に直結したDX、100以上組織200件超DDM案件を説明。",
+          "source_ids": [
+            "V2F016",
+            "V2F018",
+            "V2F019"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "company": "丸紅",
+      "transformation_scope": "VCOのAI/ITを用いたグループ会社経営改善・価値向上",
+      "transformation_fact": "2026/4旧DI等を統合して社長直轄VCOを設置。VCOはAI/ITとPMI・財務・人事等のCoEで、価値向上仮説と現場実行を担う。内製AI基盤と分析/在庫改善等を説明。",
+      "fact_source_ids": [
+        "V2F011",
+        "V2F012",
+        "V2F013",
+        "V2F014",
+        "V2F015"
+      ],
+      "decision_connection": "社長直轄、多専門性で投資先/各事業会社の経営改善を実装する接点が強い。",
+      "implementation_connection": "旧DIからの統合を公式明記。2026VCO自身がAI開発と現場支援を説明しており活動継承は確認。",
+      "junior_connection": "旧DIの27CareerVisionは存在するが現VCO28専用募集/技術配属は未確認。",
+      "impact_evidence": "AIツール25000超利用者等は会社公表。約300社分析ツール横展開は計画。",
+      "maintenance_balance": "日々の改善の積み重ねを明示。派手な一度きり改革だけを期待すると差がある。",
+      "verdict": "維持・組織名と入口訂正",
+      "recommended_band": 1,
+      "reason": "戦略・業務・人材・技術を束ねる事業側の変革拠点として、追加軸との適合は前回より強い。",
+      "caveats": "旧DI部は2026/4廃止。旧採用ページの職務/資格を現VCO28採用要項へ移植しない。",
+      "new_facts": [
+        {
+          "text": "2026/4旧DI等を統合して社長直轄VCOを設置。VCOはAI/ITとPMI・財務・人事等のCoEで、価値向上仮説と現場実行を担う。内製AI基盤と分析/在庫改善等を説明。",
+          "source_ids": [
+            "V2F011",
+            "V2F012",
+            "V2F013",
+            "V2F014",
+            "V2F015"
+          ]
+        }
+      ],
+      "unit_update": "バリュークリエーションオフィス（VCO）／デジタルAI機能",
+      "role_update": "AI・データを用いたグループ会社の事業改革・価値向上（旧DI活動を含む）",
+      "entry_update": {
+        "status": "28登録あり／現VCO28専門要項未確認",
+        "detail": "公式CareerVision本文は旧DI部名・2027/7末卒資格。2026VCOの現組織活動と旧新卒入口を分ける。",
+        "url": "https://www.marubeni-recruit.com/entry"
+      }
+    },
+    {
+      "id": "F08",
+      "company": "伊藤忠商事",
+      "transformation_scope": "全社AIX・経営支援AI、事業投資プロセス",
+      "transformation_fact": "IT・デジタル戦略部と生成AIラボの内製活動を確認。公式は社内経営情報を用いたAI基盤と、投資先探索・調査・申請のAI活用を具体化する。",
+      "fact_source_ids": [
+        "V2F020",
+        "V2F021"
+      ],
+      "decision_connection": "経営支援/投資プロセスへAIを組み込み、単なる文章効率化を超える。投資の最終決裁権とは別。",
+      "implementation_connection": "内製ラボと素材提案の横展開は具体。ただし記事はコード/モデル構成の深部まではない。",
+      "junior_connection": "専門ラボの28新卒配属は未保証。一般新卒入口とは分ける。",
+      "impact_evidence": "本社意思決定と多事業への横展開は今回軸と近い。企業価値向上の狙いと実測成果を分ける。",
+      "maintenance_balance": "ガバナンス運用も対象。開発/管理/推進の個人比率未確認。",
+      "verdict": "上昇",
+      "recommended_band": 1,
+      "reason": "AIを経営意思決定の仕組みに組み込む点を強調し、相対的に上位へ。",
+      "caveats": "AIラボ社員の新卒例と全社戦略を変えた実績は今回未確認。",
+      "new_facts": [
+        {
+          "text": "IT・デジタル戦略部と生成AIラボの内製活動を確認。公式は社内経営情報を用いたAI基盤と、投資先探索・調査・申請のAI活用を具体化する。",
+          "source_ids": [
+            "V2F020",
+            "V2F021"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F09",
+      "company": "住友商事",
+      "transformation_scope": "デジタルAIを収益源とする事業構造の変革・産業展開",
+      "transformation_fact": "デジタルAIグループはSCSK等と社会実装。2026/11IRDayはSakanaのAI研究開発、SCSKの企業実装運用、住商の事業化/展開という役割を区別。",
+      "fact_source_ids": [
+        "V2F022",
+        "V2F023",
+        "V2F024"
+      ],
+      "decision_connection": "経営戦略と産業・事業構想への接続が非常に強い。",
+      "implementation_connection": "協働実装の環境はあるが、住商社員がSCSK/AI企業の実装を自ら担う証拠ではない。",
+      "junior_connection": "28登録あり、公開WILL/OPEN要項本文は27。専門配属・技術実務経路未確認。",
+      "impact_evidence": "900社事業現場/10万社顧客基盤は波及の潜在範囲。新産業モデルは将来目標。",
+      "maintenance_balance": "既存業務改善から産業モデルへ段階的。維持管理専業ではないが事業運営もある。",
+      "verdict": "上昇",
+      "recommended_band": 2,
+      "reason": "大きな変革志向は強く合うためCからBへ。ただし本人の技術実践を重く見ると丸紅/三井の明示職務より留保が残る。",
+      "caveats": "会社と子会社の仕事を混ぜない。AI社会実装の役割が事業化中心なら、技術設計をしたい本人と距離もある。",
+      "new_facts": [
+        {
+          "text": "デジタルAIグループはSCSK等と社会実装。2026/11IRDayはSakanaのAI研究開発、SCSKの企業実装運用、住商の事業化/展開という役割を区別。",
+          "source_ids": [
+            "V2F022",
+            "V2F023",
+            "V2F024"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F10",
+      "company": "三菱商事",
+      "transformation_scope": "全社AI利用基盤開発展開・IT戦略",
+      "transformation_fact": "2026組織改編でAI&IT戦略部はAI戦略担当の下に移り、ITインフラ/運営に加えてグループAI導入と基盤開発展開を担う。別のAIソリューションTFが事業変革/新事業を担う。",
+      "fact_source_ids": [
+        "V2F025"
+      ],
+      "decision_connection": "AIを全社戦略の柱とする経営体制の一部。F25の事業変革機能と分ける。",
+      "implementation_connection": "AI基盤開発展開は明記、個人開発・企業全体の事業モデル変革の実績は不明。",
+      "junior_connection": "一般28総合職入口を継承。当該部専用新卒入口/配属は未保証。",
+      "impact_evidence": "全社共通基盤の波及はあるが、事業方針の変革は別組織と協働。",
+      "maintenance_balance": "IT運営・インフラ機能が明記、保守比率未確認。",
+      "verdict": "維持",
+      "recommended_band": 2,
+      "reason": "全社AI変革の基盤を自社側から担う点は妥当。今回の大きな変革志向には別TF候補の方が直接的。",
+      "caveats": "AI&IT部の基盤とTFの事業変革を合成しない。",
+      "new_facts": [
+        {
+          "text": "2026組織改編でAI&IT戦略部はAI戦略担当の下に移り、ITインフラ/運営に加えてグループAI導入と基盤開発展開を担う。別のAIソリューションTFが事業変革/新事業を担う。",
+          "source_ids": [
+            "V2F025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F11",
+      "company": "東京海上日動火災保険",
+      "transformation_scope": "自社経営課題・ビジネスモデル・業務プロセスのIT変革",
+      "transformation_fact": "採用Q&Aは経営課題解決、新しいビジネスモデル、戦略から開発運用改善までの当事者性を説明し、現行システム稼働追求も併記する。",
+      "fact_source_ids": [
+        "V2F026",
+        "V2F027"
+      ],
+      "decision_connection": "事業会社IT=保守のみを反証する職種固有の説明。経営課題にITから関わる。",
+      "implementation_connection": "開発/プロジェクトリードへの育成接続があるが、社内/関連会社で分担。",
+      "junior_connection": "公開正式募集は27SPEC ITで1年目IT領域。28資格・受付・配属は別途。",
+      "impact_evidence": "社会への波及は保険事業の変化を通じる。特定全社改革実績は今回未確認。",
+      "maintenance_balance": "現行稼働の効率化・改善も職務。変革プロジェクト比率は不明。",
+      "verdict": "維持・理由強化",
+      "recommended_band": 2,
+      "reason": "IT側の長期候補として再確認。社内で決めて変える役割に魅力を感じるなら有力。",
+      "caveats": "Q&AのSIer/コンサルとの線引きは同社の採用説明であり業界一般の定義にはしない。",
+      "new_facts": [
+        {
+          "text": "採用Q&Aは経営課題解決、新しいビジネスモデル、戦略から開発運用改善までの当事者性を説明し、現行システム稼働追求も併記する。",
+          "source_ids": [
+            "V2F026",
+            "V2F027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F12",
+      "company": "日本生命保険",
+      "transformation_scope": "全社横断IT/DX企画開発",
+      "transformation_fact": "IT戦略コースがIT初期配属と全社横断企画開発、若手の大規模案件関与を明記する。",
+      "fact_source_ids": [
+        "V2F044"
+      ],
+      "decision_connection": "経営戦略と新領域を支えるIT職。",
+      "implementation_connection": "技術実装の本人担当は既存のベンダ委託説明等を継続、企画重心。",
+      "junior_connection": "IT初期配属は明確だが28正式要項は別。",
+      "impact_evidence": "大規模利用者は仕事の責任範囲の大きさで、変革度の証明ではない。",
+      "maintenance_balance": "既存システム開発・企画管理も多様。",
+      "verdict": "保留継続",
+      "recommended_band": "reserve",
+      "reason": "仕事内容は新軸に合う要素があるが唯一の探索制約を満たす新根拠なし。",
+      "caveats": "特殊な資産運用部門の高偏差値をITコースに転用しない。",
+      "new_facts": [
+        {
+          "text": "IT戦略コースがIT初期配属と全社横断企画開発、若手の大規模案件関与を明記する。",
+          "source_ids": [
+            "V2F044"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F13",
+      "company": "日本取引所グループ（JPX）",
+      "transformation_scope": "取引システムの高度化と安定運営",
+      "transformation_fact": "DS若手はJ-GATE/J-NET開発維持と企画サポートを担当し、信頼性ある市場機能提供をミッションと説明する。",
+      "fact_source_ids": [
+        "V2F028",
+        "V2F029"
+      ],
+      "decision_connection": "市場事業との接続は明確だが全社方針変更の主担当例ではない。",
+      "implementation_connection": "実システムのアプリ/オンプレ/クラウドに関わる。",
+      "junior_connection": "非情報系院卒を含むDS社員例あり。公開募集本文は27、28登録と区別。",
+      "impact_evidence": "市場社会インフラの重要性は高いが守る規模と変える規模は分ける。",
+      "maintenance_balance": "開発と維持・安定稼働の重心を明記。",
+      "verdict": "降下",
+      "recommended_band": 3,
+      "reason": "技術適合は保つが今回軸では保留だったF14の新規データ事業に優先を入替える。",
+      "caveats": "社会的重要性をそのまま変革度としない。",
+      "new_facts": [
+        {
+          "text": "DS若手はJ-GATE/J-NET開発維持と企画サポートを担当し、信頼性ある市場機能提供をミッションと説明する。",
+          "source_ids": [
+            "V2F028",
+            "V2F029"
+          ]
+        }
+      ],
+      "entry_update": {
+        "status": "27卒制度本文／28登録あり・28DS要項未確認",
+        "detail": "募集資格は2027/3卒。28MyPageだけを28正式資格/受付の根拠にしない。",
+        "url": "https://www.jpx-recruit.jp/recruit/requirements/"
+      }
+    },
+    {
+      "id": "F14",
+      "company": "日本取引所グループ（JPX）",
+      "transformation_scope": "全社共通IT刷新と新たなデータ事業",
+      "transformation_fact": "2025入社DS社員がJ-WSのクラウド移行とJ-LAKEの新規データビジネスを担当すると公式クロストークで説明する。",
+      "fact_source_ids": [
+        "V2F028",
+        "V2F029",
+        "V2F030"
+      ],
+      "decision_connection": "新規事業/JPX全体のデジタル進化と業務理解をつなぐ。経営の最終意思決定は保証しない。",
+      "implementation_connection": "クラウド基盤/統合データと利用者価値を実案件で接続、ベンダ協働も重視。",
+      "junior_connection": "入社直後社員の担当例が具体。28資格・受付は未確定、DS内のチーム配属未保証。",
+      "impact_evidence": "既存インフラを守るだけでなくデータ事業へ会社の活動領域を広げる例。",
+      "maintenance_balance": "既存基盤移行/定着/運用も伴う。",
+      "verdict": "保留から上昇",
+      "recommended_band": 2,
+      "reason": "今回新軸ならF13よりF14。若手が会社の新領域と全社IT刷新に具体的に関われる根拠が強い。",
+      "caveats": "J-LAKEはAIモデル研究職ではなくデータ/IT事業実装。全社事業方針を新人が決めたとはしない。",
+      "new_facts": [
+        {
+          "text": "2025入社DS社員がJ-WSのクラウド移行とJ-LAKEの新規データビジネスを担当すると公式クロストークで説明する。",
+          "source_ids": [
+            "V2F028",
+            "V2F029",
+            "V2F030"
+          ]
+        }
+      ],
+      "entry_update": {
+        "status": "27DS制度＋28登録／当該チーム配属未保証",
+        "detail": "公式募集本文の資格は2027/3卒。28DS正式要項・受付未確認。2025新卒のJ-LAKE担当は仕事内容の証拠。",
+        "url": "https://www.jpx-recruit.jp/recruit/requirements/"
+      }
+    },
+    {
+      "id": "F15",
+      "company": "三井不動産",
+      "transformation_scope": "部門横断のAI業務改革/デジタル構想",
+      "transformation_fact": "経験者DXコンサル職は複数部門で課題整理・AI施策構想・検証定着、AIエージェント構築等を担当。主は構想/企画/PoCで設計構築運用は案件に応じ関与と明記する。",
+      "fact_source_ids": [
+        "V2F031",
+        "V2F032"
+      ],
+      "decision_connection": "グループDX方針/事業価値と現場をつなぐが全社一体改革実績は未確認。",
+      "implementation_connection": "上流と試作に強く、本人の本番技術関与は案件条件付き。",
+      "junior_connection": "2年以上経験者職、新卒専門配属は未確認。",
+      "impact_evidence": "部門横断と事業競争力への接続がある。具体例の多くは個別事業業務。",
+      "maintenance_balance": "保守専業ではなく変革重心。",
+      "verdict": "保留から上昇",
+      "recommended_band": 3,
+      "reason": "仕事内容ではAI構想と組織横断変革への適合が高く今回主表下位に入れる価値。ただし到達候補として明示。",
+      "caveats": "新卒で現在応募できる仕事と表示しない。構想中心で③④実践が常時深いとは限らない。",
+      "new_facts": [
+        {
+          "text": "経験者DXコンサル職は複数部門で課題整理・AI施策構想・検証定着、AIエージェント構築等を担当。主は構想/企画/PoCで設計構築運用は案件に応じ関与と明記する。",
+          "source_ids": [
+            "V2F031",
+            "V2F032"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F16",
+      "company": "三井不動産",
+      "transformation_scope": "業務基幹システムの新規企画/刷新",
+      "transformation_fact": "公式業務基幹PMは事業スタッフ/グループと新規開発や改修をリード。2026役員方針は業務/共通業務見直しを掲げるが当該役割に全体方針策定を割当ててはいない。",
+      "fact_source_ids": [
+        "V2F031",
+        "V2F032"
+      ],
+      "decision_connection": "事業部門との接点はあるが全社変革の直接責任証拠は弱い。",
+      "implementation_connection": "PMとして実装推進。内製コードより管理/関連会社協働の比重は未確認。",
+      "junior_connection": "経験者職、現在募集休止。新卒からの直接接続なし。",
+      "impact_evidence": "基幹刷新を通じ影響し得るが具体全社改革の実証は今回不足。",
+      "maintenance_balance": "既存改修と継続運用も含む。",
+      "verdict": "保留継続",
+      "recommended_band": "reserve",
+      "reason": "F15の方が変革構想に直接近く、本件は到達補足に残す。",
+      "caveats": "募集休止を会社全採用停止としない。",
+      "new_facts": [
+        {
+          "text": "公式業務基幹PMは事業スタッフ/グループと新規開発や改修をリード。2026役員方針は業務/共通業務見直しを掲げるが当該役割に全体方針策定を割当ててはいない。",
+          "source_ids": [
+            "V2F031",
+            "V2F032"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F17",
+      "company": "三菱地所",
+      "transformation_scope": "社内基幹/AI共通基盤の企画から運用",
+      "transformation_fact": "SoRチームは業務・会計人事契約等の基幹、SaaS/AI基盤導入、定着を担当。別BPRチームは部門横断の標準化自動化を担う。",
+      "fact_source_ids": [
+        "V2F033",
+        "V2F034"
+      ],
+      "decision_connection": "グループ全体DXの土台。ただしBPR/経営戦略担当をSoR全員に合成しない。",
+      "implementation_connection": "企画導入から運用保守、PMでは実開発は関連会社/外部ベンダという明記あり。",
+      "junior_connection": "経験者専任職で新卒接続は未確認。",
+      "impact_evidence": "全社利用基盤の範囲は広いが、企業全体方向の変更とは異なる。",
+      "maintenance_balance": "運用保守を明記。",
+      "verdict": "保留継続",
+      "recommended_band": "reserve",
+      "reason": "IT軸で有力だが今回の変革重心と若手実践経路はほかにより明確な候補がある。",
+      "caveats": "管理や運用を一律低価値とはしないが、本人が求める重心との距離を残す。",
+      "new_facts": [
+        {
+          "text": "SoRチームは業務・会計人事契約等の基幹、SaaS/AI基盤導入、定着を担当。別BPRチームは部門横断の標準化自動化を担う。",
+          "source_ids": [
+            "V2F033",
+            "V2F034"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F18",
+      "company": "三菱地所",
+      "transformation_scope": "街と生活者接点のデジタルサービス",
+      "transformation_fact": "SoE職はポイントアプリ/共通機能/マイクロサービスの企画開発PM。チームは街の生活者体験を設計する。",
+      "fact_source_ids": [
+        "V2F033",
+        "V2F034"
+      ],
+      "decision_connection": "事業サービスの構想には近いが、全社方針の変更やAI戦略の接続は限定。",
+      "implementation_connection": "関連会社協働のPM/アプリ開発活動。",
+      "junior_connection": "経験者職で新卒専門接続未確認。",
+      "impact_evidence": "街/生活者への体験変化は魅力。社会インパクトの実測はない。",
+      "maintenance_balance": "サービス改善運用/既存機能改修も含む。",
+      "verdict": "保留継続",
+      "recommended_band": "reserve",
+      "reason": "新しい価値を作る仕事だがAI全社変革との近さは相対的に弱い。",
+      "caveats": "新規サービスの企画と企業全社変革を区別する。",
+      "new_facts": [
+        {
+          "text": "SoE職はポイントアプリ/共通機能/マイクロサービスの企画開発PM。チームは街の生活者体験を設計する。",
+          "source_ids": [
+            "V2F033",
+            "V2F034"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F19",
+      "company": "日本銀行",
+      "transformation_scope": "公共決済基盤の高度化",
+      "transformation_fact": "システム情報局は最新技術を検討し日銀ネット高度化等を開発。28予定特定コース表にSEが独立し、SE採用者のシステム情報局経験モデルを明記する。",
+      "fact_source_ids": [
+        "V2F035",
+        "V2F036"
+      ],
+      "decision_connection": "政策業務企画部門の要望を技術に落とす役割。中央銀行政策そのものを技術職が決めるとはしない。",
+      "implementation_connection": "技術選定〜設計製造テストと運行まで一貫関与。",
+      "junior_connection": "前回より28SE制度接続を具体化。ただし28正式資格/受付は別確認。",
+      "impact_evidence": "決済インフラへの影響は大きい。変革重心より公共使命と信頼性の責任も強い。",
+      "maintenance_balance": "開発・運行・維持管理がSE職務に明記。",
+      "verdict": "保留内で根拠訂正",
+      "recommended_band": "reserve",
+      "reason": "IT社会実装との適合は高いが今回の全社変革・新価値志向の上位には置かない。",
+      "caveats": "前回のシステム情報局接続未確認をそのまま残さず、制度モデル記載を反映する。",
+      "new_facts": [
+        {
+          "text": "システム情報局は最新技術を検討し日銀ネット高度化等を開発。28予定特定コース表にSEが独立し、SE採用者のシステム情報局経験モデルを明記する。",
+          "source_ids": [
+            "V2F035",
+            "V2F036"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F20",
+      "company": "Goldman Sachs",
+      "transformation_scope": "自社金融システムの内製開発",
+      "transformation_fact": "東京Engineeringはアジアビジネスを支え、ビジネス要求調査から設計開発テスト運用まで持つ。新卒は研修後先輩とプロジェクトに参加。",
+      "fact_source_ids": [
+        "V2F037",
+        "V2F038"
+      ],
+      "decision_connection": "各金融ビジネスの競争力に直結するが全社事業方針策定の職務ではない。",
+      "implementation_connection": "内製実務の根拠は強い。",
+      "junior_connection": "28Engineering部門募集は確認、当該回11/5終了。具体チーム配属は別。",
+      "impact_evidence": "金融の大規模システムという影響と、仕事がどれだけ変革的かは分ける。",
+      "maintenance_balance": "自社開発と運用の双方。",
+      "verdict": "降下",
+      "recommended_band": 3,
+      "reason": "技術実践志向への適合は再確認。ただ今回は全社変革と職責のつながりがより強い候補を優先。",
+      "caveats": "会社規模/報酬/就職偏差値だけで本人の変革担当範囲を過大評価しない。",
+      "new_facts": [
+        {
+          "text": "東京Engineeringはアジアビジネスを支え、ビジネス要求調査から設計開発テスト運用まで持つ。新卒は研修後先輩とプロジェクトに参加。",
+          "source_ids": [
+            "V2F037",
+            "V2F038"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F21",
+      "company": "Morgan Stanley",
+      "transformation_scope": "金融業務アプリの開発運用",
+      "transformation_fact": "日本Technologyは株式債券等のシステムをビジネスニーズに応じ開発運用する。学生実務例にクラウド化や保守効率化も含む。",
+      "fact_source_ids": [
+        "V2F039",
+        "V2F040"
+      ],
+      "decision_connection": "事業部門の要求への技術対応が中心で全社方向転換の職務根拠はない。",
+      "implementation_connection": "技術全体像と内製実務の接続は強い。",
+      "junior_connection": "28卒相当夏プログラム終了、一般新卒/配属の現在受付別。",
+      "impact_evidence": "取引基盤の社会的重要性は高いが変革という軸は条件付き。",
+      "maintenance_balance": "保守/運用も職務と実務例に明示。",
+      "verdict": "降下",
+      "recommended_band": 3,
+      "reason": "前回のIT適合は正しい。一方変革主導を強める今回には相対優先を下げる。",
+      "caveats": "CIOの経歴を新人全員の経営権限や配属保証としない。",
+      "new_facts": [
+        {
+          "text": "日本Technologyは株式債券等のシステムをビジネスニーズに応じ開発運用する。学生実務例にクラウド化や保守効率化も含む。",
+          "source_ids": [
+            "V2F039",
+            "V2F040"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F22",
+      "company": "Morgan Stanley",
+      "transformation_scope": "共通インフラ/性能信頼性の最適化",
+      "transformation_fact": "日本InfrastructureはOS/DB最適化、低遅延ネットワーク、コンテナ/API、監視/ヘルプデスク等を担う。",
+      "fact_source_ids": [
+        "V2F039",
+        "V2F040"
+      ],
+      "decision_connection": "IT基盤の構造的改善はあり得るが事業全社方針を変える直接職務ではない。",
+      "implementation_connection": "システム構成への深い実践は強い。",
+      "junior_connection": "F21と共通入口、基盤配属未保証。",
+      "impact_evidence": "全社横断基盤の規模≠全社経営変革。",
+      "maintenance_balance": "安定稼働/最適化の重心を明記。",
+      "verdict": "保留継続",
+      "recommended_band": "reserve",
+      "reason": "技術アーキテクト軸は合うが今回変革の優先順位では上げない。",
+      "caveats": "同じTechnologyでもアプリ/基盤活動差を維持する。",
+      "new_facts": [
+        {
+          "text": "日本InfrastructureはOS/DB最適化、低遅延ネットワーク、コンテナ/API、監視/ヘルプデスク等を担う。",
+          "source_ids": [
+            "V2F039",
+            "V2F040"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F23",
+      "company": "JPMorganChase",
+      "transformation_scope": "金融/社内機能アプリの技術改善",
+      "transformation_fact": "global新卒SEプログラムは設計構築テスト改善を通じ事業または社内機能を支える。Japan新卒SEの裏付けは今回も不足。",
+      "fact_source_ids": [
+        "V2F041"
+      ],
+      "decision_connection": "全社方針の再設計や東京でのAI変革職務までは未確認。",
+      "implementation_connection": "global実装例は強いが東京Lead経験者求人と新卒プログラムを合成しない。",
+      "junior_connection": "日本28SE制度未確認を継続。",
+      "impact_evidence": "利用者規模の潜在影響はあるが本人担当や日本の実績に変換しない。",
+      "maintenance_balance": "アプリ改善と継続運用が含まれる。",
+      "verdict": "保留継続",
+      "recommended_band": "reserve",
+      "reason": "前回の技術適合は保持するが今回軸でも証拠不足が解消しない。",
+      "caveats": "globalプログラムの規模を国内配属可能性としない。",
+      "new_facts": [
+        {
+          "text": "global新卒SEプログラムは設計構築テスト改善を通じ事業または社内機能を支える。Japan新卒SEの裏付けは今回も不足。",
+          "source_ids": [
+            "V2F041"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FB01",
+      "company": "みずほフィナンシャルグループ",
+      "transformation_scope": "全社AI/EndToEnd業務変革",
+      "transformation_fact": "GCDTOラインはAIを前提とする業務プロセス再設計、内製ラボ、AIEngineer/PM/TechLead等を具体的に説明。",
+      "fact_source_ids": [
+        "V2F042"
+      ],
+      "decision_connection": "経営変革と技術プロダクトをつなぐ仕事内容の適合は非常に強い。",
+      "implementation_connection": "内製開発と現場実装高度化を明記。",
+      "junior_connection": "経験者職、新卒AI配属未確認。",
+      "impact_evidence": "グループ5万人規模等は潜在範囲、実測成果と分離。",
+      "maintenance_balance": "変革重心だがデータ/AIガバナンスも含む。",
+      "verdict": "保留継続",
+      "recommended_band": "reserve",
+      "reason": "今回志向への適合はさらに確認できるが、同一表AC以上の根拠未充足は残る。",
+      "caveats": "特殊部門の高い画像値をFG全体やAI職へ移植しない。",
+      "new_facts": [
+        {
+          "text": "GCDTOラインはAIを前提とする業務プロセス再設計、内製ラボ、AIEngineer/PM/TechLead等を具体的に説明。",
+          "source_ids": [
+            "V2F042"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FB02",
+      "company": "みずほ銀行",
+      "transformation_scope": "金融IT企画開発/事業戦略への関与",
+      "transformation_fact": "公式IT職は潜在課題抽出・企画提案・設計構築・保守運用、商品サービス企画や事業戦略関与も説明する。",
+      "fact_source_ids": [
+        "V2F043"
+      ],
+      "decision_connection": "事業会社ITが保守だけという一般化には反証。ただし個人の変革比率不明。",
+      "implementation_connection": "設計構築から運用まで接続。",
+      "junior_connection": "28正式要項未確認。",
+      "impact_evidence": "金融社会基盤と新サービスの両側。",
+      "maintenance_balance": "保守運用も明示。",
+      "verdict": "保留継続",
+      "recommended_band": "reserve",
+      "reason": "活動には合うが今回の偏差値ゲートを覆す根拠がない。",
+      "caveats": "みずほ銀行T64<AC65。探索制約は維持。",
+      "new_facts": [
+        {
+          "text": "公式IT職は潜在課題抽出・企画提案・設計構築・保守運用、商品サービス企画や事業戦略関与も説明する。",
+          "source_ids": [
+            "V2F043"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F24",
+      "company": "三井物産",
+      "transformation_scope": "全社AI戦略を事業側から現場実装と新価値へ",
+      "transformation_fact": "AI戦略推進ユニットはICT事業本部に置かれ、現場と一体となるAI実装展開・競争力強化・事業機会創出を目的とする。",
+      "fact_source_ids": [
+        "V2F016",
+        "V2F017",
+        "V2F019"
+      ],
+      "decision_connection": "全社戦略実現の主軸と明記、会社の事業構造に関わる接点。",
+      "implementation_connection": "実装展開が目的だが個人のコード/設計責任・専門家との分担は未公開。",
+      "junior_connection": "一般28総合職は可、ユニット配属と専門採用は未確認。",
+      "impact_evidence": "会社の新価値/事業へAIを接続する大きさ。",
+      "maintenance_balance": "新設推進組織の変革重心。",
+      "verdict": "新規",
+      "recommended_band": 1,
+      "reason": "今回の追加軸に直接合う。F06の専門R&Dより事業構想/実装展開へ重心が移る。",
+      "caveats": "経営方針の表明段階と実案件の担当実態を区別。",
+      "new_facts": [
+        {
+          "text": "AI戦略推進ユニットはICT事業本部に置かれ、現場と一体となるAI実装展開・競争力強化・事業機会創出を目的とする。",
+          "source_ids": [
+            "V2F016",
+            "V2F017",
+            "V2F019"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F25",
+      "company": "三菱商事",
+      "transformation_scope": "事業部門横断のAI変革・新事業",
+      "transformation_fact": "AIソリューションTFは事業部門と組んでAI変革、新事業、AIソリューション開発、基盤戦略、AI知見ハブを担う。",
+      "fact_source_ids": [
+        "V2F025"
+      ],
+      "decision_connection": "会社全社AI戦略の柱を事業へ具体化する接点。",
+      "implementation_connection": "ソリューション開発は明記、個人技術実践と開発法人分担未確認。",
+      "junior_connection": "会社の総合職入口とTF配属を区別。",
+      "impact_evidence": "大きな事業変革に触れる潜在機会が強いが実案件/個人担当証拠は薄い。",
+      "maintenance_balance": "基盤IT運営とは別機能のため変革重心が比較的明確。",
+      "verdict": "新規",
+      "recommended_band": 2,
+      "reason": "今回重視する仕事は同社内でもAI&IT基盤よりこちらに近い可能性。ただし証拠の薄さからAにはしない。",
+      "caveats": "役割宣言を変革完了実績へ変換しない。",
+      "new_facts": [
+        {
+          "text": "AIソリューションTFは事業部門と組んでAI変革、新事業、AIソリューション開発、基盤戦略、AI知見ハブを担う。",
+          "source_ids": [
+            "V2F025"
+          ]
+        }
+      ]
+    }
+  ],
+  "new_candidates": [
+    {
+      "id": "F24",
+      "company": "三井物産",
+      "unit": "ICT事業本部／AI戦略推進ユニット",
+      "role": "事業現場のAI実装・展開と新事業創出（組織活動。正式な新卒専用職種名ではない）",
+      "track": "AI",
+      "activities": "各事業のAI知見を集約し、現場とAI実装展開を進め、事業競争力と新たな事業機会へつなぐ。",
+      "facts": [
+        {
+          "claim": "2026/4設置のAI戦略推進ユニットはコーポレートでなくICT事業本部傘下の、全社AI加速の中核組織。",
+          "source_id": "V2F016"
+        },
+        {
+          "claim": "公式機構改組は現場AI実装とビジネス創出を同ユニットの目的として記載する。",
+          "source_id": "V2F017"
+        }
+      ],
+      "fit_ai": "非常に強い。AIの実装を業務改善から事業価値/新機会へつなぐ。",
+      "fit_it": "中〜強。技術基盤を理解して展開する接点。本人の設計/実装担当は未確認。",
+      "recommendation": "全社戦略と現場AI実装を事業側で結ぶため今回新軸との適合が強い。F06のR&Dとは役割を分けて比較したい。",
+      "difference": "外部助言ではなく総合商社の事業当事者として成果と新事業を持つ。技術実装は専門組織/関連会社との協働の可能性。",
+      "limitations": "組織のミッションは具体だが28新卒専用枠・配属・若手の開発担当・全社戦略への個人権限は未確認。",
+      "japan_evidence": "日本語の組織改編・CDIO本人の説明。",
+      "entry": {
+        "status": "28総合職資格確認／AIユニット配属未確認",
+        "detail": "2028/9末までの学位取得見込みを対象とする一般総合職。AIユニットの専用採用とは別。",
+        "url": "https://career.mitsui.com/recruit/recruit/"
+      },
+      "tech": {
+        "quantity": 2,
+        "quality": 2,
+        "japanese": "あり",
+        "detail": "事業実装に向けた組織/対象と協働が具体。ユニット自身の技術構成・若手担当は未確認。"
+      },
+      "suggested_tier": 1,
+      "rank_label": "画像三井物産73。",
+      "sectors": "金融・商社・不動産",
+      "sources": [
+        {
+          "id": "V2F016",
+          "url": "https://www.mitsui.com/jp/ja/ir/library/online2026/message/cdio.html",
+          "title": "三井物産 統合報告書2026 CDIOメッセージ",
+          "published": "2026",
+          "accessed": "2026-12-01",
+          "type": "official",
+          "read_status": "full_text",
+          "summary": "グループ共通DDM基盤から100以上組織200件超案件（2026/6末）を推進。新AI戦略推進ユニットをICT事業本部に設け、事業現場で実装展開し事業価値/新機会を生む方針。"
+        },
+        {
+          "id": "V2F017",
+          "url": "https://www.mitsui.com/jp/ja/release/2026/1252734_15330.html",
+          "title": "三井物産 次期中期計画に向けた機構改組",
+          "published": "2026-01-15",
+          "accessed": "2026-12-01",
+          "type": "official",
+          "read_status": "partial",
+          "summary": "2026/4/1付AI戦略推進ユニット新設。知見集約し全社戦略を実現する主軸として現場AI実装とビジネス創出。"
+        },
+        {
+          "id": "V2F019",
+          "url": "https://career.mitsui.com/recruit/recruit/",
+          "title": "三井物産 新卒採用情報",
+          "published": null,
+          "accessed": "2026-12-01",
+          "type": "official",
+          "read_status": "partial",
+          "summary": "28卒総合職、2028/9末学位取得見込み資格を確認。専門組織/AIユニット配属を記載する専用入口ではない。"
+        }
+      ],
+      "checked": "2026-12-01",
+      "short_role": "AI戦略推進ユニット／現場AI実装・新事業",
+      "tier_note": "今回追加。組織活動の適合と28新卒配属は別。",
+      "ranking": {
+        "company": "三井物産",
+        "eligible": true,
+        "comparisons": [
+          {
+            "source_id": "RANK-ATTACHMENT",
+            "value": 73,
+            "reference": 65,
+            "label": "三井物産",
+            "comparison": "above_or_equal"
+          },
+          {
+            "source_id": "RANK-T",
+            "value": 68,
+            "reference": 65,
+            "label": "三井物産",
+            "comparison": "above_or_equal"
+          },
+          {
+            "source_id": "RANK-R-overall",
+            "value": 64.1,
+            "reference": 60.9,
+            "label": "三井物産",
+            "comparison": "above_or_equal"
+          }
+        ],
+        "disagreement": false,
+        "label": "同等以上を確認",
+        "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+      }
+    },
+    {
+      "id": "F25",
+      "company": "三菱商事",
+      "unit": "AIソリューションタスクフォース",
+      "role": "事業部門と進めるAI変革・新事業/AIソリューション開発（組織活動）",
+      "track": "AI",
+      "activities": "各事業グループとAIを用いた事業変革・新事業創出を進め、AIソリューション開発、AIバリューチェーンを踏まえた基盤戦略とAI知見集約を担う。",
+      "facts": [
+        {
+          "claim": "2026組織改編の公式資料はTFの役割を事業部門と連携したAI変革・新事業・AIソリューション開発と記載する。",
+          "source_id": "V2F025"
+        },
+        {
+          "claim": "同じ資料でAI・IT戦略部のグループ基盤開発展開と区別されている。",
+          "source_id": "V2F025"
+        }
+      ],
+      "fit_ai": "強い。AIと全社横断事業変革/新価値を結ぶミッション。",
+      "fit_it": "中。AI基盤戦略を扱うがIT運営は別部、本人の技術構成/実装範囲未確認。",
+      "recommendation": "事業を変えるAI機能を狙うなら、同社AI・IT戦略部と分けてこのTFを比較する価値が高い。",
+      "difference": "投資/事業経営・事業ネットワークとAIを組み合わせる当事者。外部助言や純技術開発とは重心が異なる。",
+      "limitations": "ミッションと組織は確認できるが案件技術詳細・若手個人担当・28専用採用/配属保証は不明。MCデジタル別法人の実績をTF個人担当へ転用しない。",
+      "japan_evidence": "本店2026組織・日本の公式から発行された英語改組資料。",
+      "entry": {
+        "status": "会社28総合職入口あり／TF専用新卒接続未確認",
+        "detail": "一般総合職の存在は当該TFへの初期配属保証ではない。個別募集資格・受付は公式採用先で確認。",
+        "url": "https://www.career-mc.com/newgraduate/"
+      },
+      "tech": {
+        "quantity": 2,
+        "quality": 1,
+        "japanese": "一部あり",
+        "detail": "公式でAI変革/開発役割は明記、TFの手法/実装と日本語技術本文は今回不足。"
+      },
+      "suggested_tier": 2,
+      "rank_label": "画像三菱商事73。",
+      "sectors": "金融・商社・不動産",
+      "sources": [
+        {
+          "id": "V2F025",
+          "url": "https://www.mitsubishicorp.com/jp/en/news/release/2025/files/mcpr251219e.pdf",
+          "title": "三菱商事 FY2026役員・組織改組",
+          "published": "2025-12-19",
+          "accessed": "2026-12-01",
+          "type": "official",
+          "read_status": "partial",
+          "summary": "p12AIソリューションTFは事業変革/新事業、ソリューション開発、AI基盤戦略等。AI&IT戦略部はIT運営に加えグループAI基盤開発展開。別組織と明記。"
+        },
+        {
+          "id": "F-MC-ENTRY",
+          "url": "https://www.career-mc.com/newgraduate/",
+          "title": "三菱商事新卒採用",
+          "published": null,
+          "accessed": "2026-11-30",
+          "type": "official",
+          "read_status": "full_text",
+          "summary": "28年度総合職・バックオフィス選考への公式導線。AI専門部門配属の保証は未確認。"
+        }
+      ],
+      "checked": "2026-12-01",
+      "short_role": "AIソリューションTF／事業AI変革・新事業",
+      "tier_note": "今回追加。組織活動の適合と28新卒配属は別。",
+      "ranking": {
+        "company": "三菱商事",
+        "eligible": true,
+        "comparisons": [
+          {
+            "source_id": "RANK-ATTACHMENT",
+            "value": 73,
+            "reference": 65,
+            "label": "三菱商事",
+            "comparison": "above_or_equal"
+          },
+          {
+            "source_id": "RANK-T",
+            "value": 70,
+            "reference": 65,
+            "label": "三菱商事",
+            "comparison": "above_or_equal"
+          },
+          {
+            "source_id": "RANK-R-overall",
+            "value": 62.7,
+            "reference": 60.9,
+            "label": "三菱商事",
+            "comparison": "above_or_equal"
+          }
+        ],
+        "disagreement": false,
+        "label": "同等以上を確認",
+        "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+      }
+    }
+  ],
+  "critical_corrections": [
+    "F07 DI部は2026/4廃止。VCOへの統合継承を2026統合報告とIRDayで確認。旧採用ページは27資格と旧部名のため28VCO専門配属保証にしない。",
+    "F13/F14 JPX要項本文は27卒、28MyPageと分ける。F14は若手の新規データ事業という今回軸で主表へ推奨。",
+    "F19 日銀28予定特定コースはSEを独立掲載、システム情報局でのキャリアモデルを明示。前回より新卒接続を具体化。"
+  ],
+  "top_recommendation": "丸紅VCO(F07)・三井物産F06/F24・伊藤忠F08・SMBC F01/F02を上位。MUFG F03/F04も妥当だが全社利用/局所改善の積上げと経営方針変革は区別。",
+  "counterevidence": "MS/GS・JPX取引基盤・日銀等は社会規模が大きく技術実践にも合うが、安定運用と個別開発から全社方向転換を直接推定できない。住商は戦略/波及強いが技術実装担当を子会社から移植しない。"
+}

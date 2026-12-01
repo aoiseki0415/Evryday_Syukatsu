@@ -1,0 +1,980 @@
+{
+  "revision": "2026-12-01",
+  "scope": "P01-P18全件の新軸再評価、新候補P19/P20。公式資料を新たに再取得または追加発見。",
+  "sources": [
+    {
+      "id": "V2P001",
+      "url": "https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-tech",
+      "title": "Microsoft 28卒夏インターン募集要項",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "CSA/CSAMはビジネス・IT意思決定者と価値実現、SEはビジネスニーズの技術具体化を担う。対象28卒の夏回終了表示を再確認。"
+    },
+    {
+      "id": "V2P002",
+      "url": "https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-work-support-tam",
+      "title": "Microsoft 新卒CSA職務",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "ヒアリング、アーキテクチャ設計・展開・提案、技術課題解決。ビジネス成果を支援するが顧客全社経営方針決定の責任者とは書かれていない。"
+    },
+    {
+      "id": "V2P003",
+      "url": "https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-work-tech-sales",
+      "title": "Microsoft 新卒大手法人技術営業",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "営業とプリセールスSEが提案を分担。大企業・行政のIT投資と業務改善・ワークスタイル改革への貢献を説明。"
+    },
+    {
+      "id": "V2P004",
+      "url": "https://www.microsoft.com/ja-jp/mscorp/mid-career/interview-mauricio",
+      "title": "Copilot CSA Mauricio社員記事",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "技術説明に加えチェンジマネジメントによる利活用促進計画・施策実施を担当。経験者の官公庁担当例で、新卒の同一配属保証ではない。"
+    },
+    {
+      "id": "V2P005",
+      "url": "https://aws.amazon.com/jp/careers/newgraduate/Proserve/",
+      "title": "AWS ProServe新卒ページ",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "ML Engineer、Professional Services Business等の社員へのリンクを掲載。インターン説明会は未定。28専用募集・受付・配属は掲載を確認できない。",
+      "access_note": "web抽出はナビ中心。curl取得HTMLをstdlib HTMLParserで本文確認。"
+    },
+    {
+      "id": "V2P006",
+      "url": "https://aws.amazon.com/jp/careers/teams/professionalservices/employee2/",
+      "title": "AWS ProServe ML Engineer社員記事",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "2022新卒、ML基盤から業務アプリまで一貫支援を志向。現職は業務フロー聴取から生成AI適用のソリューションを提案・提供。約3年時のGroup Leadであり初任職責とは区別。",
+      "access_note": "curl取得本文で人物記事全体を確認。"
+    },
+    {
+      "id": "V2P007",
+      "url": "https://aws.amazon.com/jp/blogs/news/ai-bpr/",
+      "title": "AWS AI駆動の業務変革手法",
+      "published": "2026-04-21",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "DevRel発AI-BPRは業務の強み・顧客価値から役割を組み替え、経営層参加事例も公表。全社KPI/部署調整が必要な規模へのProServe専用メニューは構築予定。全社改革完了の実績とはしない。"
+    },
+    {
+      "id": "V2P008",
+      "url": "https://amazon.jobs/en-gb/jobs/10503564/2028-aws-solution-architect-field-ags-apj-tech-cs",
+      "title": "AWS 28卒SA求人10503564",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "search_only",
+      "summary": "顧客課題からシステム全体のボトルネックを特定し、AWSサービスを選択設計して導入完了まで伴走と説明。学士以上28/9まで、英語ビジネス、日本語ネイティブ。同時複数選考不可。",
+      "access_note": "公式検索本文を再確認。直接openはUnexpectedStatusCode、提出可能性は未確認。"
+    },
+    {
+      "id": "V2P009",
+      "url": "https://aws.amazon.com/jp/careers/newgraduate/solutionsarchitect/",
+      "title": "AWS新卒SAページ",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "新卒SAのページは存在するが、今回取得本文にはオフィス紹介のみで2028/受付開始の記載なし。個別28求人は公式検索本文に残るが直接取得失敗、現在受付を確定できない。",
+      "access_note": "webに加えcurl HTML本文も確認。前回の28受付表示を現在値として継承しない。"
+    },
+    {
+      "id": "V2P010",
+      "url": "https://aws.amazon.com/jp/careers/teams/professionalservices/employee5/",
+      "title": "AWS ProServe Cloud Architect社員記事",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "プリセールスとコンサルタントを兼務し、顧客課題を捉えて生成AI・大規模移行・モダナイズの案件を立ち上げ遂行。12年ほどのエンジニア経験等を持つ人物例。"
+    },
+    {
+      "id": "V2P011",
+      "url": "https://aws.amazon.com/jp/careers/teams/supportengineering/",
+      "title": "AWS Support Engineering",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "技術課題の解決と効果的な利用の提案を担う。調査・検証で技術的障害を取り除く価値はあるが、全社方針の再設計を主務とする記述ではない。"
+    },
+    {
+      "id": "V2P012",
+      "url": "https://www.salesforce.com/jp/company/careers/university-homepage/",
+      "title": "Salesforce Futureforce職種紹介",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "SEは導入前の業務に合わせた製品デモ・提案、CSGは導入後の技術サポート/活用支援。新卒制度は確認、28現行専用受付は未確認。",
+      "access_note": "職種タブは直接本文と公式検索本文を照合。"
+    },
+    {
+      "id": "V2P013",
+      "url": "https://www.salesforce.com/jp/blog/jp-solution-sketch-vol1/",
+      "title": "新卒SEによる営業AIチーム設計",
+      "published": "2026-09-11",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "2023新卒の国内SEが2026/6イベント用に営業5役のAIソリューションを設計。仕事の文脈・役割・権限・評価・監督の統合を説明。デモであり顧客全社本番変革実績とは別。"
+    },
+    {
+      "id": "V2P014",
+      "url": "https://www.salesforce.com/jp/news/press-releases/2026/06/09/agentforce-world-tour-tokyo2026/",
+      "title": "Agentforce World Tour Tokyo2026",
+      "published": "2026-06-09",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "国内企業に対する人とAIの協働・エージェンティック企業変革の方向を紹介。会社方針とSE個人の責任範囲は分離する。"
+    },
+    {
+      "id": "V2P015",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/ja-JP/External_Career_Site/job/Forward-Deployed-Engineer--Multiple-Levels-_JR355047",
+      "title": "Salesforce東京FDE JR355047",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "search_only",
+      "summary": "5年以上の本番ソリューション実務。Agentforce/LLM、データ統合、初期から本番・継続最適化へ。日本語英語・出張要件あり。新卒枠ではない。",
+      "access_note": "公式検索本文のみ。直接ページは可読本文0行。"
+    },
+    {
+      "id": "V2P016",
+      "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/consulting-engineer.html",
+      "title": "Cisco Consulting Engineer新卒職務",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "課題言語化、要件設計、運用改善の3フェーズ。経験を積んだ後の全社ネットワーク刷新・データセンター設計例を説明。全社インフラ刷新と全社事業方針転換は別。"
+    },
+    {
+      "id": "V2P017",
+      "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/associate-solutions-engineer.html",
+      "title": "Cisco Solutions Engineer新卒職務",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "営業と連携して顧客IT環境を分析し要件整理、設計/PoC、デモ、提案。技術からビジネスの課題に挑むが経営戦略決定や本番実装責任は未記載。"
+    },
+    {
+      "id": "V2P018",
+      "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/technical-consulting-engineer.html",
+      "title": "Cisco TCE新卒職務",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "主に運用中の高度障害対応、ログ分析・再現検証・海外開発との解決。AI自動化の利用もあるが、今回の変革志向との距離は残る。"
+    },
+    {
+      "id": "V2P019",
+      "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/cisco-new-graduate-recruitment.html",
+      "title": "Cisco28年度新卒本選考",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "東京28卒まで・就業0-3年未満・全学部、SE/CE/TCEを掲載。希望職種は書類通過後提出、予告なく募集終了あり。"
+    },
+    {
+      "id": "V2P020",
+      "url": "https://www.oracle.com/jp/careers/opportunities/sales/",
+      "title": "Oracle Sales/Solution Engineer職務",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "SEもTechとApplication等で活動が異なる。Applicationは会計・人事・SCM・CX、戦略顧客/業種、技術/セキュリティ等の組織。経営層との戦略的関係は営業の説明でありSE全員へ転用しない。"
+    },
+    {
+      "id": "V2P021",
+      "url": "https://jobs.sap.com/en/students-and-graduates/academies/academy-for-customer-success/",
+      "title": "SAP Academy Customer Success",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "Solution Advisoryは業務課題をSAP解へ翻訳し価値を示す、顧客セールス過程の専門職。一般要項2-3年経験。日本28新卒枠の証明ではない。"
+    },
+    {
+      "id": "V2P022",
+      "url": "https://careers.sap.com/job/Tokyo-All-programs-Academy-for-Customer-Success-JAPAN-(Hybrid)-Toky-100-0004/1426534433/",
+      "title": "SAP日本Academy個別求人",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "確認求人はposition filledを再確認。"
+    },
+    {
+      "id": "V2P023",
+      "url": "https://jobs.sap.com/job/Tokyo-SAP-Student-Training-and-Rotation-%28STAR%29-Program-Digital-Customer-Engagement-Manager%282028Grads%29-Toky-100-0004/1430643433/",
+      "title": "SAP STAR28 DCEM個別求人",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "unavailable",
+      "summary": "直接取得は総合求人一覧へ転送。今回の本文再取得不可。前回記録のRegular Part Time・選考期限経過を継承し、現行受付とはしない。",
+      "access_note": "jobs.sap.com/en/jobs/へredirect、個別本文なし。"
+    },
+    {
+      "id": "V2P024",
+      "url": "https://www.amazon.jobs/en/jobs/10503558/class-of-2028-2029-internship-software-development-engineers-amazon-international-stores",
+      "title": "Amazon28/29 SDEインターン10503558",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "日本拠点から複数市場のEC機能を設計開発運用。数百万人の利用規模を掲げ、機能の一貫担当とAI開発支援を説明。2027夏8-12週インターン。会社全体の事業方針変更を担当する根拠ではない。"
+    },
+    {
+      "id": "V2P025",
+      "url": "https://amazon.jobs/en/jobs/10506482/class-of-2028-full-time-applied-scientists-amazon-international-stores-amazon-japan-store-tech",
+      "title": "Amazon28 Applied Scientist10506482",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "検索・推薦等のMLモデル/アルゴリズム、ライブ実験、本番化。多数市場への影響がある一方、モデル研究が職責に明記。企業全社変革構想の役割とは異なる。"
+    },
+    {
+      "id": "V2P026",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/135837305460925126-ai-customer-engineer-ai-platform-google-cloud-japanese?catego=&page=24",
+      "title": "Google東京AI CE別ID公式検索本文",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "search_only",
+      "summary": "6年クラウド経験、技術/経営層への説明、AI採用の技術障害除去、デモとGTM技術戦略。顧客企業全社経営戦略ではなく製品採用・技術GTMの役割。",
+      "access_note": "公式検索本文を確認。直接openは求人一覧に遷移、同職名リンクはあるが個別本文・受付現行性未確認。既存94822628547535558も一覧遷移。"
+    },
+    {
+      "id": "V2P027",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/116466339920388806-forward-deployed-engineer-generative-ai-google-cloud-japanese-english?hl=zh-SG&jid=195025001&page=13",
+      "title": "Google東京FDE公式検索本文",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "search_only",
+      "summary": "Python/ML5年、事前学習モデル応用。PoCから本番エージェント、既存システム接続、評価・観測基盤、顧客と共開発。新卒入口ではない。",
+      "access_note": "直接openは求人一覧。受付存続未確認。"
+    },
+    {
+      "id": "V2P028",
+      "url": "https://aws.amazon.com/jp/careers/teams/professionalservices/employee10/",
+      "title": "AWS Associate Professional Services Business新卒社員",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text",
+      "summary": "入社9カ月OJT中の新卒社員。BusinessはITだけでなく企業戦略・事業計画の課題支援を行い、本人もOJTで顧客案件に関与。初日から戦略決定の責任者とはしない。"
+    },
+    {
+      "id": "V2P029",
+      "url": "https://aws.amazon.com/jp/careers/teams/professionalservices/employee7/",
+      "title": "AWS Cloud Strategy & Operations Advisory社員",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "組織横断で全社IT/クラウド/AI戦略・ロードマップ、CCoE/AICoE組成、役割責任、人材育成を支援。本人は主に戦略計画、前職R&Dの経験者。"
+    },
+    {
+      "id": "V2P030",
+      "url": "https://aws.amazon.com/jp/careers/newgraduate/Proserve/employee03/",
+      "title": "AWS新卒Application Modernization社員",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial",
+      "summary": "2023年新卒社員の職務例。本人が業務分析/要件整理からAIエージェント設計構築まで関与し、チームは企画/組織/開発過程を支援。社歴3年10カ月表示は確認日2026/12/1と時系列整合せず、記事時点未確定。",
+      "access_note": "本文該当節を直接確認。入社年と社歴表示に時系列の不整合あり、採用時点・入口の現行証拠には使わない。"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "P01",
+      "transformation_scope": "顧客ビジネス/IT変革・導入後の行動変容",
+      "transformation_fact": "新卒公式はビジネス/IT意思決定者と価値実現する職種と説明。CSAには設計・展開・実装と技術障害解決、Copilot社員にはチェンジマネジメント計画の具体例がある。",
+      "fact_source_ids": [
+        "V2P001",
+        "V2P002",
+        "V2P004"
+      ],
+      "decision_connection": "ビジネス/IT意思決定者との接点が公式新卒説明にある。企業経営方針の決定責任者であるとの証拠はない。",
+      "implementation_connection": "クラウド設計/展開と活用施策。全CSAがプロダクションコードを書くとは未確認。",
+      "junior_connection": "28夏CSA枠あり確認回終了。経験者Copilot担当例を新卒同配属へ変換しない。",
+      "impact_evidence": "企業/官公庁の利用・働き方を変える活動。社会的効果の因果定量化は未確認。",
+      "maintenance_balance": "変革と障害解決・最適利用の双方が含まれ、担当比率は未確認。",
+      "verdict": "維持・意味を強調",
+      "recommended_band": 1,
+      "reason": "単なる利用保守ではなく、意思決定者への技術提言と人の行動変容まで扱える点で追加軸でも強い。ただし企業戦略そのものよりMicrosoft基盤の価値実現。",
+      "caveats": [
+        "CSAの領域・顧客・変革/サポート比率は配属による。",
+        "28本選考/追加回の現在受付は未確認。"
+      ],
+      "new_facts": []
+    },
+    {
+      "id": "P02",
+      "transformation_scope": "大企業/行政向けの導入構想・技術営業",
+      "transformation_fact": "新卒要項はビジネスニーズを技術的に具体化するリード役と明示し、詳細職務も投資段階の提案を説明。",
+      "fact_source_ids": [
+        "V2P001",
+        "V2P003"
+      ],
+      "decision_connection": "採用前の技術選択や変化の具体像へ関与しやすい。会社全社の経営戦略を立案する職種という証拠ではない。",
+      "implementation_connection": "提案・技術説明が中心。顧客本番実装への継続関与はCSA/パートナー等との分担を確認。",
+      "junior_connection": "28卒夏枠はあるが確認回終了。",
+      "impact_evidence": "国内産業/行政のIT改革へ接点あり。改革完了・社会効果の個人帰属は不明。",
+      "maintenance_balance": "導入前の提案寄りで定常障害対応を主務とする説明ではない。",
+      "verdict": "上昇",
+      "recommended_band": 2,
+      "reason": "今回重視する『何を変えるかを形にする』に近く、個別コード実装より変革構想を優先するなら前回より上げる。",
+      "caveats": [
+        "製品導入・競合に対する価値訴求の営業責任を伴う。",
+        "AI専門担当・全社案件・実装参加は未保証。"
+      ],
+      "new_facts": []
+    },
+    {
+      "id": "P03",
+      "transformation_scope": "顧客システム全体の技術変革",
+      "transformation_fact": "公式検索求人は課題聴取→全体ボトルネック分析→AWSサービスの選択設計→導入伴走と説明。",
+      "fact_source_ids": [
+        "V2P008",
+        "V2P009"
+      ],
+      "decision_connection": "技術的な将来像・設計の意思決定へ接続。ただし企業の事業ポートフォリオ/全社経営方針を変える職責とは分ける。",
+      "implementation_connection": "設計図を描き導入まで伴走。本人の本番コーディング比率は未確認。",
+      "junior_connection": "28専用求人は公式検索本文で確認。今回の新卒SAページ取得本文には28/受付の記載がなく、個別求人直接取得失敗。現在受付・提出可否未確認。",
+      "impact_evidence": "顧客システム全体に届く可能性。全社経営変革の完了実績は当該新人説明では未確認。",
+      "maintenance_balance": "新規設計/障害解決の双方があり、主に設計助言の技術専門職。",
+      "verdict": "維持・全社戦略との距離を明示",
+      "recommended_band": 1,
+      "reason": "大規模な技術選択をビジネス課題から描く点が合う。単なるAWS保守職として外す理由はなく、企業戦略レベルへの距離は残す。",
+      "caveats": [
+        "担当業界・AI専門性・顧客規模は未保証。",
+        "英語ビジネス/日本語ネイティブ、同時複数選考制限は公式検索本文由来。"
+      ],
+      "new_facts": [
+        {
+          "text": "前回の28受付開始表示は今回本文で再現できず。現在受付は未確認へ表示更新が必要。",
+          "source_ids": [
+            "V2P008",
+            "V2P009"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "transformation_scope": "顧客業務プロセスのAI再設計・技術実装",
+      "transformation_fact": "2022新卒のML Engineer例は業務フローを聴きAIの適用を提案提供。業務アプリ/ML基盤の接続がある。",
+      "fact_source_ids": [
+        "V2P005",
+        "V2P006",
+        "V2P007"
+      ],
+      "decision_connection": "顧客課題から何を作るかを検討する。AI-BPRには役員接点もあるが同人担当・全社戦略担当の証明ではない。",
+      "implementation_connection": "ML基盤/モデル/業務アプリと業務AI適用の実践が具体的。",
+      "junior_connection": "新卒入社の実例はある。現職約3年の担当・Group Leadは初任者職責と別。28専用現行受付未確認。",
+      "impact_evidence": "業務価値に技術をつなぐ。AI-BPRワークショップの評価は参加者報告で全社成果指標ではない。",
+      "maintenance_balance": "現状維持より適用・設計開発の重心。ただし案件別比率は未確認。",
+      "verdict": "維持・根拠補強",
+      "recommended_band": 1,
+      "reason": "AIを手段に業務を組み替えて実装する点は引き続き最も自然な候補群。全社方針への近さを最優先すればBusiness/CS&Oとの分担を比べるべき。",
+      "caveats": [
+        "全社共通AI基盤と全社事業変革を同義にしない。",
+        "AI-BPRのProServe専用メニューは記事時点で構築予定。",
+        "AWS内でも外部顧客へのコンサル機能はあるが、コンサル企業であることを要件にしない今回の範囲には含む。"
+      ],
+      "new_facts": []
+    },
+    {
+      "id": "P05",
+      "transformation_scope": "顧客クラウドの技術障害除去・利用改善",
+      "transformation_fact": "公式は利用中の課題の技術解決と効果的利用の提案・Deep Diveを説明。",
+      "fact_source_ids": [
+        "V2P011"
+      ],
+      "decision_connection": "全社方針/事業再設計の担当根拠は未確認。",
+      "implementation_connection": "高度な調査・検証・分析は強い。",
+      "junior_connection": "国内新卒制度は前回確認、28現行専門募集未確認。",
+      "impact_evidence": "多数顧客の事業継続を支える価値。今回求める新しい方向への変革とは重心が異なる。",
+      "maintenance_balance": "問い合わせ/課題解決が中心。変革の障害を除くことはあっても変革構想を主務とはしない。",
+      "verdict": "保留継続",
+      "recommended_band": "reserve",
+      "reason": "新条件で保留理由がさらに明確。技術理解は合うが本人が変える対象と主導範囲の距離が大きい。",
+      "caveats": [
+        "保守に価値がないという判断ではない。",
+        "サポート全員が受動対応のみと断定しない。"
+      ],
+      "new_facts": []
+    },
+    {
+      "id": "P06",
+      "transformation_scope": "AI製品採用・技術GTM/顧客課題解決",
+      "transformation_fact": "公式検索の東京AI CEは技術障害除去、デモ、GTM技術戦略、製品チームとの連携を説明。",
+      "fact_source_ids": [
+        "V2P026"
+      ],
+      "decision_connection": "経営層への説明経験は要件。GTM戦略はGoogle製品の市場展開に関する技術戦略で顧客全社経営戦略ではない。",
+      "implementation_connection": "デモ/技術問題解決と製品改善。顧客本番構築は職務により分担。",
+      "junior_connection": "6年経験の中堅向け。28新卒専用CE入口は未確認、現行個別求人本文も取得できず。",
+      "impact_evidence": "国内顧客のAI採用拡大へ可能性。全社変革の具体的個人担当は未確認。",
+      "maintenance_balance": "提案/技術障害除去寄り。保守だけではないが全社事業変革との距離あり。",
+      "verdict": "位置付け修正",
+      "recommended_band": 3,
+      "reason": "AI活用を阻む課題を解く将来職として残す。肩書の戦略を顧客全社方針と誤読しない。",
+      "caveats": [
+        "既存求人94822628547535558と今回別ID135837305460925126は直接取得時一覧遷移。",
+        "仕事内容の検索本文と現在の応募可能性を区別。"
+      ],
+      "new_facts": []
+    },
+    {
+      "id": "P07",
+      "transformation_scope": "顧客AIプロトタイプの本番化・既存業務接続",
+      "transformation_fact": "東京FDE公式検索は事前学習モデル応用、データ/セキュリティ/既存API接続、評価・観測、顧客との共開発を説明。",
+      "fact_source_ids": [
+        "V2P027"
+      ],
+      "decision_connection": "業務技術の取捨選択へ関与するが全社経営方針決定の職責は未確認。",
+      "implementation_connection": "PoCから本番エージェントへの実装・評価は強い。",
+      "junior_connection": "Python/ML5年、日本語英語。国内28新卒入口未確認。",
+      "impact_evidence": "業務変革の本番化に近い将来到達像。全社の組織戦略まで担う保証はない。",
+      "maintenance_balance": "新規AIの構築・本番化寄り。",
+      "verdict": "主表候補として再評価",
+      "recommended_band": 3,
+      "reason": "AIで顧客の現実業務を変え本番化する適合は高く、経験者というだけで除外しない。全社の経営方針・組織責任の設計が明示されるP20より、その接点の証拠は弱い。実装軸を厚くするなら第3群へ採る余地がある。",
+      "caveats": [
+        "検索本文のみで直接求人は一覧へ遷移。",
+        "Google Cloud全体の事例をFDE全員の実績へ転用しない。"
+      ],
+      "new_facts": []
+    },
+    {
+      "id": "P08",
+      "transformation_scope": "顧客のAIを前提とした働き方設計・プリセールス",
+      "transformation_fact": "2023新卒SEが顧客のAI利用格差を起点に、営業5役AIの役割/権限/評価/監督を統合したソリューションを設計。",
+      "fact_source_ids": [
+        "V2P012",
+        "V2P013",
+        "V2P014"
+      ],
+      "decision_connection": "何をAIへ任せ人は何へ集中するかという仕事の再設計に近い。顧客経営戦略の決定や全社方針転換の実績とは区別。",
+      "implementation_connection": "技術検証・デモ構築は具体的。顧客本番の責任範囲は別。",
+      "junior_connection": "国内新卒SEの実例を直接確認。28現行専用受付未確認。",
+      "impact_evidence": "国内中堅中小顧客の成長支援、イベントで広く提示する役割。記事の5役AIはデモで顧客成果測定ではない。",
+      "maintenance_balance": "導入前の提案/設計が中心。変革を技術で見せる役割で保守中心ではない。",
+      "verdict": "上昇・新しい若手事例で補強",
+      "recommended_band": 1,
+      "reason": "技術の機能紹介を超え、働き方をどう組み替えるかを若手が考えて形にしている点が新条件に合う。実装参加だけで評価すると見逃す候補。",
+      "caveats": [
+        "本人が担当するのはSMBプリセールスの例。全社大規模本番変革の実績とは言わない。",
+        "製品価値提案とセールスの責任を伴う。"
+      ],
+      "new_facts": []
+    },
+    {
+      "id": "P09",
+      "transformation_scope": "導入済み製品の技術サポート・利活用",
+      "transformation_fact": "Futureforce公式は導入後の技術サポートと長期利用満足度/課題解決を説明。",
+      "fact_source_ids": [
+        "V2P012"
+      ],
+      "decision_connection": "全社改革構想への主体的接続は未確認。",
+      "implementation_connection": "技術課題の解決や開発部門協働はある。",
+      "junior_connection": "新卒制度あり、28専用受付未確認。",
+      "impact_evidence": "顧客が安定して価値を得る基礎的活動。事業方針を大きく変える職務とは重心が異なる。",
+      "maintenance_balance": "導入後の支援が中心。",
+      "verdict": "保留継続",
+      "recommended_band": "reserve",
+      "reason": "今回の追加説明でSEとの重心差がより明確。AI製品に関わるだけでは変革を担う職種と判定しない。",
+      "caveats": [
+        "CSG内にも多様な役割があり、全体を単一の保守業務とはしない。"
+      ],
+      "new_facts": []
+    },
+    {
+      "id": "P10",
+      "transformation_scope": "AIエージェントの複雑な業務本番導入",
+      "transformation_fact": "東京FDEはAgentforce/LLM・データ統合を本番に届ける上級実務職として募集。",
+      "fact_source_ids": [
+        "V2P015"
+      ],
+      "decision_connection": "初期課題から技術実現の方向づけはあるが全社経営方針責任は未確認。",
+      "implementation_connection": "5年以上の本番ソリューション実装/運用、AIオーケストレーションに強い。",
+      "junior_connection": "国内28新卒入口未確認、経験者5年以上。",
+      "impact_evidence": "AI活用が業務へ届く実装を担う。全社変革の完了実績は求人からは示せない。",
+      "maintenance_balance": "新規導入・継続最適化であり単純保守中心ではない。",
+      "verdict": "主表候補として再評価",
+      "recommended_band": 3,
+      "reason": "AI活用の本番実装にかなり近く、経験者というだけで主表除外しない。P20より全社IT/AI戦略・組織横断の役割再設計が職務上明確でなく、Salesforceプラットフォーム上の技術デリバリーの比重が大きい。実装軸を厚くする第3群候補。",
+      "caveats": [
+        "公式検索本文のみ、直接ページ可読0行。",
+        "P08のSEと同一職種/同一入口に合成しない。"
+      ],
+      "new_facts": []
+    },
+    {
+      "id": "P11",
+      "transformation_scope": "クラウド運用ライフサイクル・移行調整",
+      "transformation_fact": "前回公式検索本文ではクラウド移行に伴う性能/構成/可用性/セキュリティを扱うSTAR DCEM。今回直接求人は総合一覧へ転送。",
+      "fact_source_ids": [
+        "V2P023"
+      ],
+      "decision_connection": "全社業務/事業方針再設計の役割は未確認。",
+      "implementation_connection": "基盤移行/運用の技術調整はある。",
+      "junior_connection": "学生Regular Part Time、掲載選考期限経過、次回受付と正社員移行未確認の前回留保を継承。",
+      "impact_evidence": "企業の基幹クラウドを支える。全社経営戦略の転換との距離は残る。",
+      "maintenance_balance": "継続運用/移行支援寄り。",
+      "verdict": "保留継続",
+      "recommended_band": "reserve",
+      "reason": "仕事の重心と雇用入口の両面で今回は優先を上げない。",
+      "caveats": [
+        "28卒と書かれていても通常新卒正社員枠ではない。",
+        "個別本文再取得不可、仕事の詳述を拡張しない。"
+      ],
+      "new_facts": []
+    },
+    {
+      "id": "P12",
+      "transformation_scope": "ERP/業務変革の価値提案",
+      "transformation_fact": "Academy Solution Advisoryは業務課題をSAP解へ翻訳し技術とビジネスで可能性を示す職務。",
+      "fact_source_ids": [
+        "V2P021",
+        "V2P022"
+      ],
+      "decision_connection": "業務課題・企業優先事項への提案に近い。全社経営戦略を担当する保証はない。",
+      "implementation_connection": "提案/デモ寄り。本番実装のパートナー/FDEとの分担は未確認。",
+      "junior_connection": "一般要項2-3年経験、日本2027回filled、28新卒入口未確認。",
+      "impact_evidence": "会計/SCM/人事など横断業務へ広げられる可能性。ただし当該求人の個人担当実績ではない。",
+      "maintenance_balance": "新しい業務の可能性を提案する重心。",
+      "verdict": "仕事内容基準で第3群候補へ再評価",
+      "recommended_band": 3,
+      "reason": "業務の将来像を見せる活動は合い、入口未確認だけで除外しない。P20と比較すると、一般Academy職務はSAP価値提案の営業過程が重心で、全社組織・人材変革や本人の実装接続の証拠が弱い。活動の適合では第3群候補。",
+      "caveats": [
+        "SAP国内AI実装事例をSolution Advisor担当実績として使わない。"
+      ],
+      "new_facts": []
+    },
+    {
+      "id": "P13",
+      "transformation_scope": "業務/技術ソリューションの導入構想",
+      "transformation_fact": "Oracle公式はSEをTech/Application等に分け、Applicationは会計・人事・SCM・CXと戦略顧客/業種等を分担。",
+      "fact_source_ids": [
+        "V2P020"
+      ],
+      "decision_connection": "複数業務・業界の接続はある。エグゼクティブとの戦略的関係は同ページ営業欄なのでSE全員の職責へ転用しない。",
+      "implementation_connection": "設計/提案が中心で本番実装担当の範囲は未確認。",
+      "junior_connection": "国内新卒制度は前回確認、28職種別の現在受付未確認。",
+      "impact_evidence": "大企業/公共の業務基盤へ接点があるが本人担当の全社改革成果は未確認。",
+      "maintenance_balance": "プリセールス/技術提案寄り。",
+      "verdict": "維持・部門差を強調",
+      "recommended_band": 3,
+      "reason": "特にApplication/戦略顧客側は構想に近い可能性。会社名やSE総称では決めず希望ユニットを詰める候補。",
+      "caveats": [
+        "Tech/Hardware/Applicationで仕事が大きく違う。",
+        "Oracle製品を手段とする提案で技術選択の自由度には範囲がある。"
+      ],
+      "new_facts": []
+    },
+    {
+      "id": "P14",
+      "transformation_scope": "顧客IT課題の技術構想・採用前の提案",
+      "transformation_fact": "Cisco SEは顧客IT環境分析から要件/設計/PoC/デモ提案を説明。",
+      "fact_source_ids": [
+        "V2P017",
+        "V2P019"
+      ],
+      "decision_connection": "顧客IT投資を具体化するが経営戦略決定に近いとの個別根拠は弱い。",
+      "implementation_connection": "PoCと技術検証がある。本番の構築実行はCE/パートナー等と分担。",
+      "junior_connection": "28新卒職種として公開。希望職種は書類通過後。",
+      "impact_evidence": "ネットワーク/AI/クラウド採用へ接点。全社事業方針まで変える保証なし。",
+      "maintenance_balance": "導入前の提案中心で運用保守より変化の起点。",
+      "verdict": "維持・提案価値を強調",
+      "recommended_band": 3,
+      "reason": "新条件でも保守職とは異なる。大きく変える仕事のどの意思決定に入れるかを職務別に確認したい。",
+      "caveats": [
+        "AIに関する提案範囲とAIアプリ実装は別。"
+      ],
+      "new_facts": []
+    },
+    {
+      "id": "P15",
+      "transformation_scope": "全社ネットワーク刷新を含むITインフラ変革",
+      "transformation_fact": "公式新卒説明に数百〜数千拠点企業の全社ネットワーク刷新への参画・DC設計の例がある。課題整理から要件設計・PoC・構築支援まで。",
+      "fact_source_ids": [
+        "V2P016",
+        "V2P019"
+      ],
+      "decision_connection": "全社IT基盤の変更へ技術的に関与する。全社経営方針/事業モデル転換を担うとは別。",
+      "implementation_connection": "設計/検証/構築支援/導入後フォローが接続。",
+      "junior_connection": "28本選考CE公開。全社刷新は経験を積んだ後の仕事例として明記。",
+      "impact_evidence": "多数拠点への共通技術刷新の規模が明示される。完了成果/経済効果は例示のみ。",
+      "maintenance_balance": "新規設計と運用改善の両方。配属案件の割合は未確認。",
+      "verdict": "維持・全社インフラ変革として根拠補強",
+      "recommended_band": 2,
+      "reason": "社会や企業を動かすインフラを大きく変えるIT側の良候補。全社という語を過大評価せず、変革の対象が技術基盤であると理解する。",
+      "caveats": [
+        "Consulting Engineerという職名でもコンサル企業必須条件に戻した意味ではない。",
+        "AIは基盤/自動化の接点が中心でAI活用事業構想とは限らない。"
+      ],
+      "new_facts": []
+    },
+    {
+      "id": "P16",
+      "transformation_scope": "運用中の高度障害解決",
+      "transformation_fact": "公式新卒説明は主に運用フェーズのトラブルシューティングと明記。",
+      "fact_source_ids": [
+        "V2P018",
+        "V2P019"
+      ],
+      "decision_connection": "全社変革の方針を立案する直接根拠はない。",
+      "implementation_connection": "ログ分析・再現実験・海外開発連携で専門性を磨く。",
+      "junior_connection": "28TCE本選考公開。",
+      "impact_evidence": "事業継続への社会価値は大きいが今回の本人が求める変革との重心差あり。",
+      "maintenance_balance": "運用課題解決が主務。",
+      "verdict": "保留を再確認",
+      "recommended_band": "reserve",
+      "reason": "本人の追加説明に照らして主表へ上げない判断が正しかったと再確認。",
+      "caveats": [
+        "高度技術/社会的重要性が低いという評価ではない。"
+      ],
+      "new_facts": []
+    },
+    {
+      "id": "P17",
+      "transformation_scope": "自社グローバルECサービスの機能革新",
+      "transformation_fact": "新卒インターン求人は日本拠点のSDEが検索/決済等の機能を設計開発運用し、多数市場へ貢献すると説明。",
+      "fact_source_ids": [
+        "V2P024"
+      ],
+      "decision_connection": "担当機能の技術選択/企画への接点。企業全体の事業方針転換を担う証拠はない。",
+      "implementation_connection": "機能をend-to-endで開発、運用も含む。",
+      "junior_connection": "28/29卒2027夏8-12週インターン公開、正社員保証なし。",
+      "impact_evidence": "数百万人・複数市場という到達規模は大きいが求人上の説明。実測の本人効果ではない。",
+      "maintenance_balance": "機能開発と運用維持の双方。オンコール等も前回詳細で確認。",
+      "verdict": "降下",
+      "recommended_band": 3,
+      "reason": "前回は大規模な社会実装を高評価したが、今回の『全社方針に関わる変革』への距離が明確。技術実装候補として残し上位から下げる。",
+      "caveats": [
+        "利用者規模の大きさと変革の深さを同一尺度にしない。",
+        "AIを開発生産性に使うこととAIで企業全体を変えることを分ける。"
+      ],
+      "new_facts": []
+    },
+    {
+      "id": "P18",
+      "transformation_scope": "自社サービスの科学/モデル革新",
+      "transformation_fact": "28正社員求人はML/LLM・検索/推薦・ライブ実験と新モデル/アルゴリズムの研究開発を明記。",
+      "fact_source_ids": [
+        "V2P025"
+      ],
+      "decision_connection": "研究方向/実験判断に関与。全社経営戦略の策定を主務とはしない。",
+      "implementation_connection": "プロトタイプから本番コードへ接続が明確。",
+      "junior_connection": "28正社員求人公開。専攻・研究領域・英語の要件充足は未判定。",
+      "impact_evidence": "多数市場/数百万人の体験を変える規模。ただし個人担当の実測成果ではない。",
+      "maintenance_balance": "新規科学的改善が中心で保守中心ではない。",
+      "verdict": "保留継続・理由を修正強調",
+      "recommended_band": "reserve",
+      "reason": "保守でない点は合う一方、モデル研究を主目的にしない本人との方向差と全社構想への距離が残る。",
+      "caveats": [
+        "規模だけなら強いが本人が欲する変革の関わり方と独立に評価。"
+      ],
+      "new_facts": []
+    },
+    {
+      "id": "P19",
+      "transformation_scope": "顧客企業の戦略/事業計画に接続する技術起点の変革",
+      "transformation_fact": "新卒Business社員のOJT記事がITだけでなく戦略・事業計画の支援を明記。",
+      "fact_source_ids": [
+        "V2P005",
+        "V2P028"
+      ],
+      "decision_connection": "部門の支援領域が戦略/事業計画に届く。新人の自律的な戦略策定責任の証拠ではない。",
+      "implementation_connection": "技術経験を会議の具体化に生かす。本人が本番を実装する担当とは未確認。",
+      "junior_connection": "新卒入社の直接例あり、28採用受付/配属は未確認。",
+      "impact_evidence": "本人がOJT案件を通して事業変革への貢献可能性を語る。定量社会効果ではない。",
+      "maintenance_balance": "上流課題/計画支援寄り。",
+      "verdict": "新規追加案",
+      "recommended_band": 1,
+      "reason": "全社方針の変革へ関わりたい追加軸をもっとも直接に拾う新卒実例。",
+      "caveats": [
+        "CS&Oの仕事を新卒Business全員の担当としない。"
+      ],
+      "new_facts": []
+    },
+    {
+      "id": "P20",
+      "transformation_scope": "全社IT/AI戦略・推進組織/人材の再設計",
+      "transformation_fact": "国内CS&O社員が全社IT/クラウド/AI戦略とAICoE/CCoE支援を明記。",
+      "fact_source_ids": [
+        "V2P029"
+      ],
+      "decision_connection": "全社方針と組織責任の設計に直接接点がある。",
+      "implementation_connection": "上流計画中心。技術実装の経験は前職であり現職担当保証ではない。",
+      "junior_connection": "経験者記事のみ、28新卒直結未確認。",
+      "impact_evidence": "組織全体の競争力変革を目的とするが改革完了/測定成果は未確認。",
+      "maintenance_balance": "変革企画中心。",
+      "verdict": "全社変革の活動適合から第2群候補",
+      "recommended_band": 2,
+      "reason": "全社IT/AI戦略と組織・人材の再設計は今回の軸への適合が非常に明確。第1群との差は新卒未確認ではなく、本人の実装への関与と成果への実証が資料上限定される点。入口は独立した強い留保として表示する。",
+      "caveats": [
+        "P19と別職務・別実例。",
+        "記事の全社AI戦略を全社事業戦略全般へ拡張しない。"
+      ],
+      "new_facts": []
+    }
+  ],
+  "new_candidates": [
+    {
+      "company": "アマゾンウェブサービスジャパン",
+      "ranking": {
+        "company": "アマゾンウェブサービスジャパン",
+        "eligible": true,
+        "comparisons": [
+          {
+            "source_id": "RANK-ATTACHMENT",
+            "value": 70,
+            "reference": 65,
+            "label": "AmazonWebServices AWS",
+            "comparison": "above_or_equal"
+          }
+        ],
+        "disagreement": false,
+        "label": "同等以上を確認",
+        "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。 Amazon Japanの店舗系スコアは別主体として未転用。添付AWS表記を使用。"
+      },
+      "rank_label": "添付例 AWS 70",
+      "sectors": [
+        "テクノロジー・プラットフォーム"
+      ],
+      "id": "P19",
+      "unit": "Professional Services／Business",
+      "role": "Associate Professional Services Business（新卒社員の実例）",
+      "track": "AI/IT",
+      "activities": "IT課題に加えて企業戦略・事業計画の課題を支援するBusinessで、OJTから顧客の課題解決・変革案件に参加。",
+      "facts": [
+        {
+          "claim": "国内新卒社員の入社9カ月OJT記事があり、Businessは企業戦略・事業計画を支援すると説明。",
+          "source_id": "V2P028"
+        },
+        {
+          "claim": "ProServe新卒HPはProfessional Services Business社員を掲載するが28専用の現行受付は未確認。",
+          "source_id": "V2P005"
+        }
+      ],
+      "fit_ai": "高い可能性：技術を事業課題から使う構想側。ただし新卒AI専任担当は未確認。",
+      "fit_it": "高い：技術を理解した上流の課題設定に近い。",
+      "recommendation": "今回の追加軸ではML Engineerと並べて比較すべき新候補。何を作るべきかを企業の課題から考える職務と国内新卒実例を確認できる。",
+      "difference": "プラットフォーム企業の中で外部顧客へのコンサル活動を行う。コンサル企業を必須にしない今回の範囲に入るが、純粋な自社事業戦略職ではない。",
+      "limitations": [
+        "OJT社員であり初日から全社戦略を決める責任者ではない。",
+        "BusinessとCS&O Advisoryが同一配属コースであるとは確認していない。",
+        "実装チームとの協働頻度・本人の実装担当・28専用入口は未確認。"
+      ],
+      "japan_evidence": "AWS日本語の国内社員記事。新卒/経験者の実例を分離。",
+      "entry": {
+        "status": "国内新卒実例あり・28専用受付未確認",
+        "detail": "新卒HPと入社9カ月OJT社員記事を確認。28採用の専用求人/現行受付・配属は未確認。",
+        "url": "https://aws.amazon.com/jp/careers/newgraduate/Proserve/"
+      },
+      "tech": {
+        "quantity": 3,
+        "quality": 2,
+        "japanese": "あり",
+        "detail": "戦略/組織/人材と技術活用の具体的職務。実装の個人担当は限定して読む。"
+      },
+      "sources": [
+        {
+          "id": "V2P005",
+          "url": "https://aws.amazon.com/jp/careers/newgraduate/Proserve/",
+          "title": "AWS ProServe新卒ページ",
+          "published": null,
+          "accessed": "2026-12-01",
+          "type": "official",
+          "read_status": "full_text",
+          "summary": "ML Engineer、Professional Services Business等の社員へのリンクを掲載。インターン説明会は未定。28専用募集・受付・配属は掲載を確認できない。",
+          "access_note": "web抽出はナビ中心。curl取得HTMLをstdlib HTMLParserで本文確認。"
+        },
+        {
+          "id": "V2P007",
+          "url": "https://aws.amazon.com/jp/blogs/news/ai-bpr/",
+          "title": "AWS AI駆動の業務変革手法",
+          "published": "2026-04-21",
+          "accessed": "2026-12-01",
+          "type": "official",
+          "read_status": "partial",
+          "summary": "DevRel発AI-BPRは業務の強み・顧客価値から役割を組み替え、経営層参加事例も公表。全社KPI/部署調整が必要な規模へのProServe専用メニューは構築予定。全社改革完了の実績とはしない。"
+        },
+        {
+          "id": "V2P028",
+          "url": "https://aws.amazon.com/jp/careers/teams/professionalservices/employee10/",
+          "title": "AWS Associate Professional Services Business新卒社員",
+          "published": null,
+          "accessed": "2026-12-01",
+          "type": "official",
+          "read_status": "full_text",
+          "summary": "入社9カ月OJT中の新卒社員。BusinessはITだけでなく企業戦略・事業計画の課題支援を行い、本人もOJTで顧客案件に関与。初日から戦略決定の責任者とはしない。"
+        }
+      ],
+      "suggested_tier": 1,
+      "checked": "2026-12-01"
+    },
+    {
+      "company": "アマゾンウェブサービスジャパン",
+      "ranking": {
+        "company": "アマゾンウェブサービスジャパン",
+        "eligible": true,
+        "comparisons": [
+          {
+            "source_id": "RANK-ATTACHMENT",
+            "value": 70,
+            "reference": 65,
+            "label": "AmazonWebServices AWS",
+            "comparison": "above_or_equal"
+          }
+        ],
+        "disagreement": false,
+        "label": "同等以上を確認",
+        "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。 Amazon Japanの店舗系スコアは別主体として未転用。添付AWS表記を使用。"
+      },
+      "rank_label": "添付例 AWS 70",
+      "sectors": [
+        "テクノロジー・プラットフォーム"
+      ],
+      "id": "P20",
+      "unit": "Professional Services／CS&O Advisory Team",
+      "role": "Cloud Strategy & Operations Advisory（経験者の職務例）",
+      "track": "AI/IT",
+      "activities": "全社IT・クラウド・AI戦略とロードマップ、AICoE/CCoE、役割責任、人材育成など組織横断の変革を構想する。",
+      "facts": [
+        {
+          "claim": "国内社員はAI戦略・全社IT戦略ロードマップと推進組織の役割責任・人材育成支援を担当。",
+          "source_id": "V2P029"
+        },
+        {
+          "claim": "同人物は事業会社R&Dで技術検証/開発/リリースを経験後に入社した経験者。",
+          "source_id": "V2P029"
+        }
+      ],
+      "fit_ai": "高い：AI戦略と組織変革を接続。ただし本人のモデル/本番開発が主務とは書かれていない。",
+      "fit_it": "高い：全社IT/クラウド戦略と内製組織づくり。",
+      "recommendation": "全社IT/AI戦略と組織・人材の再設計の明確さから有力な第2群候補。個人の実装担当・実際の全社成果が資料上限定される点を第1群との差とし、新卒経路未確認は別に強く表示する。",
+      "difference": "クラウド企業内の戦略/組織アドバイザリー。幅広い事業ポートフォリオ戦略ではなくテクノロジー起点の全社変革。",
+      "limitations": [
+        "経験者インタビューであり28新卒専用要項ではない。",
+        "P19新卒Business実例を当該CS&Oへの配属保証に合成しない。",
+        "戦略構想は明確だが本人の実装担当・全社変革完了成果は未確認。"
+      ],
+      "japan_evidence": "AWS日本語の国内社員記事。新卒/経験者の実例を分離。",
+      "entry": {
+        "status": "国内経験者職務例・28新卒直結未確認",
+        "detail": "CS&Oの国内社員職務は確認。新卒Businessとの制度的接続や28専用要項は未確認。",
+        "url": "https://aws.amazon.com/jp/careers/teams/professionalservices/employee7/"
+      },
+      "tech": {
+        "quantity": 3,
+        "quality": 2,
+        "japanese": "あり",
+        "detail": "戦略/組織/人材と技術活用の具体的職務。実装の個人担当は限定して読む。"
+      },
+      "sources": [
+        {
+          "id": "V2P005",
+          "url": "https://aws.amazon.com/jp/careers/newgraduate/Proserve/",
+          "title": "AWS ProServe新卒ページ",
+          "published": null,
+          "accessed": "2026-12-01",
+          "type": "official",
+          "read_status": "full_text",
+          "summary": "ML Engineer、Professional Services Business等の社員へのリンクを掲載。インターン説明会は未定。28専用募集・受付・配属は掲載を確認できない。",
+          "access_note": "web抽出はナビ中心。curl取得HTMLをstdlib HTMLParserで本文確認。"
+        },
+        {
+          "id": "V2P010",
+          "url": "https://aws.amazon.com/jp/careers/teams/professionalservices/employee5/",
+          "title": "AWS ProServe Cloud Architect社員記事",
+          "published": null,
+          "accessed": "2026-12-01",
+          "type": "official",
+          "read_status": "partial",
+          "summary": "プリセールスとコンサルタントを兼務し、顧客課題を捉えて生成AI・大規模移行・モダナイズの案件を立ち上げ遂行。12年ほどのエンジニア経験等を持つ人物例。"
+        },
+        {
+          "id": "V2P029",
+          "url": "https://aws.amazon.com/jp/careers/teams/professionalservices/employee7/",
+          "title": "AWS Cloud Strategy & Operations Advisory社員",
+          "published": null,
+          "accessed": "2026-12-01",
+          "type": "official",
+          "read_status": "partial",
+          "summary": "組織横断で全社IT/クラウド/AI戦略・ロードマップ、CCoE/AICoE組成、役割責任、人材育成を支援。本人は主に戦略計画、前職R&Dの経験者。"
+        }
+      ],
+      "suggested_tier": 2,
+      "checked": "2026-12-01"
+    }
+  ],
+  "summary": {
+    "strongest": [
+      "P04",
+      "P01",
+      "P19",
+      "P08",
+      "P03"
+    ],
+    "raises": [
+      "P02",
+      "P08"
+    ],
+    "lowers": [
+      "P17"
+    ],
+    "reserves_reaffirmed": [
+      "P05",
+      "P09",
+      "P11",
+      "P16",
+      "P18"
+    ],
+    "important_distinctions": [
+      "全社利用/共通基盤と全社の事業方針変革は別。",
+      "ユーザーはコンサル企業必須を外した。AWS内コンサル職を一律排除する指示ではない。",
+      "プロダクト/顧客規模の大きさと自分が変革を方向付ける権限は別。",
+      "P20の戦略職務・P19の新卒実例・P04の実装を合成して万能な新卒職を作らない。",
+      "変革には運用定着も必要だが、定常障害対応のみの職務は優先を落とす。",
+      "日本新卒入口・経験年数は別軸の留保。唯一の一括除外条件は偏差値であり、経験者専用だけで自動保留しない。"
+    ],
+    "third_band_eligible_regardless_of_entry": [
+      "P07",
+      "P10",
+      "P12"
+    ]
+  }
+}

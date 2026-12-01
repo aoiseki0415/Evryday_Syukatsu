@@ -29,252 +29,436 @@
     "I01": {
       "id": "428161f2-8097-81c9-8968-f8c2cdc3b643",
       "url": "https://app.notion.com/p/428161f2809781c98968f8c2cdc3b643?pvs=204",
-      "title": "A01｜ソニーグループ｜DX・データサイエンティスト＆AIエンジニア"
+      "title": "A04｜ソニーグループ｜DX・データサイエンティスト＆AIエンジニア",
+      "current_tier": 1,
+      "status": "recommended"
     },
     "I05": {
       "id": "428161f2-8097-81e9-9c27-e2fc88961963",
       "url": "https://app.notion.com/p/428161f2809781e99c27e2fc88961963?pvs=204",
-      "title": "A02｜サントリーホールディングス｜D&T・先端技術リサーチ／エンジニアリング"
+      "title": "C10｜サントリーホールディングス｜D&T・先端技術リサーチ／エンジニアリング",
+      "current_tier": 3,
+      "status": "recommended"
     },
     "I03": {
       "id": "428161f2-8097-8143-8024-fd5a3f79c365",
       "url": "https://app.notion.com/p/428161f2809781438024fd5a3f79c365?pvs=204",
-      "title": "A03｜サントリーホールディングス｜D&T・データサイエンス／AIエンジニアリング"
+      "title": "A15｜サントリーホールディングス｜D&T・データサイエンス／AIエンジニアリング",
+      "current_tier": 1,
+      "status": "recommended"
     },
     "I07": {
       "id": "428161f2-8097-810b-ac56-edeba114e515",
       "url": "https://app.notion.com/p/428161f28097810bac56edeba114e515?pvs=204",
-      "title": "A04｜トヨタ自動車｜情報システム・生成AI業務変革／アプリ開発"
+      "title": "A05｜トヨタ自動車｜社内DX・業務プロセス変革／生成AI",
+      "current_tier": 1,
+      "status": "recommended"
     },
     "F03": {
       "id": "428161f2-8097-81d4-a722-ce415b45d56d",
       "url": "https://app.notion.com/p/428161f2809781d4a722ce415b45d56d?pvs=204",
-      "title": "A05｜三菱UFJ銀行｜AI推進・AI-bowの企画開発"
+      "title": "A18｜三菱UFJ銀行｜AI推進・AI-bowの企画開発",
+      "current_tier": 1,
+      "status": "recommended"
     },
     "F04": {
       "id": "428161f2-8097-812e-9be5-cf3e7f655a55",
       "url": "https://app.notion.com/p/428161f28097812e9be5cf3e7f655a55?pvs=204",
-      "title": "A06｜三菱UFJ銀行｜社内コンサル＆デリバリー・業務改革"
+      "title": "A07｜三菱UFJ銀行｜社内コンサル＆デリバリー・業務改革",
+      "current_tier": 1,
+      "status": "recommended"
     },
     "F01": {
       "id": "428161f2-8097-813d-95c8-d733515989e4",
       "url": "https://app.notion.com/p/428161f28097813d95c8d733515989e4?pvs=204",
-      "title": "A07｜三井住友銀行｜データサイエンス・AI企画／システム化"
+      "title": "A06｜三井住友銀行｜データサイエンス・AI企画／システム化",
+      "current_tier": 1,
+      "status": "recommended"
     },
     "F07": {
       "id": "428161f2-8097-8125-ae3c-eefd3515b7ce",
       "url": "https://app.notion.com/p/428161f280978125ae3ceefd3515b7ce?pvs=204",
-      "title": "A08｜丸紅｜デジタル・イノベーション・AI開発"
+      "title": "A02｜丸紅｜VCO・AI／データで事業価値向上",
+      "current_tier": 1,
+      "status": "recommended"
     },
     "F06": {
       "id": "428161f2-8097-8133-8da7-c827ed71ede2",
       "url": "https://app.notion.com/p/428161f2809781338da7c827ed71ede2?pvs=204",
-      "title": "A09｜三井物産｜デジタル総合戦略・DX R&D／事業実装"
+      "title": "A03｜三井物産｜デジタル総合戦略・DX R&D／事業実装",
+      "current_tier": 1,
+      "status": "recommended"
     },
     "R01": {
       "id": "428161f2-8097-81d0-a739-db976c67cff7",
       "url": "https://app.notion.com/p/428161f2809781d0a739db976c67cff7?pvs=204",
-      "title": "A10｜Preferred Networks｜産業AI・ソリューションエンジニアリング"
+      "title": "C02｜Preferred Networks｜産業AI・ソリューションエンジニアリング",
+      "current_tier": 3,
+      "status": "recommended"
     },
     "R03": {
       "id": "428161f2-8097-8111-ab55-da30fde84936",
       "url": "https://app.notion.com/p/428161f280978111ab55da30fde84936?pvs=204",
-      "title": "A11｜リクルート｜データ推進・機械学習エンジニア"
+      "title": "C01｜リクルート｜データ推進・機械学習エンジニア",
+      "current_tier": 3,
+      "status": "recommended"
     },
     "R06": {
       "id": "428161f2-8097-81c6-9122-c8e4de8d53ab",
       "url": "https://app.notion.com/p/428161f2809781c69122c8e4de8d53ab?pvs=204",
-      "title": "A12｜LINEヤフー｜AIサービス・ML／バックエンド"
+      "title": "A17｜LINEヤフー｜AIサービス・ML／バックエンド",
+      "current_tier": 1,
+      "status": "recommended"
     },
     "P01": {
       "id": "428161f2-8097-8121-a79c-f78fa5c512cb",
       "url": "https://app.notion.com/p/428161f280978121a79cf78fa5c512cb?pvs=204",
-      "title": "A13｜日本マイクロソフト｜Cloud Solution Architect"
+      "title": "A13｜日本マイクロソフト｜Cloud Solution Architect",
+      "current_tier": 1,
+      "status": "recommended"
     },
     "P04": {
       "id": "428161f2-8097-81b0-9a4b-f60f14c8f641",
       "url": "https://app.notion.com/p/428161f2809781b09a4bf60f14c8f641?pvs=204",
-      "title": "A14｜アマゾンウェブサービスジャパン｜ProServe・ML Engineer"
+      "title": "A12｜アマゾンウェブサービスジャパン｜ProServe・ML Engineer",
+      "current_tier": 1,
+      "status": "recommended"
     },
     "P03": {
       "id": "428161f2-8097-81ce-aa01-e9db056780d1",
       "url": "https://app.notion.com/p/428161f2809781ceaa01e9db056780d1?pvs=204",
-      "title": "A15｜アマゾンウェブサービスジャパン｜Solutions Architect"
+      "title": "B10｜アマゾンウェブサービスジャパン｜Solutions Architect",
+      "current_tier": 2,
+      "status": "recommended"
     },
     "I02": {
       "id": "428161f2-8097-8171-8da8-d440182916f6",
       "url": "https://app.notion.com/p/428161f2809781718da8d440182916f6?pvs=204",
-      "title": "A16｜ソニーグループ｜DX・DevSecOpsエンジニア"
+      "title": "C15｜ソニーグループ｜DX・DevSecOpsエンジニア",
+      "current_tier": 3,
+      "status": "recommended"
     },
     "I04": {
       "id": "428161f2-8097-81c2-92c1-ecf97117cbe7",
       "url": "https://app.notion.com/p/428161f2809781c292c1ecf97117cbe7?pvs=204",
-      "title": "A17｜サントリーホールディングス｜D&T・ITエンジニアリング"
+      "title": "B13｜サントリーホールディングス｜D&T・ITエンジニアリング",
+      "current_tier": 2,
+      "status": "recommended"
     },
     "I09": {
       "id": "428161f2-8097-814a-b499-ee8f522d27c1",
       "url": "https://app.notion.com/p/428161f28097814ab499ee8f522d27c1?pvs=204",
-      "title": "A18｜東京ガス｜DX・ソフトウェアエンジニアリング"
+      "title": "A14｜東京ガス｜DX CoE・全社横断の内製開発",
+      "current_tier": 1,
+      "status": "recommended"
     },
     "I17": {
       "id": "428161f2-8097-8101-aa2a-ddc69c28323d",
       "url": "https://app.notion.com/p/428161f280978101aa2addc69c28323d?pvs=204",
-      "title": "A19｜任天堂｜コーポレートシステム開発"
+      "title": "主表外｜任天堂｜コーポレートシステム開発",
+      "current_tier": null,
+      "status": "reserve"
     },
     "P17": {
       "id": "428161f2-8097-8106-861d-c8b689ac53d8",
       "url": "https://app.notion.com/p/428161f280978106861dc8b689ac53d8?pvs=204",
-      "title": "A20｜アマゾンジャパン｜自社EC・Software Development Engineer"
+      "title": "C14｜アマゾンジャパン｜自社EC・Software Development Engineer",
+      "current_tier": 3,
+      "status": "recommended"
     },
     "P08": {
       "id": "428161f2-8097-81a1-86e4-f3ec7fdc8f93",
       "url": "https://app.notion.com/p/428161f2809781a186e4f3ec7fdc8f93?pvs=204",
-      "title": "B01｜セールスフォース・ジャパン｜Solution Engineer【技術営業】"
+      "title": "B09｜セールスフォース・ジャパン｜Solution Engineer【技術営業】",
+      "current_tier": 2,
+      "status": "recommended"
     },
     "P15": {
       "id": "428161f2-8097-818c-b428-d3848bdbc632",
       "url": "https://app.notion.com/p/428161f28097818cb428d3848bdbc632?pvs=204",
-      "title": "B02｜シスコシステムズ｜Consulting Engineer"
+      "title": "C07｜シスコシステムズ｜Consulting Engineer",
+      "current_tier": 3,
+      "status": "recommended"
     },
     "I08": {
       "id": "428161f2-8097-81ef-a5a8-f9be13cd8390",
       "url": "https://app.notion.com/p/428161f2809781efa5a8f9be13cd8390?pvs=204",
-      "title": "B03｜トヨタ自動車｜情報システム・クラウド基盤"
+      "title": "C04｜トヨタ自動車｜情報システム・クラウド基盤",
+      "current_tier": 3,
+      "status": "recommended"
     },
     "I10": {
       "id": "428161f2-8097-813d-ade8-e540b8bf6e01",
       "url": "https://app.notion.com/p/428161f28097813dade8e540b8bf6e01?pvs=204",
-      "title": "B04｜東京ガス｜DX・データサイエンス"
+      "title": "C03｜東京ガス｜DX・データサイエンス",
+      "current_tier": 3,
+      "status": "recommended"
     },
     "I11": {
       "id": "428161f2-8097-81db-96af-e56c43b6ff65",
       "url": "https://app.notion.com/p/428161f2809781db96afe56c43b6ff65?pvs=204",
-      "title": "B05｜富士フイルム｜医療IT・ソフトウエア／AI開発基盤"
+      "title": "C05｜富士フイルム｜医療IT・ソフトウエア／AI開発基盤",
+      "current_tier": 3,
+      "status": "recommended"
     },
     "I14": {
       "id": "428161f2-8097-81cc-aebc-de9b8d915c4a",
       "url": "https://app.notion.com/p/428161f2809781ccaebcde9b8d915c4a?pvs=204",
-      "title": "B06｜ディスコ｜社内IT・Webアプリ開発"
+      "title": "主表外｜ディスコ｜社内IT・Webアプリ開発",
+      "current_tier": null,
+      "status": "reserve"
     },
     "I13": {
       "id": "428161f2-8097-81fe-843c-db2fe26d6a2c",
       "url": "https://app.notion.com/p/428161f2809781fe843cdb2fe26d6a2c?pvs=204",
-      "title": "B07｜味の素｜情報システム・基幹／基盤の企画設計"
+      "title": "主表外｜味の素｜情報システム・基幹／基盤の企画設計",
+      "current_tier": null,
+      "status": "reserve"
     },
     "F02": {
       "id": "428161f2-8097-81ef-ba1f-c5b6eec12c70",
       "url": "https://app.notion.com/p/428161f2809781efba1fc5b6eec12c70?pvs=204",
-      "title": "B08｜三井住友銀行｜IT・デジタル・金融IT戦略"
+      "title": "A16｜三井住友銀行｜IT・デジタル・金融IT戦略",
+      "current_tier": 1,
+      "status": "recommended"
     },
     "F05": {
       "id": "428161f2-8097-813d-8a63-d665b4d73c0c",
       "url": "https://app.notion.com/p/428161f28097813d8a63d665b4d73c0c?pvs=204",
-      "title": "B09｜三菱UFJ銀行｜システム・デジタル・設計開発／PM"
+      "title": "B14｜三菱UFJ銀行｜システム・デジタル・設計開発／PM",
+      "current_tier": 2,
+      "status": "recommended"
     },
     "F08": {
       "id": "428161f2-8097-8104-b2e5-e21b08525076",
       "url": "https://app.notion.com/p/428161f280978104b2e5e21b08525076?pvs=204",
-      "title": "B10｜伊藤忠商事｜IT・デジタル戦略・生成AIラボ"
+      "title": "A10｜伊藤忠商事｜IT・デジタル戦略・生成AIラボ",
+      "current_tier": 1,
+      "status": "recommended"
     },
     "F10": {
       "id": "428161f2-8097-8150-906a-f82cea4abf70",
       "url": "https://app.notion.com/p/428161f280978150906af82cea4abf70?pvs=204",
-      "title": "B11｜三菱商事｜AI・IT戦略・自社AI基盤"
+      "title": "B15｜三菱商事｜AI・IT戦略・自社AI基盤",
+      "current_tier": 2,
+      "status": "recommended"
     },
     "F11": {
       "id": "428161f2-8097-8176-bf05-d604ad80dadf",
       "url": "https://app.notion.com/p/428161f280978176bf05d604ad80dadf?pvs=204",
-      "title": "B12｜東京海上日動火災保険｜SPEC・IT戦略"
+      "title": "A20｜東京海上日動火災保険｜SPEC・IT戦略",
+      "current_tier": 1,
+      "status": "recommended"
     },
     "F20": {
       "id": "428161f2-8097-81bd-8e10-cfab67165768",
       "url": "https://app.notion.com/p/428161f2809781bd8e10cfab67165768?pvs=204",
-      "title": "B13｜Goldman Sachs｜Engineering・ソフトウェア開発"
+      "title": "主表外｜Goldman Sachs｜Engineering・ソフトウェア開発",
+      "current_tier": null,
+      "status": "reserve"
     },
     "F21": {
       "id": "428161f2-8097-8191-bd3c-fd1a80c11b4a",
       "url": "https://app.notion.com/p/428161f280978191bd3cfd1a80c11b4a?pvs=204",
-      "title": "B14｜Morgan Stanley｜Technology・アプリ開発運用"
+      "title": "主表外｜Morgan Stanley｜Technology・アプリ開発運用",
+      "current_tier": null,
+      "status": "reserve"
     },
     "R02": {
       "id": "428161f2-8097-811a-b63c-eb4cc2a0ec42",
       "url": "https://app.notion.com/p/428161f28097811ab63ceb4cc2a0ec42?pvs=204",
-      "title": "B15｜Preferred Networks｜教育・AIプロダクト開発"
+      "title": "C13｜Preferred Networks｜教育・AIプロダクト開発",
+      "current_tier": 3,
+      "status": "recommended"
     },
     "P02": {
       "id": "428161f2-8097-810a-ac86-d098f083bb91",
       "url": "https://app.notion.com/p/428161f28097810aac86d098f083bb91?pvs=204",
-      "title": "C01｜日本マイクロソフト｜Solution Engineer【技術営業】"
+      "title": "C06｜日本マイクロソフト｜Solution Engineer【技術営業】",
+      "current_tier": 3,
+      "status": "recommended"
     },
     "P06": {
       "id": "428161f2-8097-81de-837f-d87e9e1a0b8e",
       "url": "https://app.notion.com/p/428161f2809781de837fd87e9e1a0b8e?pvs=204",
-      "title": "C02｜Google｜AI Customer Engineer【経験者】"
+      "title": "C08｜Google｜AI Customer Engineer【経験者】",
+      "current_tier": 3,
+      "status": "recommended"
     },
     "P13": {
       "id": "428161f2-8097-81e2-8572-f3032dd6e0df",
       "url": "https://app.notion.com/p/428161f2809781e28572f3032dd6e0df?pvs=204",
-      "title": "C03｜日本オラクル｜Solution Engineer【技術営業】"
+      "title": "主表外｜日本オラクル｜Solution Engineer【技術営業】",
+      "current_tier": null,
+      "status": "reserve"
     },
     "P14": {
       "id": "428161f2-8097-8101-b5d1-d2b0a07de5e8",
       "url": "https://app.notion.com/p/428161f280978101b5d1d2b0a07de5e8?pvs=204",
-      "title": "C04｜シスコシステムズ｜Associate Solutions Engineer"
+      "title": "主表外｜シスコシステムズ｜Associate Solutions Engineer",
+      "current_tier": null,
+      "status": "reserve"
     },
     "I06": {
       "id": "428161f2-8097-815c-8d39-d624513700df",
       "url": "https://app.notion.com/p/428161f28097815c8d39d624513700df?pvs=204",
-      "title": "C05｜サントリーホールディングス｜D&T・DX戦略企画"
+      "title": "A01｜サントリーホールディングス｜D&T・DX戦略企画",
+      "current_tier": 1,
+      "status": "recommended"
     },
     "I12": {
       "id": "428161f2-8097-814e-8a08-c9cab010f133",
       "url": "https://app.notion.com/p/428161f28097814e8a08c9cab010f133?pvs=204",
-      "title": "C06｜富士フイルム｜IT戦略・アプリ／データアーキテクチャ"
+      "title": "B11｜富士フイルム｜IT戦略・アプリ／データアーキテクチャ",
+      "current_tier": 2,
+      "status": "recommended"
     },
     "I16": {
       "id": "428161f2-8097-813a-9a82-dce77665592d",
       "url": "https://app.notion.com/p/428161f28097813a9a82dce77665592d?pvs=204",
-      "title": "C07｜INPEX｜DX・AIエンジニア【経験者の職務例】"
+      "title": "B12｜INPEX｜DX・AIエンジニア【経験者の職務例】",
+      "current_tier": 2,
+      "status": "recommended"
     },
     "I18": {
       "id": "428161f2-8097-8125-a96e-da7cf74f2684",
       "url": "https://app.notion.com/p/428161f280978125a96eda7cf74f2684?pvs=204",
-      "title": "C08｜任天堂｜データ分析基盤開発"
+      "title": "主表外｜任天堂｜データ分析基盤開発",
+      "current_tier": null,
+      "status": "reserve"
     },
     "I19": {
       "id": "428161f2-8097-81bf-9e8b-cc942d52433e",
       "url": "https://app.notion.com/p/428161f2809781bf9e8bcc942d52433e?pvs=204",
-      "title": "C09｜P&Gジャパン｜IT・プロダクトマネージャー"
+      "title": "A08｜P&Gジャパン｜IT・プロダクトマネージャー",
+      "current_tier": 1,
+      "status": "recommended"
     },
     "I21": {
       "id": "428161f2-8097-8100-bf4c-d25f158262a3",
       "url": "https://app.notion.com/p/428161f280978100bf4cd25f158262a3?pvs=204",
-      "title": "C10｜武田薬品｜DD&T・日本のAI／デジタル実装【部門活動】"
+      "title": "A19｜武田薬品｜DD&T・日本のAI／デジタル実装【部門活動】",
+      "current_tier": 1,
+      "status": "recommended"
     },
     "F09": {
       "id": "428161f2-8097-81c3-98d0-d587112fff1c",
       "url": "https://app.notion.com/p/428161f2809781c398d0d587112fff1c?pvs=204",
-      "title": "C11｜住友商事｜デジタル・AI・事業実装の推進"
+      "title": "B02｜住友商事｜デジタル・AI・事業実装の推進",
+      "current_tier": 2,
+      "status": "recommended"
     },
     "F13": {
       "id": "428161f2-8097-81e8-ae21-d30c7009f0ee",
       "url": "https://app.notion.com/p/428161f2809781e8ae21d30c7009f0ee?pvs=204",
-      "title": "C12｜日本取引所グループ（JPX）｜DSコース・取引所システム開発運用"
+      "title": "主表外｜日本取引所グループ（JPX）｜DSコース・取引所システム開発運用",
+      "current_tier": null,
+      "status": "reserve"
     },
     "R04": {
       "id": "428161f2-8097-815a-b0ee-c0f2ce0d6e0b",
       "url": "https://app.notion.com/p/428161f28097815ab0eec0f2ce0d6e0b?pvs=204",
-      "title": "C13｜リクルート｜データ推進・データエンジニア"
+      "title": "主表外｜リクルート｜データ推進・データエンジニア",
+      "current_tier": null,
+      "status": "reserve"
     },
     "R05": {
       "id": "428161f2-8097-8150-9898-cb1354896264",
       "url": "https://app.notion.com/p/428161f2809781509898cb1354896264?pvs=204",
-      "title": "C14｜リクルート｜自社アプリ・ネイティブアプリエンジニア"
+      "title": "主表外｜リクルート｜自社アプリ・ネイティブアプリエンジニア",
+      "current_tier": null,
+      "status": "reserve"
     },
     "R07": {
       "id": "428161f2-8097-8194-bd1d-ee16c1a441b0",
       "url": "https://app.notion.com/p/428161f280978194bd1dee16c1a441b0?pvs=204",
-      "title": "C15｜LINEヤフー｜Infra Engineering・System／Network"
+      "title": "主表外｜LINEヤフー｜Infra Engineering・System／Network",
+      "current_tier": null,
+      "status": "reserve"
+    },
+    "F24": {
+      "id": "429161f2-8097-81a4-89d1-d94d0ba381c8",
+      "url": "https://app.notion.com/p/429161f2809781a489d1d94d0ba381c8?pvs=204",
+      "title": "A09｜三井物産｜ICT・AI戦略推進ユニット",
+      "current_tier": 1,
+      "status": "recommended"
+    },
+    "P19": {
+      "id": "429161f2-8097-81ec-a9f9-f12249193c91",
+      "url": "https://app.notion.com/p/429161f2809781eca9f9f12249193c91?pvs=204",
+      "title": "A11｜アマゾンウェブサービスジャパン｜ProServe Business【新卒社員例】",
+      "current_tier": 1,
+      "status": "recommended"
+    },
+    "F25": {
+      "id": "429161f2-8097-81d6-81b5-c79461a7c2b4",
+      "url": "https://app.notion.com/p/429161f2809781d681b5c79461a7c2b4?pvs=204",
+      "title": "B01｜三菱商事｜AIソリューションTF・事業変革",
+      "current_tier": 2,
+      "status": "recommended"
+    },
+    "I23": {
+      "id": "429161f2-8097-812d-b208-c99fc2d3d9ee",
+      "url": "https://app.notion.com/p/429161f28097812db208c99fc2d3d9ee?pvs=204",
+      "title": "B03｜富士フイルム｜ICT戦略G・ヘルスケア新事業",
+      "current_tier": 2,
+      "status": "recommended"
+    },
+    "I22": {
+      "id": "429161f2-8097-81c3-90bf-dffca9d766ef",
+      "url": "https://app.notion.com/p/429161f2809781c390bfdffca9d766ef?pvs=204",
+      "title": "B04｜味の素｜DX・経営高度化／事業変革",
+      "current_tier": 2,
+      "status": "recommended"
+    },
+    "R10": {
+      "id": "429161f2-8097-8167-a9e8-fd330dfd5eab",
+      "url": "https://app.notion.com/p/429161f280978167a9e8fd330dfd5eab?pvs=204",
+      "title": "B05｜ファーストリテイリング｜DTS・業務／システム変革",
+      "current_tier": 2,
+      "status": "recommended"
+    },
+    "R09": {
+      "id": "429161f2-8097-8144-8699-e7eafef243a2",
+      "url": "https://app.notion.com/p/429161f2809781448699e7eafef243a2?pvs=204",
+      "title": "B06｜リクルート｜DS・事業施策の企画／実装",
+      "current_tier": 2,
+      "status": "recommended"
+    },
+    "R08": {
+      "id": "429161f2-8097-81fb-b248-f96c26a19e9a",
+      "url": "https://app.notion.com/p/429161f2809781fbb248f96c26a19e9a?pvs=204",
+      "title": "B07｜LINEヤフー｜全社AI戦略・業務再設計【部門活動】",
+      "current_tier": 2,
+      "status": "recommended"
+    },
+    "P20": {
+      "id": "429161f2-8097-8189-9165-ec9e0da41d33",
+      "url": "https://app.notion.com/p/429161f2809781899165ec9e0da41d33?pvs=204",
+      "title": "B08｜アマゾンウェブサービスジャパン｜CS&O Advisory【経験者例】",
+      "current_tier": 2,
+      "status": "recommended"
+    },
+    "P07": {
+      "id": "429161f2-8097-813b-9b07-dd86469df83d",
+      "url": "https://app.notion.com/p/429161f28097813b9b07dd86469df83d?pvs=204",
+      "title": "C09｜Google｜Forward Deployed Engineer【経験者】",
+      "current_tier": 3,
+      "status": "recommended"
+    },
+    "F14": {
+      "id": "429161f2-8097-81d9-9df1-cff57da9ff2d",
+      "url": "https://app.notion.com/p/429161f2809781d99df1cff57da9ff2d?pvs=204",
+      "title": "C11｜日本取引所グループ（JPX）｜DS・J-LAKE／データ新事業",
+      "current_tier": 3,
+      "status": "recommended"
+    },
+    "F15": {
+      "id": "429161f2-8097-816b-9959-f91582d49eb0",
+      "url": "https://app.notion.com/p/429161f28097816b9959f91582d49eb0?pvs=204",
+      "title": "C12｜三井不動産｜DX・AI構想と部門横断改革",
+      "current_tier": 3,
+      "status": "recommended"
     }
   }
 }

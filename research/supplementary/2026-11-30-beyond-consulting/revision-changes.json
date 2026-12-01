@@ -1,0 +1,802 @@
+[
+  {
+    "id": "I01",
+    "company": "ソニーグループ",
+    "activity": "DX・データサイエンティスト＆AIエンジニア",
+    "previous_tier": 1,
+    "current_tier": 1,
+    "classification": "維持",
+    "assessment_verdict": "維持",
+    "reason": "前回推薦は今回の追加軸でも妥当。技術と複数事業の意思決定に接続できる点を強調。"
+  },
+  {
+    "id": "I05",
+    "company": "サントリーホールディングス",
+    "activity": "D&T・先端技術リサーチ／エンジニアリング",
+    "previous_tier": 1,
+    "current_tier": 3,
+    "classification": "下降",
+    "assessment_verdict": "降下",
+    "reason": "変化を起こす活動には合う。一方、全社戦略との近さを重くするとDX戦略企画を上に置くのが自然。"
+  },
+  {
+    "id": "I03",
+    "company": "サントリーホールディングス",
+    "activity": "D&T・データサイエンス／AIエンジニアリング",
+    "previous_tier": 1,
+    "current_tier": 1,
+    "classification": "維持",
+    "assessment_verdict": "維持",
+    "reason": "AIで何を変えるかを事業と考える環境が追加軸に合う。前回の上位推薦を補強。"
+  },
+  {
+    "id": "I07",
+    "company": "トヨタ自動車",
+    "activity": "社内DX・業務プロセス変革／生成AI",
+    "previous_tier": 1,
+    "current_tier": 1,
+    "classification": "維持",
+    "assessment_verdict": "維持",
+    "reason": "前回推薦は正しく、社内ITにも変革専任的活動がある根拠を強調。"
+  },
+  {
+    "id": "F03",
+    "company": "三菱UFJ銀行",
+    "activity": "AI推進・AI-bowの企画開発",
+    "previous_tier": 1,
+    "current_tier": 1,
+    "classification": "維持",
+    "assessment_verdict": "維持",
+    "reason": "全社共通の働き方を作る当事者であり前回推薦は妥当。ただし今回、全社戦略直結候補より最上位内で相対優先は抑える。"
+  },
+  {
+    "id": "F04",
+    "company": "三菱UFJ銀行",
+    "activity": "社内コンサル＆デリバリー・業務改革",
+    "previous_tier": 1,
+    "current_tier": 1,
+    "classification": "維持",
+    "assessment_verdict": "維持",
+    "reason": "変革を企画して形にする仕事という点は再確認。全社の大方針より各部業務改革寄りという差を強調。"
+  },
+  {
+    "id": "F01",
+    "company": "三井住友銀行",
+    "activity": "データサイエンス・AI企画／システム化",
+    "previous_tier": 1,
+    "current_tier": 1,
+    "classification": "維持",
+    "assessment_verdict": "維持",
+    "reason": "AIを使い技術と事業判断をつなぐ点を再確認。全社方向へ広がる環境として上位維持。"
+  },
+  {
+    "id": "F07",
+    "company": "丸紅",
+    "activity": "VCO・AI／データで事業価値向上",
+    "previous_tier": 1,
+    "current_tier": 1,
+    "classification": "維持",
+    "assessment_verdict": "維持・組織名と入口訂正",
+    "reason": "戦略・業務・人材・技術を束ねる事業側の変革拠点として、追加軸との適合は前回より強い。"
+  },
+  {
+    "id": "F06",
+    "company": "三井物産",
+    "activity": "デジタル総合戦略・DX R&D／事業実装",
+    "previous_tier": 1,
+    "current_tier": 1,
+    "classification": "維持",
+    "assessment_verdict": "維持",
+    "reason": "全社変革と実装のつながりを今回さらに強く裏付けた上位候補。"
+  },
+  {
+    "id": "R01",
+    "company": "Preferred Networks",
+    "activity": "産業AI・ソリューションエンジニアリング",
+    "previous_tier": 1,
+    "current_tier": 3,
+    "classification": "下降",
+    "assessment_verdict": "相対下降",
+    "reason": "AIの実現力は引き続き有力。ただし今回の中心は全社の方向を変える仕事で、特定の設計/操業課題からの距離を残す。"
+  },
+  {
+    "id": "R03",
+    "company": "リクルート",
+    "activity": "データ推進・機械学習エンジニア",
+    "previous_tier": 1,
+    "current_tier": 3,
+    "classification": "下降",
+    "assessment_verdict": "維持・強調",
+    "reason": "技術実装と事業の課題選択は従来の読み通り。全社横断より担当事業への貢献が主なので上位区分は調整。"
+  },
+  {
+    "id": "R06",
+    "company": "LINEヤフー",
+    "activity": "AIサービス・ML／バックエンド",
+    "previous_tier": 1,
+    "current_tier": 1,
+    "classification": "維持",
+    "assessment_verdict": "維持・強調",
+    "reason": "大きな変革を実際に作る側として引き続き強く残る。全社経営より製品変革を担うという相違を明示する。"
+  },
+  {
+    "id": "P01",
+    "company": "日本マイクロソフト",
+    "activity": "Cloud Solution Architect",
+    "previous_tier": 1,
+    "current_tier": 1,
+    "classification": "維持",
+    "assessment_verdict": "維持・意味を強調",
+    "reason": "単なる利用保守ではなく、意思決定者への技術提言と人の行動変容まで扱える点で追加軸でも強い。ただし企業戦略そのものよりMicrosoft基盤の価値実現。"
+  },
+  {
+    "id": "P04",
+    "company": "アマゾンウェブサービスジャパン",
+    "activity": "ProServe・ML Engineer",
+    "previous_tier": 1,
+    "current_tier": 1,
+    "classification": "維持",
+    "assessment_verdict": "維持・根拠補強",
+    "reason": "AIを手段に業務を組み替えて実装する点は引き続き最も自然な候補群。全社方針への近さを最優先すればBusiness/CS&Oとの分担を比べるべき。"
+  },
+  {
+    "id": "P03",
+    "company": "アマゾンウェブサービスジャパン",
+    "activity": "Solutions Architect",
+    "previous_tier": 1,
+    "current_tier": 2,
+    "classification": "下降",
+    "assessment_verdict": "維持・全社戦略との距離を明示",
+    "reason": "大規模な技術選択をビジネス課題から描く点が合う。単なるAWS保守職として外す理由はなく、企業戦略レベルへの距離は残す。"
+  },
+  {
+    "id": "I02",
+    "company": "ソニーグループ",
+    "activity": "DX・DevSecOpsエンジニア",
+    "previous_tier": 1,
+    "current_tier": 3,
+    "classification": "下降",
+    "assessment_verdict": "降下",
+    "reason": "IT技術の構想実装には合う一方、今回重視する全社変革の目的設定への近さでD05/DX戦略より下。"
+  },
+  {
+    "id": "I04",
+    "company": "サントリーホールディングス",
+    "activity": "D&T・ITエンジニアリング",
+    "previous_tier": 1,
+    "current_tier": 2,
+    "classification": "下降",
+    "assessment_verdict": "降下",
+    "reason": "IT軸には強いが今回の中心はDX戦略/AI事業変革。技術経験を得る経路として有力。"
+  },
+  {
+    "id": "I09",
+    "company": "東京ガス",
+    "activity": "DX CoE・全社横断の内製開発",
+    "previous_tier": 1,
+    "current_tier": 1,
+    "classification": "維持",
+    "assessment_verdict": "維持・対象を精密化",
+    "reason": "前回上位推薦を強化。ただし活動単位を広い社内DXからCoEへ絞ると今回軸の根拠が明瞭。"
+  },
+  {
+    "id": "I17",
+    "company": "任天堂",
+    "activity": "コーポレートシステム開発",
+    "previous_tier": 1,
+    "current_tier": null,
+    "classification": "推薦→主表外",
+    "assessment_verdict": "降下",
+    "reason": "今回の主表から移した活動。技術適合は維持するが、全社・事業変革との接続がより明確な候補を優先。前回のIT技術経験との適合は正しいが、追加された全社変革・大きく変える志向では上位に置けない。"
+  },
+  {
+    "id": "P17",
+    "company": "アマゾンジャパン",
+    "activity": "自社EC・Software Development Engineer",
+    "previous_tier": 1,
+    "current_tier": 3,
+    "classification": "下降",
+    "assessment_verdict": "降下",
+    "reason": "前回は大規模な社会実装を高評価したが、今回の『全社方針に関わる変革』への距離が明確。技術実装候補として残し上位から下げる。"
+  },
+  {
+    "id": "P08",
+    "company": "セールスフォース・ジャパン",
+    "activity": "Solution Engineer【技術営業】",
+    "previous_tier": 2,
+    "current_tier": 2,
+    "classification": "維持",
+    "assessment_verdict": "上昇・新しい若手事例で補強",
+    "reason": "若手がAIで働き方を変える案を具体的なデモへ落とす点を再確認。変革構想に近いが、プリセールスのデモと全社の本番改革を区別するため有力比較群に置く。"
+  },
+  {
+    "id": "P15",
+    "company": "シスコシステムズ",
+    "activity": "Consulting Engineer",
+    "previous_tier": 2,
+    "current_tier": 3,
+    "classification": "下降",
+    "assessment_verdict": "維持・全社インフラ変革として根拠補強",
+    "reason": "社会や企業を動かすインフラを大きく変えるIT側の良候補。全社という語を過大評価せず、変革の対象が技術基盤であると理解する。"
+  },
+  {
+    "id": "I08",
+    "company": "トヨタ自動車",
+    "activity": "情報システム・クラウド基盤",
+    "previous_tier": 2,
+    "current_tier": 3,
+    "classification": "下降",
+    "assessment_verdict": "維持",
+    "reason": "IT実装で新しい事業価値を作る候補として有力。ただし全社改革の構想に近いI07より下。"
+  },
+  {
+    "id": "I10",
+    "company": "東京ガス",
+    "activity": "DX・データサイエンス",
+    "previous_tier": 2,
+    "current_tier": 3,
+    "classification": "下降",
+    "assessment_verdict": "維持",
+    "reason": "AIを事業に使う方向は合う。全社横断の技術実装が具体的なI09CoEより一段確認が多い。"
+  },
+  {
+    "id": "I11",
+    "company": "富士フイルム",
+    "activity": "医療IT・ソフトウエア／AI開発基盤",
+    "previous_tier": 2,
+    "current_tier": 3,
+    "classification": "下降",
+    "assessment_verdict": "維持",
+    "reason": "社会的価値の経路が見える製品開発として合う。全社方針変革とは異なる社会への広がりとして比較。"
+  },
+  {
+    "id": "I14",
+    "company": "ディスコ",
+    "activity": "社内IT・Webアプリ開発",
+    "previous_tier": 2,
+    "current_tier": null,
+    "classification": "推薦→主表外",
+    "assessment_verdict": "降下",
+    "reason": "今回の主表から移した活動。技術適合は維持するが、全社・事業変革との接続がより明確な候補を優先。前回の実装適合は維持する一方、全社的な大変革を最優先する今回では下位。"
+  },
+  {
+    "id": "I13",
+    "company": "味の素",
+    "activity": "情報システム・基幹／基盤の企画設計",
+    "previous_tier": 2,
+    "current_tier": null,
+    "classification": "推薦→主表外",
+    "assessment_verdict": "降下",
+    "reason": "今回の主表から移した活動。技術適合は維持するが、全社・事業変革との接続がより明確な候補を優先。前回IT適合は妥当だが今回の変革構想志向ではDX側I22と区別し順位を下げる。"
+  },
+  {
+    "id": "F02",
+    "company": "三井住友銀行",
+    "activity": "IT・デジタル・金融IT戦略",
+    "previous_tier": 2,
+    "current_tier": 1,
+    "classification": "上昇",
+    "assessment_verdict": "上昇",
+    "reason": "単なる金融システム管理とするのは不正確。ITを経営の柱として事業価値へつなぐためIT側で上位へ。"
+  },
+  {
+    "id": "F05",
+    "company": "三菱UFJ銀行",
+    "activity": "システム・デジタル・設計開発／PM",
+    "previous_tier": 2,
+    "current_tier": 2,
+    "classification": "維持",
+    "assessment_verdict": "上昇",
+    "reason": "保守管理だけという理解を修正できる。IT側で技術実践→全体戦略を学ぶ長期経路として推す。"
+  },
+  {
+    "id": "F08",
+    "company": "伊藤忠商事",
+    "activity": "IT・デジタル戦略・生成AIラボ",
+    "previous_tier": 2,
+    "current_tier": 1,
+    "classification": "上昇",
+    "assessment_verdict": "上昇",
+    "reason": "AIを経営意思決定の仕組みに組み込む点を強調し、相対的に上位へ。"
+  },
+  {
+    "id": "F10",
+    "company": "三菱商事",
+    "activity": "AI・IT戦略・自社AI基盤",
+    "previous_tier": 2,
+    "current_tier": 2,
+    "classification": "維持",
+    "assessment_verdict": "維持",
+    "reason": "全社AI変革の基盤を自社側から担う点は妥当。今回の大きな変革志向には別TF候補の方が直接的。"
+  },
+  {
+    "id": "F11",
+    "company": "東京海上日動火災保険",
+    "activity": "SPEC・IT戦略",
+    "previous_tier": 2,
+    "current_tier": 1,
+    "classification": "上昇",
+    "assessment_verdict": "維持・理由強化",
+    "reason": "IT側の長期候補として再確認。社内で決めて変える役割に魅力を感じるなら有力。"
+  },
+  {
+    "id": "F20",
+    "company": "Goldman Sachs",
+    "activity": "Engineering・ソフトウェア開発",
+    "previous_tier": 2,
+    "current_tier": null,
+    "classification": "推薦→主表外",
+    "assessment_verdict": "降下",
+    "reason": "今回の主表から移した活動。技術適合は維持するが、全社・事業変革との接続がより明確な候補を優先。技術実践志向への適合は再確認。ただ今回は全社変革と職責のつながりがより強い候補を優先。"
+  },
+  {
+    "id": "F21",
+    "company": "Morgan Stanley",
+    "activity": "Technology・アプリ開発運用",
+    "previous_tier": 2,
+    "current_tier": null,
+    "classification": "推薦→主表外",
+    "assessment_verdict": "降下",
+    "reason": "今回の主表から移した活動。技術適合は維持するが、全社・事業変革との接続がより明確な候補を優先。前回のIT適合は正しい。一方変革主導を強める今回には相対優先を下げる。"
+  },
+  {
+    "id": "R02",
+    "company": "Preferred Networks",
+    "activity": "教育・AIプロダクト開発",
+    "previous_tier": 2,
+    "current_tier": 3,
+    "classification": "下降",
+    "assessment_verdict": "相対下降",
+    "reason": "研究知見を社会の学びへ返す魅力は維持するが、今回は製品専門職として比較。"
+  },
+  {
+    "id": "P02",
+    "company": "日本マイクロソフト",
+    "activity": "Solution Engineer【技術営業】",
+    "previous_tier": 3,
+    "current_tier": 3,
+    "classification": "維持",
+    "assessment_verdict": "上昇",
+    "reason": "今回重視する『何を変えるかを形にする』に近く、個別コード実装より変革構想を優先するなら前回より上げる。"
+  },
+  {
+    "id": "P06",
+    "company": "Google",
+    "activity": "AI Customer Engineer【経験者】",
+    "previous_tier": 3,
+    "current_tier": 3,
+    "classification": "維持",
+    "assessment_verdict": "位置付け修正",
+    "reason": "AI活用を阻む課題を解く将来職として残す。肩書の戦略を顧客全社方針と誤読しない。"
+  },
+  {
+    "id": "P13",
+    "company": "日本オラクル",
+    "activity": "Solution Engineer【技術営業】",
+    "previous_tier": 3,
+    "current_tier": null,
+    "classification": "推薦→主表外",
+    "assessment_verdict": "維持・部門差を強調",
+    "reason": "今回の主表から移した活動。技術適合は維持するが、全社・事業変革との接続がより明確な候補を優先。特にApplication/戦略顧客側は構想に近い可能性。会社名やSE総称では決めず希望ユニットを詰める候補。"
+  },
+  {
+    "id": "P14",
+    "company": "シスコシステムズ",
+    "activity": "Associate Solutions Engineer",
+    "previous_tier": 3,
+    "current_tier": null,
+    "classification": "推薦→主表外",
+    "assessment_verdict": "維持・提案価値を強調",
+    "reason": "今回の主表から移した活動。技術適合は維持するが、全社・事業変革との接続がより明確な候補を優先。新条件でも保守職とは異なる。大きく変える仕事のどの意思決定に入れるかを職務別に確認したい。"
+  },
+  {
+    "id": "I06",
+    "company": "サントリーホールディングス",
+    "activity": "D&T・DX戦略企画",
+    "previous_tier": 3,
+    "current_tier": 1,
+    "classification": "上昇",
+    "assessment_verdict": "上昇",
+    "reason": "今回もっとも大きく上げるべきI系候補。前回は技術実装の距離を重く見てtier3だったが、全社方針/事業変革志向で強く合う。"
+  },
+  {
+    "id": "I12",
+    "company": "富士フイルム",
+    "activity": "IT戦略・アプリ／データアーキテクチャ",
+    "previous_tier": 3,
+    "current_tier": 2,
+    "classification": "上昇",
+    "assessment_verdict": "上昇",
+    "reason": "新軸のIT側適合は強く、前回tier3より上げる価値がある。仕事内容と新卒応募可能性の条件付き推薦。"
+  },
+  {
+    "id": "I16",
+    "company": "INPEX",
+    "activity": "DX・AIエンジニア【経験者の職務例】",
+    "previous_tier": 3,
+    "current_tier": 2,
+    "classification": "上昇",
+    "assessment_verdict": "上昇",
+    "reason": "仕事の内容は追加志向に非常に近い。新卒社員在籍の具体証拠が前回の入口距離を一部補強する。"
+  },
+  {
+    "id": "I18",
+    "company": "任天堂",
+    "activity": "データ分析基盤開発",
+    "previous_tier": 3,
+    "current_tier": null,
+    "classification": "推薦→主表外",
+    "assessment_verdict": "維持",
+    "reason": "今回の主表から移した活動。技術適合は維持するが、全社・事業変革との接続がより明確な候補を優先。研究のデータ理解とIT軸には合うが、今回の全社変革志向からは下位の条件付き候補。"
+  },
+  {
+    "id": "I19",
+    "company": "P&Gジャパン",
+    "activity": "IT・プロダクトマネージャー",
+    "previous_tier": 3,
+    "current_tier": 1,
+    "classification": "上昇",
+    "assessment_verdict": "大幅上昇",
+    "reason": "今回の追加軸に対するもっとも直接的な事業会社ITの反例。前回の技術実装距離だけでtier3にした判断を見直す。"
+  },
+  {
+    "id": "I21",
+    "company": "武田薬品",
+    "activity": "DD&T・日本のAI／デジタル実装【部門活動】",
+    "previous_tier": 3,
+    "current_tier": 1,
+    "classification": "上昇",
+    "assessment_verdict": "上昇",
+    "reason": "全社の業務・データ・AIを一体で変え、患者への価値へ結ぶ部門活動は今回の中心志向に合う。国内実装組織との接点もある。新卒の直結は未確認のため仕事内容の推薦として読む。"
+  },
+  {
+    "id": "F09",
+    "company": "住友商事",
+    "activity": "デジタル・AI・事業実装の推進",
+    "previous_tier": 3,
+    "current_tier": 2,
+    "classification": "上昇",
+    "assessment_verdict": "上昇",
+    "reason": "大きな変革志向は強く合うためCからBへ。ただし本人の技術実践を重く見ると丸紅/三井の明示職務より留保が残る。"
+  },
+  {
+    "id": "F13",
+    "company": "日本取引所グループ（JPX）",
+    "activity": "DSコース・取引所システム開発運用",
+    "previous_tier": 3,
+    "current_tier": null,
+    "classification": "推薦→主表外",
+    "assessment_verdict": "降下",
+    "reason": "今回の主表から移した活動。技術適合は維持するが、全社・事業変革との接続がより明確な候補を優先。技術適合は保つが今回軸では保留だったF14の新規データ事業に優先を入替える。"
+  },
+  {
+    "id": "R04",
+    "company": "リクルート",
+    "activity": "データ推進・データエンジニア",
+    "previous_tier": 3,
+    "current_tier": null,
+    "classification": "推薦→主表外",
+    "assessment_verdict": "相対下降",
+    "reason": "今回の主表から移した活動。技術適合は維持するが、全社・事業変革との接続がより明確な候補を優先。ITの実践志向には合うが、全社の変革を起案したい今回の重心からは距離がある。"
+  },
+  {
+    "id": "R05",
+    "company": "リクルート",
+    "activity": "自社アプリ・ネイティブアプリエンジニア",
+    "previous_tier": 3,
+    "current_tier": null,
+    "classification": "推薦→主表外",
+    "assessment_verdict": "主表外へ",
+    "reason": "今回の主表から移した活動。技術適合は維持するが、全社・事業変革との接続がより明確な候補を優先。開発の面白さは強いが今回中心のAI/全社変革よりアプリ専門性が重い。"
+  },
+  {
+    "id": "R07",
+    "company": "LINEヤフー",
+    "activity": "Infra Engineering・System／Network",
+    "previous_tier": 3,
+    "current_tier": null,
+    "classification": "推薦→主表外",
+    "assessment_verdict": "主表外へ",
+    "reason": "今回の主表から移した活動。技術適合は維持するが、全社・事業変革との接続がより明確な候補を優先。全社への利用範囲の広さを全社方針変革と区別して主表外へ。"
+  },
+  {
+    "id": "P05",
+    "company": "アマゾンウェブサービスジャパン",
+    "activity": "Cloud Support Engineer",
+    "previous_tier": null,
+    "current_tier": null,
+    "classification": "維持",
+    "assessment_verdict": "保留継続",
+    "reason": "新条件で保留理由がさらに明確。技術理解は合うが本人が変える対象と主導範囲の距離が大きい。"
+  },
+  {
+    "id": "P07",
+    "company": "Google",
+    "activity": "Forward Deployed Engineer【経験者】",
+    "previous_tier": null,
+    "current_tier": 3,
+    "classification": "保留→推薦",
+    "assessment_verdict": "主表候補として再評価",
+    "reason": "AIを顧客の本番へ組み込み、実践を次の製品改善へ戻す仕事は魅力が強い。顧客全社の戦略を担う範囲は未確認で、経験者向けの将来到達候補として比較する。"
+  },
+  {
+    "id": "P09",
+    "company": "セールスフォース・ジャパン",
+    "activity": "Technical Support Engineer",
+    "previous_tier": null,
+    "current_tier": null,
+    "classification": "維持",
+    "assessment_verdict": "保留継続",
+    "reason": "今回の追加説明でSEとの重心差がより明確。AI製品に関わるだけでは変革を担う職種と判定しない。"
+  },
+  {
+    "id": "P10",
+    "company": "セールスフォース・ジャパン",
+    "activity": "Forward Deployed Engineer",
+    "previous_tier": null,
+    "current_tier": null,
+    "classification": "維持",
+    "assessment_verdict": "主表候補として再評価",
+    "reason": "AI活用の本番実装にかなり近く、経験者というだけで主表除外しない。P20より全社IT/AI戦略・組織横断の役割再設計が職務上明確でなく、Salesforceプラットフォーム上の技術デリバリーの比重が大きい。実装軸を厚くする第3群候補。"
+  },
+  {
+    "id": "P11",
+    "company": "SAPジャパン",
+    "activity": "Digital Customer Engagement Manager",
+    "previous_tier": null,
+    "current_tier": null,
+    "classification": "維持",
+    "assessment_verdict": "保留継続",
+    "reason": "仕事の重心と雇用入口の両面で今回は優先を上げない。"
+  },
+  {
+    "id": "P12",
+    "company": "SAPジャパン",
+    "activity": "Solution Advisor",
+    "previous_tier": null,
+    "current_tier": null,
+    "classification": "維持",
+    "assessment_verdict": "仕事内容基準で第3群候補へ再評価",
+    "reason": "業務の将来像を見せる活動は合い、入口未確認だけで除外しない。P20と比較すると、一般Academy職務はSAP価値提案の営業過程が重心で、全社組織・人材変革や本人の実装接続の証拠が弱い。活動の適合では第3群候補。"
+  },
+  {
+    "id": "P16",
+    "company": "シスコシステムズ",
+    "activity": "Technical Consulting Engineer（TCE）",
+    "previous_tier": null,
+    "current_tier": null,
+    "classification": "維持",
+    "assessment_verdict": "保留を再確認",
+    "reason": "本人の追加説明に照らして主表へ上げない判断が正しかったと再確認。"
+  },
+  {
+    "id": "P18",
+    "company": "アマゾンジャパン",
+    "activity": "Applied Scientist",
+    "previous_tier": null,
+    "current_tier": null,
+    "classification": "維持",
+    "assessment_verdict": "保留継続・理由を修正強調",
+    "reason": "保守でない点は合う一方、モデル研究を主目的にしない本人との方向差と全社構想への距離が残る。"
+  },
+  {
+    "id": "I15",
+    "company": "ENEOS",
+    "activity": "データサイエンス・AIによる実操業/サプライチェーン高度化",
+    "previous_tier": null,
+    "current_tier": null,
+    "classification": "維持",
+    "assessment_verdict": "保留維持",
+    "reason": "研究開発色と全社構想への距離を残す。今回求める全社方針の変革とは対象が一段狭い。"
+  },
+  {
+    "id": "I20",
+    "company": "P&Gジャパン",
+    "activity": "データサイエンティスト／データエンジニア",
+    "previous_tier": null,
+    "current_tier": null,
+    "classification": "維持",
+    "assessment_verdict": "保留維持",
+    "reason": "新軸ではP&G内でPM I19を優先。AI技術専門性と事業変革の比重が判明すれば再評価。"
+  },
+  {
+    "id": "F12",
+    "company": "日本生命保険",
+    "activity": "総合基幹職IT戦略コース／IT・DX企画開発",
+    "previous_tier": null,
+    "current_tier": null,
+    "classification": "維持",
+    "assessment_verdict": "保留継続",
+    "reason": "偏差値条件未充足。仕事内容は新軸に合う要素があるが唯一の探索制約を満たす新根拠なし。"
+  },
+  {
+    "id": "F14",
+    "company": "日本取引所グループ（JPX）",
+    "activity": "DS・J-LAKE／データ新事業",
+    "previous_tier": null,
+    "current_tier": 3,
+    "classification": "保留→推薦",
+    "assessment_verdict": "保留から上昇",
+    "reason": "今回新軸ならF13よりF14。若手が会社の新領域と全社IT刷新に具体的に関われる根拠が強い。"
+  },
+  {
+    "id": "F15",
+    "company": "三井不動産",
+    "activity": "DX・AI構想と部門横断改革",
+    "previous_tier": null,
+    "current_tier": 3,
+    "classification": "保留→推薦",
+    "assessment_verdict": "保留から上昇",
+    "reason": "仕事内容ではAI構想と組織横断変革への適合が高く今回主表下位に入れる価値。ただし到達候補として明示。"
+  },
+  {
+    "id": "F16",
+    "company": "三井不動産",
+    "activity": "システムPM（業務基幹系）",
+    "previous_tier": null,
+    "current_tier": null,
+    "classification": "維持",
+    "assessment_verdict": "保留継続",
+    "reason": "F15の方が変革構想に直接近く、本件は到達補足に残す。"
+  },
+  {
+    "id": "F17",
+    "company": "三菱地所",
+    "activity": "社内業務・基幹システムとAI活用基盤の企画開発",
+    "previous_tier": null,
+    "current_tier": null,
+    "classification": "維持",
+    "assessment_verdict": "保留継続",
+    "reason": "IT軸で有力だが今回の変革重心と若手実践経路はほかにより明確な候補がある。"
+  },
+  {
+    "id": "F18",
+    "company": "三菱地所",
+    "activity": "SoEアプリケーション開発（企画・PM/PL）",
+    "previous_tier": null,
+    "current_tier": null,
+    "classification": "維持",
+    "assessment_verdict": "保留継続",
+    "reason": "新しい価値を作る仕事だがAI全社変革との近さは相対的に弱い。"
+  },
+  {
+    "id": "F19",
+    "company": "日本銀行",
+    "activity": "システム企画・開発／日銀ネット等の高度化",
+    "previous_tier": null,
+    "current_tier": null,
+    "classification": "維持",
+    "assessment_verdict": "保留内で根拠訂正",
+    "reason": "IT社会実装との適合は高いが今回の全社変革・新価値志向の上位には置かない。"
+  },
+  {
+    "id": "F22",
+    "company": "Morgan Stanley",
+    "activity": "クラウド・プラットフォーム／基盤エンジニアリング",
+    "previous_tier": null,
+    "current_tier": null,
+    "classification": "維持",
+    "assessment_verdict": "保留継続",
+    "reason": "技術アーキテクト軸は合うが今回変革の優先順位では上げない。"
+  },
+  {
+    "id": "F23",
+    "company": "JPMorganChase",
+    "activity": "Software Engineer／金融アプリケーション開発・運用",
+    "previous_tier": null,
+    "current_tier": null,
+    "classification": "維持",
+    "assessment_verdict": "保留継続",
+    "reason": "前回の技術適合は保持するが今回軸でも証拠不足が解消しない。"
+  },
+  {
+    "id": "FB01",
+    "company": "みずほフィナンシャルグループ",
+    "activity": "AIエンジニア／AIプロダクトマネージャー（経験者の職務例）",
+    "previous_tier": null,
+    "current_tier": null,
+    "classification": "維持",
+    "assessment_verdict": "保留継続",
+    "reason": "偏差値条件未充足。今回志向への適合はさらに確認できるが、同一表AC以上の根拠未充足は残る。"
+  },
+  {
+    "id": "FB02",
+    "company": "みずほ銀行",
+    "activity": "ITシステム企画・設計・開発・運用",
+    "previous_tier": null,
+    "current_tier": null,
+    "classification": "維持",
+    "assessment_verdict": "保留継続",
+    "reason": "偏差値条件未充足。活動には合うが今回の偏差値ゲートを覆す根拠がない。"
+  },
+  {
+    "id": "R08",
+    "company": "LINEヤフー",
+    "activity": "全社AI戦略・業務再設計【部門活動】",
+    "previous_tier": null,
+    "current_tier": 2,
+    "classification": "新規",
+    "assessment_verdict": "新規",
+    "reason": "目的との一致は強く、新卒経路と技術役割の確認を要する条件付き有力候補。"
+  },
+  {
+    "id": "R09",
+    "company": "リクルート",
+    "activity": "DS・事業施策の企画／実装",
+    "previous_tier": null,
+    "current_tier": 2,
+    "classification": "新規",
+    "assessment_verdict": "新規",
+    "reason": "分析だけでなく変革テーマ選びへ入る実例がある点を評価。"
+  },
+  {
+    "id": "R10",
+    "company": "ファーストリテイリング",
+    "activity": "DTS・業務／システム変革",
+    "previous_tier": null,
+    "current_tier": 2,
+    "classification": "新規",
+    "assessment_verdict": "新規",
+    "reason": "今回の変革志向には強い。偏差値の資料差と新卒専門経路に条件あり。"
+  },
+  {
+    "id": "I22",
+    "company": "味の素",
+    "activity": "DX・経営高度化／事業変革",
+    "previous_tier": null,
+    "current_tier": 2,
+    "classification": "新規",
+    "assessment_verdict": "新規",
+    "reason": "企業名でなく同じ採用領域内部の活動差が今回の選択に直結する。"
+  },
+  {
+    "id": "I23",
+    "company": "富士フイルム",
+    "activity": "ICT戦略G・ヘルスケア新事業",
+    "previous_tier": null,
+    "current_tier": 2,
+    "classification": "新規",
+    "assessment_verdict": "新規",
+    "reason": "同じICT戦略部でもI12の基幹統合と異なる新事業側。今回の志向に応じて見るべき粒度。"
+  },
+  {
+    "id": "P19",
+    "company": "アマゾンウェブサービスジャパン",
+    "activity": "ProServe Business【新卒社員例】",
+    "previous_tier": null,
+    "current_tier": 1,
+    "classification": "新規",
+    "assessment_verdict": "新規追加案",
+    "reason": "全社方針の変革へ関わりたい追加軸をもっとも直接に拾う新卒実例。"
+  },
+  {
+    "id": "P20",
+    "company": "アマゾンウェブサービスジャパン",
+    "activity": "CS&O Advisory【経験者例】",
+    "previous_tier": null,
+    "current_tier": 2,
+    "classification": "新規",
+    "assessment_verdict": "全社変革の活動適合から第2群候補",
+    "reason": "全社IT・AI戦略、組織の役割や人材まで再設計する到達像として非常に近い。担当者自身は上流計画が中心のため、技術実装への継続関与を確認する条件付きの有力候補。"
+  },
+  {
+    "id": "F24",
+    "company": "三井物産",
+    "activity": "ICT・AI戦略推進ユニット",
+    "previous_tier": null,
+    "current_tier": 1,
+    "classification": "新規",
+    "assessment_verdict": "新規",
+    "reason": "今回の追加軸に直接合う。F06の専門R&Dより事業構想/実装展開へ重心が移る。"
+  },
+  {
+    "id": "F25",
+    "company": "三菱商事",
+    "activity": "AIソリューションTF・事業変革",
+    "previous_tier": null,
+    "current_tier": 2,
+    "classification": "新規",
+    "assessment_verdict": "新規",
+    "reason": "今回重視する仕事は同社内でもAI&IT基盤よりこちらに近い可能性。ただし証拠の薄さからAにはしない。"
+  }
+]

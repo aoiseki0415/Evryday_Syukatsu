@@ -1,10 +1,10 @@
 # 就活戦略プロジェクト：引き継ぎ
 
-## 補助調査の再開点（2026-11-30、本線は維持）
+## 補助調査の再開点（2026-12-01 V2、本線は維持）
 
-本人の依頼で、コンサル企業・顧客支援の前提を一旦外したIT／AIの活動を探索。[現在の結果と保存構造](research/supplementary/2026-11-30-beyond-consulting/README.md) → [50活動の比較](research/supplementary/2026-11-30-beyond-consulting/RESULTS.md) → [方法](research/supplementary/2026-11-30-beyond-consulting/METHOD.md)。41企業71活動・公式154 URLから32企業50活動を20／15／15で推薦。指定の[Notion「志向性にあったJTC」](https://app.notion.com/p/428161f2809780329986ea75dff96c82)に表と候補別詳細を保存、全56ページ読戻し済み。[経緯・検証](logs/2026-11-30-beyond-consulting-supplementary-research.md)。
+本人の「社会への大インパクト、保守管理より変革、将来は全社方針・事業を変えたい」を加えて再調査。[現行結果](research/supplementary/2026-11-30-beyond-consulting/README.md)→[50活動](research/supplementary/2026-11-30-beyond-consulting/RESULTS.md)→[前回からの再評価](research/supplementary/2026-11-30-beyond-consulting/CHANGES.md)。42企業80活動を再評価し、29企業50活動を20／15／15で推薦。今回公式133 URLを取得・再確認（新規35、前回98）、累計公式189 URL。主表外30活動。指定[Notion](https://app.notion.com/p/428161f2809780329986ea75dff96c82)の一覧・詳細をV2へ上書き。読み戻しは同フォルダverification.json。[作業ログ](logs/2026-12-01-beyond-consulting-transformation-update.md)。
 
-**コンサル中心の本線、既存の志望度・応募順位・選考状態は変更なし**。今回の推薦を本人の新決定としない。ITとAIは独立、AI側の関心がより強い。次は本人がNotionを読んだ上で、どの活動に惹かれるかを議論する。偏差値の資料差、仕事内容の適合、28卒要項・受付・配属は別。SMBCの本文27卒、MUFGの新卒と経験者の担当差、LINEヤフー領域別終了等の留保を維持する。`working/`は途中資料であり、現在の結果を優先する。以下のコンサル本線・ESの時点付き記録は継続。
+コンサル中心の本線・既存企業の志望度/応募順位は維持。IT/AI独立でAI強め。全社利用の基盤と全社事業方針変革、社会へ届く規模と本人権限を分ける。丸紅は現VCO、旧DI採用要項を28へ転用しない。JPX27資格/28登録、AWS SA現在受付未確認、経験者の到達像を入口と別記。初版はGit c206d92、working担当案は履歴。次は本人が何を変えるどの立場に惹かれるか議論する。
 
 ## ケース面接・フェルミ推定支援の再開点（11/25）
 

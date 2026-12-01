@@ -1,163 +1,294 @@
-# 出典索引
+# 出典台帳｜現行V2
 
-確認日：2026-11-30 JST。154の公式URLと、添付・ランキングを区別。原文全文は保存しない。URLの多さは独立した実証研究の数ではない。
+12/1再確認・追加133 URL（新規35、再確認98）。従来と合わせた公式189 URL。URL単位の重複と証拠の独立性は別。各候補の事実へsource_idで対応し、元記事全文は保存しない。
 
-| ID | 資料 | 公開・記事時点 | 確認範囲 |
-| --- | --- | --- | --- |
-| RF1 | [PFN 2028年入社 第1期 新卒採用 募集開始](https://www.preferred.jp/ja/news/pr20261102) | 2026-11-02 | 本文確認 |
-| RF2 | [AI技術を自社開発。時代をリードし、難題に応える技術者集団の強さ](https://www.preferred.jp/ja/careers/interviews/954) | 明示確認なし | 該当本文を確認 |
-| RF3 | [PlantPilot：プラント自動化AIソリューション](https://www.preferred.jp/ja/industries/manufacturing/plantpilot-details) | 記載なし | 本文確認 |
-| RF4 | [PFN 新卒採用FAQ](https://www.preferred.jp/ja/careers/faq) | 記載なし | 本文確認 |
-| RF5 | [ユーザー体験にこだわり、教育プロダクトを成長させるやりがい](https://www.preferred.jp/ja/careers/interviews/618) | 2025-07（記事内） | 本文確認 |
-| RF6 | [AIプロダクト・ソリューション](https://www.preferred.jp/ja/business/solutions) | 記載なし | 該当本文を確認 |
-| RR1 | [リクルート 新卒データスペシャリストコース](https://www.recruit.co.jp/employment/students/data_specialist/) | 掲載日なし／組織2025-07時点 | 公開HTML本文確認 |
-| RR2 | [25新卒研修：大規模言語モデルことはじめ](https://blog.recruit.co.jp/data/articles/bootcamp2025_llm/) | 2025-11-06 | 本文確認 |
-| RR3 | [リクルート 新卒エンジニアコース](https://www.recruit.co.jp/employment/students/engineer/) | 掲載日なし | 公開HTML本文確認 |
-| RR4 | [大規模サービスの問いに向き合う：小久保彰博](https://www.recruit.co.jp/employment/students/people/interview/kokubo/) | 2024年時点（記事内） | 公開HTML本文確認 |
-| RL1 | [Software Engineering Specialist 募集要項](https://www.lycorp.co.jp/ja/recruit/newgrads/engineer/jd0001/) | 掲載日なし／28卒本文 | 本文確認 |
-| RL2 | [高島空良：新卒4年目でAIエージェント開発のテックリードへ](https://www.lycorp.co.jp/ja/recruit/interview/20890/) | 2026-09取材（記事内） | 本文確認 |
-| RL3 | [CTOメッセージ：朴イビン](https://www.lycorp.co.jp/ja/technology-design/cto/) | 記載なし | 本文確認 |
-| RL4 | [Infra Engineering Expert 募集要項](https://www.lycorp.co.jp/ja/recruit/newgrads/engineer/jd0002/) | 掲載日なし／28卒本文 | 本文確認 |
-| RL5 | [田口雄規：自社プライベートクラウドの開発・運用](https://www.lycorp.co.jp/ja/recruit/interview/707/) | 2020年取材の再掲載（記事内） | 本文確認 |
-| P-MS-GRAD | [日本マイクロソフト 新卒募集要項](https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-tech) | 明示なし | 本文確認 |
-| P-MS-CSA | [カスタマーサクセス クラウドソリューションアーキテクト](https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-work-support-tam) | 明示なし | 本文確認 |
-| P-MS-COPILOT | [生成AIとともに切り拓く、お客様への貢献と自己成長](https://www.microsoft.com/ja-jp/mscorp/mid-career/interview-mauricio) | 2025年取材 | 本文確認 |
-| P-MS-ARCH | [AI アーキテクチャ設計を始める](https://learn.microsoft.com/ja-jp/azure/architecture/ai-ml/ai-get-started) | 明示なし | 該当本文を確認 |
-| P-MS-SE | [大手法人技術営業](https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-work-tech-sales) | 明示なし | 本文確認 |
-| P-AWS-SA-GRAD | [AWS ソリューションアーキテクト 新卒採用](https://aws.amazon.com/jp/careers/newgraduate/solutionsarchitect/) | 明示なし | 検索本文のみ・直接本文未確認 |
-| P-AWS-SA-JOB | [2028卒入社 AWS Solution Architect 10503564](https://amazon.jobs/en-gb/jobs/10503564/2028-aws-solution-architect-field-ags-apj-tech-cs) | 明示なし | 検索本文のみ・直接本文未確認 |
-| P-AWS-RAG | [Amazon Kendra / Bedrock のAdvanced RAG精度寄与検証](https://aws.amazon.com/jp/blogs/news/verifying-the-accuracy-contribution-of-advanced-rag-methods-on-rag-systems-built-with-amazon-kendra-and-amazon-bedrock/) | 明示なし | 該当本文を確認 |
-| P-AWS-PROSERVE | [AWS ProServe 新卒採用](https://aws.amazon.com/jp/careers/newgraduate/Proserve/) | 明示なし | 本文確認 |
-| P-AWS-ML | [AWS ProServe ML Engineer 社員の声](https://aws.amazon.com/jp/careers/teams/professionalservices/employee2/) | 明示なし | 本文確認 |
-| P-AWS-GRAD | [AWS Japan 新卒採用](https://aws.amazon.com/jp/careers/newgraduate/) | 明示なし | 検索本文のみ・直接本文未確認 |
-| P-AWS-SUPPORT | [AWS サポートエンジニアリング](https://aws.amazon.com/jp/careers/teams/supportengineering/) | 明示なし | 該当本文を確認 |
-| P-AWS-JOBS-GRADS | [Amazon 新卒向けの職務](https://www.amazon.jobs/content/jp/career-programs/university/jobs-for-grads) | 明示なし | 該当本文を確認 |
-| P-GOOGLE-CE | [AI Customer Engineer, AI Platform, Google Cloud (Japanese)](https://www.google.com/about/careers/applications/jobs/results/94822628547535558-ai-customer-engineer-ai-platform-google-cloud-japanese) | 明示なし | 本文確認 |
-| P-GOOGLE-TOYOTA | [トヨタ：現場がモデル生成できるAIプラットフォームを開発・運用](https://cloud.google.com/blog/ja/topics/customers/toyota-develops-and-operates-its-ai-platform-in-a-hybrid-cloud/?hl=ja) | 2023-06-23 | 該当本文を確認 |
-| P-GOOGLE-FDE | [Forward Deployed Engineer, Generative AI, Google Cloud (Japanese, English)](https://www.google.com/about/careers/applications/jobs/results/116466339920388806-forward-deployed-engineer-generative-ai-google-cloud-japanese-english?page=12&sort_by=date) | 明示なし | 検索本文のみ・直接本文未確認 |
-| P-SF-GRAD | [Salesforce 新卒採用 Futureforce](https://www.salesforce.com/jp/company/careers/university-homepage/) | 明示なし | 直接本文と公式検索本文の混在 |
-| P-SF-TOKYO | [Agentforce World Tour Tokyo 2026](https://www.salesforce.com/jp/news/press-releases/2026/06/09/agentforce-world-tour-tokyo2026/) | 2026-06-09 | 該当本文を確認 |
-| P-SF-HELP | [Salesforce HelpでAgentforce日本語サポート開始](https://www.salesforce.com/jp/news/stories/agentforce-on-salesforce-help-japan/) | 2025-06-23 | 本文確認 |
-| P-SF-FDE | [Salesforce Forward Deployed Engineer JR355047](https://salesforce.wd12.myworkdayjobs.com/ja-JP/External_Career_Site/job/Forward-Deployed-Engineer--Multiple-Levels-_JR355047) | 明示なし | 検索本文のみ・直接本文未確認 |
-| P-SAP-STAR | [SAP STAR Digital Customer Engagement Manager 2028Grads](https://jobs.sap.com/job/Tokyo-SAP-Student-Training-and-Rotation-%28STAR%29-Program-Digital-Customer-Engagement-Manager%282028Grads%29-Toky-100-0004/1430643433/) | 明示なし | 検索本文のみ・直接本文未確認 |
-| P-SAP-JOULE | [Joule Studio](https://www.sap.com/japan/products/artificial-intelligence/joule-studio.html) | 明示なし | 該当本文を確認 |
-| P-SAP-TOYOTA | [SAP Japan Customer Award 2025](https://news.sap.com/japan/2026/06/sap-japan-customer-award-2025/) | 2026-06-09 | 本文確認 |
-| P-SAP-ACADEMY | [SAP Academy for Customer Success JAPAN](https://careers.sap.com/job/Tokyo-All-programs-Academy-for-Customer-Success-JAPAN-(Hybrid)-Toky-100-0004/1426534433/) | 2026-09-12 | 該当本文を確認 |
-| P-SAP-ACADEMY-GUIDE | [SAP Academy for Customer Success](https://jobs.sap.com/en/students-and-graduates/academies/academy-for-customer-success/) | 明示なし | 該当本文を確認 |
-| P-ORACLE-GRAD | [Oracle 学生・新卒向け](https://www.oracle.com/jp/careers/students-grads/) | 明示なし | 本文確認 |
-| P-ORACLE-SE | [Oracle セールスとソリューションエンジニア](https://www.oracle.com/jp/careers/opportunities/sales/) | 明示なし | 該当本文を確認 |
-| P-ORACLE-MHLW | [厚生労働省、OracleのAIサービスで情報公開等事務を効率化](https://www.oracle.com/jp/news/announcement/ministry-of-health-labour-and-welfare-to-otptimize-information-by-oracle-ai-services-2026-07-07/) | 2026-07-07 | 本文確認 |
-| P-CISCO-GRAD | [Cisco 2028年度新卒本選考](https://www.cisco.com/c/ja_jp/about/careers/new-graduate/cisco-new-graduate-recruitment.html) | 明示なし | 本文確認 |
-| P-CISCO-SE | [Cisco ソリューションズエンジニア職](https://www.cisco.com/c/ja_jp/about/careers/new-graduate/associate-solutions-engineer.html) | 明示なし | 本文確認 |
-| P-CISCO-INTERVIEW | [Cisco CX社員インタビュー](https://gblogs.cisco.com/jp/2024/02/interview-with-employees-why-i-chose-cisco/) | 2024-02-08 | 本文確認 |
-| P-CISCO-HOSPITAL | [Cisco UCS導入事例：春日井市民病院](https://www.cisco.com/c/dam/global/ja_jp/about/case-studies-customer-success-stories/pdf/kasugai-municipal-hospital.pdf) | 2025（資料著作権表示） | 本文確認 |
-| P-CISCO-CE | [Cisco コンサルティングエンジニア職](https://www.cisco.com/c/ja_jp/about/careers/new-graduate/consulting-engineer.html) | 明示なし | 本文確認 |
-| P-CISCO-TCE | [Cisco テクニカルコンサルティングエンジニア職](https://www.cisco.com/c/ja_jp/about/careers/new-graduate/technical-consulting-engineer.html) | 明示なし | 本文確認 |
-| P-CISCO-TAC | [Cisco TAC社員インタビュー](https://gblogs.cisco.com/jp/2024/03/interview-with-employees-why-i-chose-cisco-vol2/) | 2024-03 | 該当本文を確認 |
-| P-AMAZON-SDE | [Amazon International Stores SDE 28/29卒インターン 10503558](https://www.amazon.jobs/en/jobs/10503558/class-of-2028-2029-internship-software-development-engineers-amazon-international-stores) | 明示なし | 本文確認 |
-| P-AMAZON-TOKYO | [Amazon 東京エリア](https://www.amazon.jobs/en/location/tokyo-area-japan) | 明示なし | 該当本文を確認 |
-| P-AMAZON-AS | [Amazon Japan Store Tech Applied Scientists 28卒 10506482](https://amazon.jobs/en/jobs/10506482/class-of-2028-full-time-applied-scientists-amazon-international-stores-amazon-japan-store-tech) | 明示なし | 本文確認 |
-| SO1 | [ソニーグループ D05 データサイエンティスト＆AIエンジニア DX](https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/coursese/27e/) | 明示なし | 該当本文を確認 |
-| SO3 | [ソニーグループ 職場密着インターン](https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/internship/long-internship/) | 明示なし | 該当本文を確認 |
-| SO4 | [ソニーグループ 新卒採用](https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/) | 明示なし | 該当本文を確認 |
-| SO2 | [ソニーグループ D06 DevSecOpsエンジニア DX](https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/coursese/27f/) | 明示なし | 該当本文を確認 |
-| SU1 | [サントリー 2028年新卒採用情報](https://www.suntory.co.jp/recruit/fresh/) | 明示なし | 該当本文を確認 |
-| SU2 | [新技術をビジネスに最適化。グループを牽引するデジタル部門の仕事とは？](https://www.suntory.co.jp/recruit/media/articles/000136.html) | 2023-12-01 | 該当本文を確認 |
-| SU4 | [サントリー DXトップインタビュー](https://www.suntory.co.jp/recruit/dx/topinterview/) | 明示なし | 該当本文を確認 |
-| SU3 | [ユーザーの声が原動力に。IT未経験からの挑戦](https://www.suntory.co.jp/recruit/media/articles/000134.html) | 2023-12-01 | 該当本文を確認 |
-| SU5 | [DX戦略部は大企業の中のベンチャー。自分の手で未来を創る楽しさ](https://www.suntory.co.jp/recruit/media/articles/000023.html) | 2021-11-01 | 該当本文を確認 |
-| TO1 | [トヨタ デジタル情報通信 2027卒職種紹介](https://recruit.toyota/saiyo/project/course_2027/information_system/) | 明示なし | 該当本文を確認 |
-| TO2 | [トヨタ 新卒募集要項](https://recruit.toyota/saiyo/info/) | 明示なし | 該当本文を確認 |
-| TO3 | [TOYOTA Developers Night ソフトウェア開発事例](https://recruit.toyota/project/developersnight/) | 明示なし | 該当本文を確認 |
-| TG1 | [東京ガス DX人材の採用](https://www.tokyo-gas.co.jp/recruit/newgrads/dx/index.html) | 明示なし | 該当本文を確認 |
-| TG2 | [東京ガス 選考領域について](https://www.tokyo-gas.co.jp/recruit/newgrads/work/index.html) | 明示なし | 該当本文を確認 |
-| TG3 | [東京ガス ソフトウェアエンジニア採用](https://www.tokyo-gas-dx.com/recruitment/engineer/index.html) | 明示なし | 該当本文を確認 |
-| TG4 | [東京ガス DXトップメッセージ](https://www.tokyo-gas-dx.com/message/index.html) | 明示なし | 該当本文を確認 |
-| FU1 | [富士フイルム 新卒仕事紹介](https://careers.fujifilm.com/graduates/work/) | 明示なし | 該当本文を確認 |
-| FU2 | [富士フイルム 新卒採用情報 技術系](https://careers.fujifilm.com/graduates/recruit/) | 明示なし | 該当本文を確認 |
-| FU3 | [REiLI AI Development Platform](https://reili.fujifilm.com/development/index.html) | 明示なし | 該当本文を確認 |
-| FU5 | [REiLI 技術](https://reili.fujifilm.com/technology/) | 明示なし | 検索本文のみ・直接本文未確認 |
-| FU4 | [ICT戦略部 IT戦略企画立案・推進 アプリ領域](https://js02.jposting.net/fujifilm/u/recruitment/job.phtml?job_code=84) | 明示なし | 該当本文を確認 |
-| AJ1 | [味の素 職種 デジタル・情報システム](https://www.ajinomoto.co.jp/company/jp/recruit/fresh/work/job-digital.html) | 明示なし | 該当本文を確認 |
-| AJ2 | [味の素 デジタル・情報システム 募集要項](https://www.ajinomoto.co.jp/company/jp/recruit/fresh/recruit/requirements-digital.html) | 明示なし | 該当本文を確認 |
-| AJ3 | [味の素グループのDX](https://www.ajinomoto.co.jp/company/jp/aboutus/dx/) | 明示なし | 該当本文を確認 |
-| DI1 | [ディスコ 情報システム部Webアプリケーション開発](https://www.disco.co.jp/recruit/information/kyujin/detail.html?id=47) | 明示なし | 該当本文を確認 |
-| DI2 | [ディスコ 東京本社新卒採用要項](https://www.disco.co.jp/recruit/information/tokyo/new.html) | 明示なし | 該当本文を確認 |
-| DI3 | [ディスコ 情報システム部社内SE インフラ/クライアントPC](https://www.disco.co.jp/recruit/information/kyujin/detail.html?id=52) | 明示なし | 検索本文のみ・直接本文未確認 |
-| EN1 | [ENEOS データサイエンス AIによる予測・最適化](https://www.eneos.co.jp/rd/research/digital/data-science.html) | 明示なし | 該当本文を確認 |
-| EN2 | [ENEOS AIによるプラント自動運転](https://www.eneos.co.jp/rd/research/digital/ai-plant.html) | 明示なし | 該当本文を確認 |
-| EN3 | [ENEOS 大学・大学院卒募集要項](https://www.eneos.co.jp/recruit/recruit/info_new.html) | 明示なし | 該当本文を確認 |
-| IN1 | [INPEX AIエンジニア](https://js01.jposting.net/inpex/u/job.phtml?job_code=237) | 明示なし | 該当本文を確認 |
-| IN2 | [INPEX デジタル戦略](https://www.inpex.com/business/technology/dx/) | 明示なし | 該当本文を確認 |
-| IN3 | [INPEX ビジネス総合職職種紹介](https://www.inpex-recruit.com/people/non_tech/) | 明示なし | 該当本文を確認 |
-| NI1 | [任天堂 コーポレートIT 理工系職種紹介](https://www.nintendo.co.jp/jobs/introduction/engineer/soft-it.html) | 明示なし | 該当本文を確認 |
-| NI3 | [任天堂 2028新卒募集要項](https://www.nintendo.co.jp/jobs/recruit/requirements/index.html) | 明示なし | 該当本文を確認 |
-| NI4 | [任天堂 2028新卒選考の流れ](https://www.nintendo.co.jp/jobs/recruit/process/index.html) | 明示なし | 該当本文を確認 |
-| NI2 | [任天堂 ネットワークサービス開発](https://www.nintendo.co.jp/jobs/introduction/engineer/soft-network.html) | 明示なし | 該当本文を確認 |
-| PG1 | [P&G IT部門 情報戦略本部 職種紹介](https://www.pgcareers.com/jp/ja/informationtechnology-r/) | 明示なし | 該当本文を確認 |
-| PG2 | [P&G 2028新卒採用](https://www.pgcareers.com/jp/ja/recent-grads) | 明示なし | 該当本文を確認 |
-| PG3 | [P&G 2028採用案内補助URL](https://www.pgcareers.com/jp/ja/recent-grads/faq) | 明示なし | 該当本文を確認 |
-| TA1 | [タケダのデジタルの取り組み](https://www.takeda.com/jp/about/digital/) | 明示なし | 該当本文を確認 |
-| TA2 | [TJIC開設の公式記事](https://www.takeda.com/jp/our-impact/local-stories/takeda-japan-innovation-center-launch-en/) | 2025-04-15 | 該当本文を確認 |
-| TA3 | [武田薬品 新卒採用](https://www.takeda.com/jp/careers/new-grads/) | 明示なし | 該当本文を確認 |
-| F-SMBC-DS | [データサイエンスコース](https://www.smbc-freshers.com/course07/) | 明示なし | 該当本文を確認 |
-| F-SMBC-ENTRY | [SMBC募集要項](https://www.smbc-freshers.com/job/) | 明示なし | 該当本文を確認 |
-| F-SMBC-AICEO | [AI-CEO開発の舞台裏](https://www.smfg.co.jp/dx_link/article/0228.html) | 2026-03-05 | 該当本文を確認 |
-| F-SMBC-IT | [IT・デジタルコース](https://www.smbc-freshers.com/course06/) | 明示なし | 該当本文を確認 |
-| F-MUFG-AIBOW | [MUFGがAI Nativeな組織をめざす理由](https://www.mufg.jp/profile/strategy/dx/articles/0130/index.html?link_id=top_pickup02) | 2025-10-21 | 該当本文を確認 |
-| F-MUFG-INTERN | [就労型デジタルインターンシップ](https://www.saiyo.bk.mufg.jp/internship/digital/) | 明示なし | 該当本文を確認 |
-| F-MUFG-ROLE | [システム・デジタルコース](https://www.saiyo.bk.mufg.jp/job/system/index.html) | 明示なし | 該当本文を確認 |
-| F-MUFG-DELIVERY | [現場に伴走するコンサルティング＆デリバリーチーム](https://www.mufg.jp/profile/strategy/dx/articles/0135/index.html) | 明示なし | 該当本文を確認 |
-| F-MUFG-SYSINTERN | [システム・デジタルインターンシップ](https://www.saiyo.bk.mufg.jp/internship/system/) | 明示なし | 該当本文を確認 |
-| F-MITSUI-JOB | [デジタル総合戦略部キャリア募集](https://career.mitsui.com/career-jobs/dcs_2401/) | 明示なし | 該当本文を確認 |
-| F-MITSUI-CASE | [生成AIを組み込んだ入札契約業務オペレーション改革](https://pages.awscloud.com/rs/112-TZM-766/images/20241024-AWS-CPG-2-Mitsui.pdf) | 2024-10-24 | 該当本文を確認 |
-| F-MITSUI-DX | [三井物産のDX](https://www.mitsui.com/jp/ja/company/outline/dx_comprehensive/index.html) | 明示なし | 該当本文を確認 |
-| F-MITSUI-ENTRY | [三井物産28卒新卒採用情報](https://career.mitsui.com/recruit/recruit/) | 明示なし | 該当本文を確認 |
-| F-MARU-ROLE | [Career Vision：デジタル・イノベーション部](https://www.marubeni-recruit.com/new-graduate/career-vision/digital-innovation/) | 明示なし | 該当本文を確認 |
-| F-MARU-DECK | [丸紅DI部採用説明資料](https://www.marubeni-recruit.com/pdf/new_graduate_career_vision/digital_innovation.pdf) | 2025 | 該当本文を確認 |
-| F-MARU-CASE | [生成AI×OCRで複雑な受注業務を半自動化](https://www.marubeni.com/jp/digital-innovation/journal/376/) | 2026-01-09 | 検索本文のみ・直接本文未確認 |
-| F-ITO-ORG | [AIXを支える組織・体制](https://www.itochu.co.jp/ja/about/dx/organization/index.html) | 明示なし | 本文確認 |
-| F-ITO-AI | [生成AI活用](https://www.itochu.co.jp/ja/about/dx/ai/index.html) | 明示なし | 本文確認 |
-| F-ITO-ENTRY | [2028年度年間スケジュール](https://career.itochu.co.jp/student/information/annual-schedule.html?njclid=itochu) | 明示なし | 本文確認 |
-| F-SUMI-ORG | [デジタル・AIグループ](https://www.sumitomocorp.com/ja/jp/business/business10) | 明示なし | 本文確認 |
-| F-SUMI-DAIS | [住商デジタル・AI戦略DAIS](https://www.sumitomocorp.com/ja/jp/enrich/contents/0132) | 2026-07-15 | 該当本文を確認 |
-| F-SUMI-ENTRY | [住友商事新卒採用](https://sumitomocorp-recruiting.com/recruit/new-graduate/) | 明示なし | 該当本文を確認 |
-| F-MC-ORG | [三菱商事会社案内2026](https://www.mitsubishicorp.com/jp/ja/about/cguide/pdf/cg2026.pdf) | 2026 | 該当本文を確認 |
-| F-MC-REORG | [2026年度組織再編概要](https://www.mitsubishicorp.com/jp/en/news/release/2025/files/mcpr251219e.pdf) | 2025-12-19 | 該当本文を確認 |
-| F-MC-ENTRY | [三菱商事新卒採用](https://www.career-mc.com/newgraduate/) | 明示なし | 本文確認 |
-| F-TOK-ENTRY | [SPEC IT戦略：27年度募集要項](https://www.saiyou.tokiomarine-nichido.co.jp/recruiting/oubo/specit.html) | 明示なし | 該当本文を確認 |
-| F-TOK-QA | [SPEC IT戦略Q&A](https://www.saiyou.tokiomarine-nichido.co.jp/information/bosyu/sogo_spec_qa2.html) | 明示なし | 該当本文を確認 |
-| F-TOK-ROLE | [東京海上日動コース紹介](https://saiyou.tokiomarine-nichido.co.jp/information/bosyu/) | 明示なし | 該当本文を確認 |
-| F-NIP-ROLE | [日本生命IT戦略コース](https://www.nissay-saiyo.com/works/job/course/sogo03.html) | 明示なし | 該当本文を確認 |
-| F-NIP-ENTRY | [日本生命27新卒要項](https://www.nissay-saiyo.com/data/recruit/newg_index.html) | 明示なし | 本文確認 |
-| F-NIP-CAREER | [第二新卒：IT戦略/社内SE/DX推進](https://hrmos.co/pages/nissay/jobs/98002) | 明示なし | 該当本文を確認 |
-| F-JPX-ENTRY | [JPX募集要項](https://www.jpx-recruit.jp/recruit/requirements/) | 明示なし | 該当本文を確認 |
-| F-JPX-PEOPLE | [DSコース若手社員クロストーク](https://www.jpx-recruit.jp/career/crosstalk03/) | 明示なし | 該当本文を確認 |
-| F-JPX-HR | [JPX社員の活躍に向けて](https://www.jpx.co.jp/corporate/sustainability/jpx-esg/employee/index.html) | 明示なし | 該当本文を確認 |
-| F-MF-ROLE | [三井不動産：ロールと役割](https://www.dx-recruit.mitsuifudosan.co.jp/careers/roles/) | 明示なし | 該当本文を確認 |
-| F-MF-JOB | [三井不動産：ITエキスパート職募集要項](https://www.dx-recruit.mitsuifudosan.co.jp/careers/description/) | 明示なし | 該当本文を確認 |
-| F-MF-AI | [独自AI開発と全社AI推進リーダー](https://www.mitsuifudosan.co.jp/corporate/news/2025/1223/download/20251223.pdf) | 2025-12-23 | 該当本文を確認 |
-| F-MF-NEWGRAD | [三井不動産27新卒募集要項](https://recruit.mitsuifudosan.co.jp/shinsotsu/recruit/requirements/) | 明示なし | 検索本文のみ・直接本文未確認 |
-| F-MF-LEADER | [三井不動産DX戦略](https://www.mitsuifudosan.co.jp/corporate/ir/library/integratedreport/ir2025/dx/) | 2025 | 検索本文のみ・直接本文未確認 |
-| F-MEC-TEAM | [三菱地所：新規デジタル変革・既存事業強化](https://career.mec.co.jp/dx/job/team01.html) | 明示なし | 該当本文を確認 |
-| F-MEC-ROLE | [三菱地所：専任職の職種](https://career.mec.co.jp/dx/occupation/index.html) | 明示なし | 該当本文を確認 |
-| F-MEC-ENTRY | [三菱地所：専任職デジタルIT募集要項](https://career.mec.co.jp/dx/recruit/application.html) | 明示なし | 該当本文を確認 |
-| F-MEC-NEWGRAD | [三菱地所新卒採用](https://fresh.mec.co.jp/) | 明示なし | 検索本文のみ・直接本文未確認 |
-| F-BOJ-ROLE | [日本銀行システム企画・開発](https://www.boj.or.jp/about/recruit/fresh/outline/sub_system.htm) | 明示なし | 本文確認 |
-| F-BOJ-COURSE | [日本銀行のコース制度とキャリア](https://www.boj.or.jp/about/recruit/fresh/information/course.htm) | 明示なし | 本文確認 |
-| F-BOJ-ENTRY | [日本銀行27年度夏募集](https://www.boj.or.jp/about/recruit/fresh/information/point.htm) | 明示なし | 本文確認 |
-| F-GS-ROLE | [GS日本エンジニアリング](https://www.goldmansachs.com/japan/careers/divisions/engineering) | 明示なし | 該当本文を確認 |
-| F-GS-ENTRY | [GS国内28新卒](https://www.goldmansachs.com/japan/careers/students/students-local) | 明示なし | 本文確認 |
-| F-GS-TECH | [GS日本部門紹介](https://www.goldmansachs.com/japan/careers/divisions) | 明示なし | 該当本文を確認 |
-| F-MS-ROLE | [MS日本情報技術](https://www.morganstanley.co.jp/ja/people/students-graduates/resources/business-areas/technology) | 明示なし | 本文確認 |
-| F-MS-ENTRY | [MS東京Technology夏インターン](https://www.morganstanley.co.jp/ja/people/students-graduates/events-programs/2026-technology-summer-analyst-program) | 明示なし | 本文確認 |
-| F-MS-LEADER | [MS日本CIO Hirai社員記事](https://www.morganstanley.co.jp/ja/profiles/s-hirai-managing-director-technology) | 明示なし | 本文確認 |
-| F-JPM-ROLE | [JPM東京Rates Live Risk Lead Software Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787857) | 2026-09-07 | 検索本文のみ・直接本文未確認 |
-| F-JPM-PROG | [JPM Software Engineer Program](https://www.jpmorganchase.com/careers/explore-opportunities/programs/software-engineer-fulltime) | 明示なし | 該当本文を確認 |
-| F-JPM-SEARCH | [JPM28年求人検索](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?keyword=2028) | 明示なし | 検索本文のみ・直接本文未確認 |
-| F-MIZ-AI | [MIZUHO DX 採用情報](https://www.mizuho-fg.co.jp/dx/recruit/index.html) | 明示なし | 該当本文を確認 |
-| F-MIZ-IT | [みずほIT職務紹介](https://www.mizuho-fg.co.jp/saiyou/job/it/index.html) | 明示なし | 該当本文を確認 |
-| F-MIZ-NEWGRAD | [みずほ27年度新卒コース](https://www.mizuho-fg.co.jp/saiyou/group/recruit/course/index.html) | 明示なし | 該当本文を確認 |
-| RANK-ATTACHMENT | ユーザー添付：2026年度 文系就職偏差値 11/1更新（同日チャット添付） | 画像に11/1更新と表記 | image_read |
-| RANK-T | [就職偏差値・就職難易度ランキング2026 全511社](https://techstudywork.jp/ranking) | ページは2026/11/7更新表示、偏差値は2026/6/28更新表示 | ranking_table_and_method |
-| RANK-R-overall | [就活の教科書：文理総合 企業入社難易度表](https://reashu.com/shukatsuhensachi/) | ページは2026/11/25更新表示。基礎調査年の独立確認なし | ranking_table_and_method |
+- **RF1** [PFN 2028年入社 第1期 新卒採用 募集開始](https://www.preferred.jp/ja/news/pr20261102)｜2026-11-30｜本文全体。28卒募集の領域と第1〜4期の日程。個別Talentio要項は本文未取得。
+- **RF2** [AI技術を自社開発。時代をリードし、難題に応える技術者集団の強さ](https://www.preferred.jp/ja/careers/interviews/954)｜2026-11-30｜該当本文。AI Products & Solutionsの担当者2名。技術協働、案件体制、アーキテクト新設とエンジニアの分担を確認。
+- **RF3** [PlantPilot：プラント自動化AIソリューション](https://www.preferred.jp/ja/industries/manufacturing/plantpilot-details)｜2026-11-30｜本文全体。予測モデル・操作最適化・バックテスト等の日本語技術説明。性能主張は企業自身の説明。
+- **RF4** [PFN 新卒採用FAQ](https://www.preferred.jp/ja/careers/faq)｜2026-11-30｜本文全体。応募コースは配属確約ではなく、適性等を踏まえ内定後に決定。
+- **RF5** [ユーザー体験にこだわり、教育プロダクトを成長させるやりがい](https://www.preferred.jp/ja/careers/interviews/618)｜2026-11-30｜本文全体。2023年新卒入社の教育チーム担当者。UI/API/DB・アルゴリズム、生成AI試作と設計運用上の課題。
+- **RF6** [AIプロダクト・ソリューション](https://www.preferred.jp/ja/business/solutions)｜2026-11-30｜該当本文。教育・製造・小売等への自社プロダクト。会社能力と個人の配属を区別。
+- **RR1** [リクルート 新卒データスペシャリストコース](https://www.recruit.co.jp/employment/students/data_specialist/)｜2026-11-30｜公開HTML本文。Web本文403、公開HTMLをcurlで取得して確認。27卒募集は終了。ML・データ基盤等の配属職種を説明。
+- **RR2** [25新卒研修：大規模言語モデルことはじめ](https://blog.recruit.co.jp/data/articles/bootcamp2025_llm/)｜2026-11-30｜本文全体。新卒ML/データエンジニアの実装演習。課題起点の設計、RAG、出力評価と継続改善。
+- **RR3** [リクルート 新卒エンジニアコース](https://www.recruit.co.jp/employment/students/engineer/)｜2026-11-30｜公開HTML本文。公開HTMLをcurlで本文確認。開発からアーキテクト等への経路、27卒受付終了。
+- **RR4** [大規模サービスの問いに向き合う：小久保彰博](https://www.recruit.co.jp/employment/students/people/interview/kokubo/)｜2026-11-30｜公開HTML本文。iOSエンジニアが技術改善・アーキテクチャ設計・意思決定の長期的な答え合わせを説明。現在の担当保証には用いない。
+- **RL1** [Software Engineering Specialist 募集要項](https://www.lycorp.co.jp/ja/recruit/newgrads/engineer/jd0001/)｜2026-11-30｜本文全体。28卒。ML領域は終了。Server-side/Data Engineering等と配属は別。
+- **RL2** [高島空良：新卒4年目でAIエージェント開発のテックリードへ](https://www.lycorp.co.jp/ja/recruit/interview/20890/)｜2026-11-30｜本文全体。Agent iで仮説検証・品質指標・本番実装と企画判断。社員一人の経験で全員の保証ではない。
+- **RL3** [CTOメッセージ：朴イビン](https://www.lycorp.co.jp/ja/technology-design/cto/)｜2026-11-30｜本文全体。ユーザー価値の設計・AIと実装・品質を重視する経営側の方針。職務実績とは区別。
+- **RL4** [Infra Engineering Expert 募集要項](https://www.lycorp.co.jp/ja/recruit/newgrads/engineer/jd0002/)｜2026-11-30｜本文全体。System/Network/Cloud Platformの仕事。Cloud Platform領域だけ募集終了と明記。
+- **RL5** [田口雄規：自社プライベートクラウドの開発・運用](https://www.lycorp.co.jp/ja/recruit/interview/707/)｜2026-11-30｜本文全体。Verdaでのベンチマーク自動化とLinux修正。歴史的実務例で現行組織名へ読み替えない。
+- **P-MS-GRAD** [日本マイクロソフト 新卒募集要項](https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-tech)｜2026-11-30｜本文全体。28卒対象の2026年夏インターン要項。CSA/CSAM・SEを明記。冒頭に本プログラム募集終了とある。別の本選考の現在受付は未確認。
+- **P-MS-CSA** [カスタマーサクセス クラウドソリューションアーキテクト](https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-work-support-tam)｜2026-11-30｜本文全体。技術環境の把握、アーキテクチャ設計・展開、提案・実装、障害対応と技術コミュニティへの還元を説明。
+- **P-MS-COPILOT** [生成AIとともに切り拓く、お客様への貢献と自己成長](https://www.microsoft.com/ja-jp/mscorp/mid-career/interview-mauricio)｜2026-11-30｜本文全体。2025年取材。日本のCopilot CSAが技術説明と人的側面、利用促進計画・施策を担当。組織名称に時点注記あり。
+- **P-MS-ARCH** [AI アーキテクチャ設計を始める](https://learn.microsoft.com/ja-jp/azure/architecture/ai-ml/ai-get-started)｜2026-11-30｜該当本文。公式日本語の参照構成・RAG各段階・評価・セキュリティ・運用へのガイダンス。採用や個人担当の証明ではない。
+- **P-MS-SE** [大手法人技術営業](https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-work-tech-sales)｜2026-11-30｜本文全体。プリセールスSEが営業と連携し、専門的なソリューション提案で国内企業・行政のDXへ関わる。SSP/TSP表記はページ上の職種説明。
+- **P-AWS-SA-GRAD** 【検索本文のみ】[AWS ソリューションアーキテクト 新卒採用](https://aws.amazon.com/jp/careers/newgraduate/solutionsarchitect/)｜2026-11-30｜検索本文のみ・直接未確認。28卒本選考受付開始の表示。直リンクのAmazon求人は404で、ログイン後提出可否は未確認。
+- **P-AWS-SA-JOB** 【検索本文のみ】[2028卒入社 AWS Solution Architect 10503564](https://amazon.jobs/en-gb/jobs/10503564/2028-aws-solution-architect-field-ags-apj-tech-cs)｜2026-11-30｜検索本文のみ・直接未確認。公式検索本文は課題把握・サービス選定・設計・導入までの伴走を説明。直接取得404。現在提出可能とは断定しない。
+- **P-AWS-RAG** [Amazon Kendra / Bedrock のAdvanced RAG精度寄与検証](https://aws.amazon.com/jp/blogs/news/verifying-the-accuracy-contribution-of-advanced-rag-methods-on-rag-systems-built-with-amazon-kendra-and-amazon-bedrock/)｜2026-11-30｜該当本文。AWS JapanのMLパートナーSAによる構成と比較検証。日本語の技術的発信を確認。個人新卒の同分野配属を保証しない。
+- **P-AWS-PROSERVE** [AWS ProServe 新卒採用](https://aws.amazon.com/jp/careers/newgraduate/Proserve/)｜2026-11-30｜本文全体。ML EngineerやCloud Infrastructure Architectなどの社員紹介への導線。イベント日程は未定。28卒当該ML職の現在受付・配属は不明。
+- **P-AWS-ML** [AWS ProServe ML Engineer 社員の声](https://aws.amazon.com/jp/careers/teams/professionalservices/employee2/)｜2026-11-30｜本文全体。2022年新卒入社のML研究出身者が、クラウド基盤・ML・業務アプリの設計構築と課題起点の生成AI活用を説明。独立QAと統合担当が直接本文を再取得して確認。
+- **P-AWS-GRAD** 【検索本文のみ】[AWS Japan 新卒採用](https://aws.amazon.com/jp/careers/newgraduate/)｜2026-11-30｜検索本文のみ・直接未確認。SAで28卒本選考受付開始の表示。Support/ProServeなど他職種の新卒入口も掲載。本文取得ではナビに偏りがあり、公式検索インデックスで該当表示を確認。
+- **P-AWS-SUPPORT** [AWS サポートエンジニアリング](https://aws.amazon.com/jp/careers/teams/supportengineering/)｜2026-11-30｜該当本文。技術問い合わせ、検証・部門連携、キャリア経路を説明。サポートからSA等への異動制度は可能性で、確約ではない。 追補：直接本文も取得し、実践的な技術習得・課題解決の説明を確認。
+- **P-AWS-JOBS-GRADS** [Amazon 新卒向けの職務](https://www.amazon.jobs/content/jp/career-programs/university/jobs-for-grads)｜2026-11-30｜該当本文。SDEとCloud Support Associateを学生・卒業者向けの機会として紹介。グローバル説明であり国内28専用募集の証明ではない。
+- **P-GOOGLE-CE** [AI Customer Engineer, AI Platform, Google Cloud (Japanese)](https://www.google.com/about/careers/applications/jobs/results/94822628547535558-ai-customer-engineer-ai-platform-google-cloud-japanese)｜2026-11-30｜本文全体。東京・経験者。クラウドネイティブ構成6年を要求。AI採用の技術的障壁、デモ、技術GTMと製品チームへの還元を担当。
+- **P-GOOGLE-TOYOTA** [トヨタ：現場がモデル生成できるAIプラットフォームを開発・運用](https://cloud.google.com/blog/ja/topics/customers/toyota-develops-and-operates-its-ai-platform-in-a-hybrid-cloud/?hl=ja)｜2026-11-30｜該当本文。日本語で国内AI基盤内製・ハイブリッドクラウドの具体例。顧客自身の活動で、Googleの希望職務が全工程を担当した証明ではない。 追補：hl=ja付き正規URLで直接本文取得に成功。GKE/Anthos/CI・脆弱性確認の構成まで確認。
+- **P-GOOGLE-FDE** 【検索本文のみ】[Forward Deployed Engineer, Generative AI, Google Cloud (Japanese, English)](https://www.google.com/about/careers/applications/jobs/results/116466339920388806-forward-deployed-engineer-generative-ai-google-cloud-japanese-english?page=12&sort_by=date)｜2026-11-30｜検索本文のみ・直接未確認。公式検索本文で東京の職務とPython/ML5年要件、構築・評価・本番移行を確認。直接取得はJob not found。現在求人の存続は未確認。
+- **P-SF-GRAD** [Salesforce 新卒採用 Futureforce](https://www.salesforce.com/jp/company/careers/university-homepage/)｜2026-11-30｜直接本文＋検索本文。SE、CSG、Marketing Cloud/Data Cloud技術サポートの活動を区別。採用導線あり。卒業年度と現在募集はポータル側確認が必要。 独立QAでは職種タブ部分が抽出不足。SE職務は公式検索本文と一般ページの直接本文を組み合わせて確認。
+- **P-SF-TOKYO** [Agentforce World Tour Tokyo 2026](https://www.salesforce.com/jp/news/press-releases/2026/06/09/agentforce-world-tour-tokyo2026/)｜2026-11-30｜該当本文。国内のホンダ等の顧客事例とCustomer Zero方針を紹介。全ての社員がその設計開発を担当する証明ではない。
+- **P-SF-HELP** [Salesforce HelpでAgentforce日本語サポート開始](https://www.salesforce.com/jp/news/stories/agentforce-on-salesforce-help-japan/)｜2026-11-30｜本文全体。構造化/非構造化データ、トピックとアクション、ガードレール、継続モニタリングを説明。自社運用の具体例。
+- **P-SF-FDE** 【検索本文のみ】[Salesforce Forward Deployed Engineer JR355047](https://salesforce.wd12.myworkdayjobs.com/ja-JP/External_Career_Site/job/Forward-Deployed-Engineer--Multiple-Levels-_JR355047)｜2026-11-30｜検索本文のみ・直接未確認。東京。5年以上の経験者向け。Agentforce/LLMを使い初期構想から導入・継続最適化まで。直接本文抽出なし、公式検索本文で確認。
+- **P-SAP-STAR** 【検索本文のみ】[SAP STAR Digital Customer Engagement Manager 2028Grads](https://jobs.sap.com/job/Tokyo-SAP-Student-Training-and-Rotation-%28STAR%29-Program-Digital-Customer-Engagement-Manager%282028Grads%29-Toky-100-0004/1430643433/)｜2026-11-30｜検索本文のみ・直接未確認。東京、28卒/27秋卒学生向けの技術系STAR。クラウド移行に伴う構成・可用性・セキュリティ・性能・運用課題を説明。直接取得は総合求人へ転送。募集継続・正社員移行条件は未確認。
+- **P-SAP-JOULE** [Joule Studio](https://www.sap.com/japan/products/artificial-intelligence/joule-studio.html)｜2026-11-30｜該当本文。SAP/非SAPシステムにまたがるエージェント・ワークフロー構築、データと業務コンテキスト、運用ガバナンスを公式日本語で説明。製品説明。
+- **P-SAP-TOYOTA** [SAP Japan Customer Award 2025](https://news.sap.com/japan/2026/06/sap-japan-customer-award-2025/)｜2026-11-30｜本文全体。トヨタの人事でSAP FDE枠組みを使いSamurAIのAI新機能本番稼働。SAPエンジニアが現場で共創するアプローチと説明。
+- **P-SAP-ACADEMY** [SAP Academy for Customer Success JAPAN](https://careers.sap.com/job/Tokyo-All-programs-Academy-for-Customer-Success-JAPAN-(Hybrid)-Toky-100-0004/1426534433/)｜2026-11-30｜該当本文。公式検索本文に2027-03入社/2026-11-10選考イベント等。直接取得はposition filled。28新卒用ではない。
+- **P-SAP-ACADEMY-GUIDE** [SAP Academy for Customer Success](https://jobs.sap.com/en/students-and-graduates/academies/academy-for-customer-success/)｜2026-11-30｜該当本文。Solution Advisoryをビジネス知見・技術知見を使う職務として説明。一般要項は通常2–3年経験を想定。国内28新卒の入口とはしない。
+- **P-ORACLE-GRAD** [Oracle 学生・新卒向け](https://www.oracle.com/jp/careers/students-grads/)｜2026-11-30｜本文全体。日本語新卒入口にITコンサル・ソリューションエンジニアを紹介。SEは技術とビジネスを使い営業とニーズを結ぶ。国内28職種別受付は未確認。
+- **P-ORACLE-SE** [Oracle セールスとソリューションエンジニア](https://www.oracle.com/jp/careers/opportunities/sales/)｜2026-11-30｜該当本文。クラウド/DB/アプリ等の営業組織と技術専門家によるビジネス課題対応を紹介。新卒SEの製品配属とは別。
+- **P-ORACLE-MHLW** [厚生労働省、OracleのAIサービスで情報公開等事務を効率化](https://www.oracle.com/jp/news/announcement/ministry-of-health-labour-and-welfare-to-otptimize-information-by-oracle-ai-services-2026-07-07/)｜2026-11-30｜本文全体。意味検索は2026-04稼働。対話RAGは7月稼働目標と記載。Database/OCI/APEX/権限制御まで構成説明。後者の完了は本記事から断定しない。
+- **P-CISCO-GRAD** [Cisco 2028年度新卒本選考](https://www.cisco.com/c/ja_jp/about/careers/new-graduate/cisco-new-graduate-recruitment.html)｜2026-11-30｜本文全体。東京勤務、28年3月まで卒業、ビジネス日本語、就業0–3年未満、全学部。SE/CE/TCEを募集。定員等で予告なく終了あり。
+- **P-CISCO-SE** [Cisco ソリューションズエンジニア職](https://www.cisco.com/c/ja_jp/about/careers/new-graduate/associate-solutions-engineer.html)｜2026-11-30｜本文全体。ビジネス課題把握、IT環境分析、設計・PoC・デモ・提案を担うプリセールス。
+- **P-CISCO-INTERVIEW** [Cisco CX社員インタビュー](https://gblogs.cisco.com/jp/2024/02/interview-with-employees-why-i-chose-cisco/)｜2026-11-30｜本文全体。新卒のCEが実機検証の蓄積で提案力を得た経験、AI研究出身者の導入/運用支援、チーム成果を語る。個人証言で全職場保証ではない。
+- **P-CISCO-HOSPITAL** [Cisco UCS導入事例：春日井市民病院](https://www.cisco.com/c/dam/global/ja_jp/about/case-studies-customer-success-stories/pdf/kasugai-municipal-hospital.pdf)｜2026-11-30｜本文全体。国内病院でUCS/NVIDIA GPU/オープンLLM/データ統合を組み合わせて生成AIサービスを内製運用。Ciscoが構成検証と開発時の技術課題を支援。本人職種の担当保証とは別。
+- **P-CISCO-CE** [Cisco コンサルティングエンジニア職](https://www.cisco.com/c/ja_jp/about/careers/new-graduate/consulting-engineer.html)｜2026-11-30｜本文全体。上流の言語化、要件定義・設計、運用改善、検証・構築支援を日本顧客へ提供。ネットワーク中心にAI/自動化等と協働。
+- **P-CISCO-TCE** [Cisco テクニカルコンサルティングエンジニア職](https://www.cisco.com/c/ja_jp/about/careers/new-graduate/technical-consulting-engineer.html)｜2026-11-30｜本文全体。運用フェーズの高度な障害対応。ログ分析・再現検証で原因特定し、海外開発/サポートと協働。
+- **P-CISCO-TAC** [Cisco TAC社員インタビュー](https://gblogs.cisco.com/jp/2024/03/interview-with-employees-why-i-chose-cisco-vol2/)｜2026-11-30｜該当本文。CXテクニカルアシスタンスセンターの社員による仕事と働き方。
+- **P-AMAZON-SDE** [Amazon International Stores SDE 28/29卒インターン 10503558](https://www.amazon.jobs/en/jobs/10503558/class-of-2028-2029-internship-software-development-engineers-amazon-international-stores)｜2026-11-30｜本文全体。東京、2027夏8–12週。JP Manga/Search/Stores Tech等の日本開発組織。設計開発運用、AI開発支援、CI/CD・オンコール。正社員オファー保証ではない。
+- **P-AMAZON-TOKYO** [Amazon 東京エリア](https://www.amazon.jobs/en/location/tokyo-area-japan)｜2026-11-30｜該当本文。東京の採用一覧・拠点を確認。個別職務/専攻要件は各求人で判断。
+- **P-AMAZON-AS** [Amazon Japan Store Tech Applied Scientists 28卒 10506482](https://amazon.jobs/en/jobs/10506482/class-of-2028-full-time-applied-scientists-amazon-international-stores-amazon-japan-store-tech)｜2026-11-30｜本文全体。東京28卒正社員。ML/LLM・検索/推薦/因果推論・オンライン実験、プロトタイプから本番実装まで。研究/モデル開発の比重がある。
+- **SO1** [ソニーグループ D05 データサイエンティスト＆AIエンジニア DX](https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/coursese/27e/)｜2026-11-30｜該当本文。Generative AIのアーキテクチャ構築・チューニングと事業横断分析を同じ新卒職務で説明。URLは27年度系列。
+- **SO3** [ソニーグループ 職場密着インターン](https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/internship/long-internship/)｜2026-11-30｜該当本文。2026/10/26〜11/5受付のDX2コース。東京で事業課題・AIとプラットフォーム開発運用を体験。現在回受付終了。
+- **SO4** [ソニーグループ 新卒採用](https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/)｜2026-11-30｜該当本文。ソニーグループ株式会社の新卒採用入口。個々の職種や28年度の受付は別確認。
+- **SO2** [ソニーグループ D06 DevSecOpsエンジニア DX](https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/coursese/27f/)｜2026-11-30｜該当本文。Sony account、Sony Data Ocean開発運用、3〜5年後のアーキテクト像、東京勤務を明記。
+- **SU1** [サントリー 2028年新卒採用情報](https://www.suntory.co.jp/recruit/fresh/)｜2026-11-30｜該当本文。D&T部門の募集職務5区分、28応募資格、オープン選考11/9〜12/6 23:59を確認。
+- **SU2** [新技術をビジネスに最適化。グループを牽引するデジタル部門の仕事とは？](https://www.suntory.co.jp/recruit/media/articles/000136.html)｜2026-11-30｜該当本文。内製試作、事業への提案、社内生成AIと研究書類自動生成の当時の実証、学びの還元。旧所属は記事の注意書きを保持。
+- **SU4** [サントリー DXトップインタビュー](https://www.suntory.co.jp/recruit/dx/topinterview/)｜2026-11-30｜該当本文。2026/4デジタル＆AI本部への改称、情報システムとデジタルマーケティング統合。400人のOne Teamと事業価値を説明。
+- **SU3** [ユーザーの声が原動力に。IT未経験からの挑戦](https://www.suntory.co.jp/recruit/media/articles/000134.html)｜2026-11-30｜該当本文。営業システム運用後、EA方針へ異動。要件定義、現場観察、実践プログラミングの意義。2025/4組織変更注記。
+- **SU5** [DX戦略部は大企業の中のベンチャー。自分の手で未来を創る楽しさ](https://www.suntory.co.jp/recruit/media/articles/000023.html)｜2026-11-30｜該当本文。全社DX・デジタル人材育成、新規事業、元コンサルの当事者化の動機。当時の所属・所感。
+- **TO1** [トヨタ デジタル情報通信 2027卒職種紹介](https://recruit.toyota/saiyo/project/course_2027/information_system/)｜2026-11-30｜該当本文。基幹システム、生成AIアプリ、デジタルツインとコネクティッドの企画開発運用を区別。
+- **TO2** [トヨタ 新卒募集要項](https://recruit.toyota/saiyo/info/)｜2026-11-30｜該当本文。本文は27卒資格、28以降卒向け登録導線あり。28の本選考資格確認済みとはしない。
+- **TO3** [TOYOTA Developers Night ソフトウェア開発事例](https://recruit.toyota/project/developersnight/)｜2026-11-30｜該当本文。ソフトウェア実践事例への公式入口。個々の登壇動画は未視聴。
+- **TG1** [東京ガス DX人材の採用](https://www.tokyo-gas.co.jp/recruit/newgrads/dx/index.html)｜2026-11-30｜該当本文。DSとソフトウェアエンジニアリングを別コースで説明、初期デジタル職場。日程は2025/12〜2026/3の過去回。
+- **TG2** [東京ガス 選考領域について](https://www.tokyo-gas.co.jp/recruit/newgrads/work/index.html)｜2026-11-30｜該当本文。基盤/アプリ/AIモデル開発とAIデータ活用の別職務。配属領域変更と出向可能性を明記。
+- **TG3** [東京ガス ソフトウェアエンジニア採用](https://www.tokyo-gas-dx.com/recruitment/engineer/index.html)｜2026-11-30｜該当本文。内製開発・エンジニア組織と案件を紹介する公式専門ページ。
+- **TG4** [東京ガス DXトップメッセージ](https://www.tokyo-gas-dx.com/message/index.html)｜2026-11-30｜該当本文。DX/AIで変革・成長を加速するAIネイティブ企業という経営の方向性。実装実績の代用ではない。
+- **FU1** [富士フイルム 新卒仕事紹介](https://careers.fujifilm.com/graduates/work/)｜2026-11-30｜該当本文。ソフトウェア開発・ITエンジニアリングを明記、医療ITシステムとAIエンジニアリング等へ接続。
+- **FU2** [富士フイルム 新卒採用情報 技術系](https://careers.fujifilm.com/graduates/recruit/)｜2026-11-30｜該当本文。28卒登録表示、技術系制度を確認。個別職種配属と28詳細締切は未確認。
+- **FU3** [REiLI AI Development Platform](https://reili.fujifilm.com/development/index.html)｜2026-11-30｜該当本文。SYNAPSE Creative Spaceの管理・アノテーション・学習・実行、セグメンテーション等の技術構成、日本語限定サービス。
+- **FU5** 【検索本文のみ】[REiLI 技術](https://reili.fujifilm.com/technology/)｜2026-11-30｜検索本文のみ・直接未確認。画像AIとLLMサマリ生成を含む医療ワークフロー応用。
+- **FU4** [ICT戦略部 IT戦略企画立案・推進 アプリ領域](https://js02.jposting.net/fujifilm/u/recruitment/job.phtml?job_code=84)｜2026-11-30｜該当本文。アプリ/データアーキテクチャ策定実装、グループ基幹刷新、現場DX、HD出向。経験者求人。
+- **AJ1** [味の素 職種 デジタル・情報システム](https://www.ajinomoto.co.jp/company/jp/recruit/fresh/work/job-digital.html)｜2026-11-30｜該当本文。DXと情報システムの別職務。IT基盤と基幹の企画設計運用。28マイページへの導線。
+- **AJ2** [味の素 デジタル・情報システム 募集要項](https://www.ajinomoto.co.jp/company/jp/recruit/fresh/recruit/requirements-digital.html)｜2026-11-30｜該当本文。27卒情報システムのみ、27卒DXなしを明記。旧年度要項を28へ流用しない。
+- **AJ3** [味の素グループのDX](https://www.ajinomoto.co.jp/company/jp/aboutus/dx/)｜2026-11-30｜該当本文。全社DXを説明する公式入口。個別職務の手作業比率や配属は未確認。
+- **DI1** [ディスコ 情報システム部Webアプリケーション開発](https://www.disco.co.jp/recruit/information/kyujin/detail.html?id=47)｜2026-11-30｜該当本文。全内製、業務提案から開発運用改善。PHP/Java/Python等、実務3年以上の経験者求人。
+- **DI2** [ディスコ 東京本社新卒採用要項](https://www.disco.co.jp/recruit/information/tokyo/new.html)｜2026-11-30｜該当本文。総合職・新卒制度。現在本文は2027/4以降出社可能、選考2026/1〜2027/1末。28職種配属は未確認。
+- **DI3** 【検索本文のみ】[ディスコ 情報システム部社内SE インフラ/クライアントPC](https://www.disco.co.jp/recruit/information/kyujin/detail.html?id=52)｜2026-11-30｜検索本文のみ・直接未確認。内製化、企画構築運用、AI等の社内開発、2020年新卒入社者紹介。別役割の補助根拠。
+- **EN1** [ENEOS データサイエンス AIによる予測・最適化](https://www.eneos.co.jp/rd/research/digital/data-science.html)｜2026-11-30｜該当本文。LLM/エージェント、配船や配送の最適化、異常検知、独自機械学習支援ツールを説明。
+- **EN2** [ENEOS AIによるプラント自動運転](https://www.eneos.co.jp/rd/research/digital/ai-plant.html)｜2026-11-30｜該当本文。PFN共同開発のAIを川崎製油所原油処理装置で使用。実際の操業への適用。
+- **EN3** [ENEOS 大学・大学院卒募集要項](https://www.eneos.co.jp/recruit/recruit/info_new.html)｜2026-11-30｜該当本文。27卒の研究開発職にAIを含む。27卒IT企画職は募集見送り。28受付は未確認。
+- **IN1** [INPEX AIエンジニア](https://js01.jposting.net/inpex/u/job.phtml?job_code=237)｜2026-11-30｜該当本文。AI・データ活用推進G。課題再定義、技術選択、実装、本番運用、横展開。Python/SQL/API実務5年以上。
+- **IN2** [INPEX デジタル戦略](https://www.inpex.com/business/technology/dx/)｜2026-11-30｜該当本文。データを前提に業務再設計、AI活用・デジタルアカデミー。
+- **IN3** [INPEX ビジネス総合職職種紹介](https://www.inpex-recruit.com/people/non_tech/)｜2026-11-30｜該当本文。情報システムの導入とグローバルIT戦略を説明。28卒登録導線あり。個別AI求人への新卒応募保証なし。
+- **NI1** [任天堂 コーポレートIT 理工系職種紹介](https://www.nintendo.co.jp/jobs/introduction/engineer/soft-it.html)｜2026-11-30｜該当本文。Java内製/パッケージ/SaaSの選択と運用改善、業務横断、国内新卒京都配属予定。
+- **NI3** [任天堂 2028新卒募集要項](https://www.nintendo.co.jp/jobs/recruit/requirements/index.html)｜2026-11-30｜該当本文。2025/4〜2028/3卒かつ28/4/1入社可能。理工系にネットワークとコーポレートIT。
+- **NI4** [任天堂 2028新卒選考の流れ](https://www.nintendo.co.jp/jobs/recruit/process/index.html)｜2026-11-30｜該当本文。理工系第1回ES2026/12/15正午〜2027/1/6正午、日本時間。職種ごと案内。
+- **NI2** [任天堂 ネットワークサービス開発](https://www.nintendo.co.jp/jobs/introduction/engineer/soft-network.html)｜2026-11-30｜該当本文。データ分析基盤のクラウド設計開発運用とデータの意味、事業者との協働を説明。
+- **PG1** [P&G IT部門 情報戦略本部 職種紹介](https://www.pgcareers.com/jp/ja/informationtechnology-r/)｜2026-11-30｜該当本文。プロダクトマネージャー、DS/DE、マーケティングテクノロジストの差を説明。コーディングより課題解決・プロセス・リーダーシップを期待。
+- **PG2** [P&G 2028新卒採用](https://www.pgcareers.com/jp/ja/recent-grads)｜2026-11-30｜該当本文。職種別原則1職種、ITの紹介と28本選考導線、冬締切1/7。列挙職種は夏採用予定表記なので冬のIT枠は別確認。
+- **PG3** [P&G 2028採用案内補助URL](https://www.pgcareers.com/jp/ja/recent-grads/faq)｜2026-11-30｜該当本文。直接取得本文は1/7でmainと一致。検索表示の旧1/13は採用しない。
+- **TA1** [タケダのデジタルの取り組み](https://www.takeda.com/jp/about/digital/)｜2026-11-30｜該当本文。日本語でDD&Tと事業部がユースケースを創出実装、ICCが実証から実装、東京TJICを説明。研究だけでない事業横断。
+- **TA2** [TJIC開設の公式記事](https://www.takeda.com/jp/our-impact/local-stories/takeda-japan-innovation-center-launch-en/)｜2026-11-30｜該当本文。2025/3東京グローバル本社でTJIC開設。日本事業をAI・ビッグデータ・デジタルソリューションで支える。本文英語。
+- **TA3** [武田薬品 新卒採用](https://www.takeda.com/jp/careers/new-grads/)｜2026-11-30｜該当本文。28登録入口あり。募集職務本文は27の研究/GMS/MR等。DD&T直接新卒コースを確認できず。
+- **F-SMBC-DS** [データサイエンスコース](https://www.smbc-freshers.com/course07/)｜2026-11-30｜該当本文。事業課題の特定・分析・施策化、データ整備、システム企画、ガバナンス、他部門協働を説明。
+- **F-SMBC-ENTRY** [SMBC募集要項](https://www.smbc-freshers.com/job/)｜2026-11-30｜該当本文。コース別仕事内容とデータマネジメント部への配属対象を掲載。27/28卒MyPageを分離。 募集本文の学位取得要件は2027/9末。28卒MyPageの存在を28本選考要項と同一視しない。
+- **F-SMBC-AICEO** [AI-CEO開発の舞台裏](https://www.smfg.co.jp/dx_link/article/0228.html)｜2026-11-30｜該当本文。RAG・プロンプト設計、安全性評価と運用改善、企画・データ・システム部門の協働を具体化。
+- **F-SMBC-IT** [IT・デジタルコース](https://www.smbc-freshers.com/course06/)｜2026-11-30｜該当本文。IT戦略企画実行、Trunk/Olive等のデジタルサービス創出、プロジェクト推進を説明。
+- **F-MUFG-AIBOW** [MUFGがAI Nativeな組織をめざす理由](https://www.mufg.jp/profile/strategy/dx/articles/0130/index.html?link_id=top_pickup02)｜2026-11-30｜該当本文。AI・データ推進GrのAI-bow開発・全行利用と担当者の仕事を説明。 基盤開発は経験者、新卒の担当例は教育・利用分析等。
+- **F-MUFG-INTERN** [就労型デジタルインターンシップ](https://www.saiyo.bk.mufg.jp/internship/digital/)｜2026-11-30｜該当本文。夏期の現場配属として生成AI企画実装、与信モデル、業務改革、全行実装へのPoCを具体化。 掲載回は2026/6/2応募終了、8–9月実施。
+- **F-MUFG-ROLE** [システム・デジタルコース](https://www.saiyo.bk.mufg.jp/job/system/index.html)｜2026-11-30｜該当本文。システム設計開発運用、プロジェクト管理、デジタル企画、データサイエンスを区別。
+- **F-MUFG-DELIVERY** [現場に伴走するコンサルティング＆デリバリーチーム](https://www.mufg.jp/profile/strategy/dx/articles/0135/index.html)｜2026-11-30｜該当本文。40超の本部各部に対する要件整理から実装・定着、社内変革と異なる専門性の協働。
+- **F-MUFG-SYSINTERN** [システム・デジタルインターンシップ](https://www.saiyo.bk.mufg.jp/internship/system/)｜2026-11-30｜該当本文。金融基幹システム構築ワーク、要件整理・設計検討。新卒の職務理解入口。
+- **F-MITSUI-JOB** [デジタル総合戦略部キャリア募集](https://career.mitsui.com/career-jobs/dcs_2401/)｜2026-11-30｜該当本文。DX R&D、DX価値創造、データマネジメント、基盤PM等の機能と現行組織を説明。新卒求人ではない。
+- **F-MITSUI-CASE** [生成AIを組み込んだ入札契約業務オペレーション改革](https://pages.awscloud.com/rs/112-TZM-766/images/20241024-AWS-CPG-2-Mitsui.pdf)｜2026-11-30｜該当本文。三井物産デジタルテクノロジー戦略室の社員によるAWS講演資料。技術調査検証から入札書解析アプリ開発を説明。
+- **F-MITSUI-DX** [三井物産のDX](https://www.mitsui.com/jp/ja/company/outline/dx_comprehensive/index.html)｜2026-11-30｜該当本文。実ビジネスとデジタル技術人材をつなぐDXビジネス人材、現場OT×AI/IoT等の戦略。
+- **F-MITSUI-ENTRY** [三井物産28卒新卒採用情報](https://career.mitsui.com/recruit/recruit/)｜2026-11-30｜該当本文。2028年9月までの学位取得見込み、4/10月入社、28卒選考情報を掲載。専用技術配属保証とは別。
+- **F-MARU-ROLE** [Career Vision：デジタル・イノベーション部](https://www.marubeni-recruit.com/new-graduate/career-vision/digital-innovation/)｜2026-11-30｜該当本文。データ分析モデル・サービス開発、PoC、技術調査、デジタル提案実行を配属業務に明記。本文の卒業期限は2027/7。
+- **F-MARU-DECK** [丸紅DI部採用説明資料](https://www.marubeni-recruit.com/pdf/new_graduate_career_vision/digital_innovation.pdf)｜2026-11-30｜該当本文。26頁の採用説明資料。CoEの内製型開発・PDCA、生成AI業務エージェント、教育・事業化の役割を確認。該当頁中心、全頁精読とはしない。
+- **F-MARU-CASE** 【検索本文のみ】[生成AI×OCRで複雑な受注業務を半自動化](https://www.marubeni.com/jp/digital-innovation/journal/376/)｜2026-11-30｜検索本文のみ・直接未確認。丸紅ロジスティクスの実務での現場とのフィードバックを記載。直取得403のため検索本文確認に限定。
+- **F-ITO-ORG** [AIXを支える組織・体制](https://www.itochu.co.jp/ja/about/dx/organization/index.html)｜2026-11-30｜本文全体。IT・デジタル戦略部、内製型の生成AIラボとITC BICCを明示。
+- **F-ITO-AI** [生成AI活用](https://www.itochu.co.jp/ja/about/dx/ai/index.html)｜2026-11-30｜本文全体。専用環境と経営支援AIプラットフォーム、素材提案と投資支援の具体用途を説明。
+- **F-ITO-ENTRY** [2028年度年間スケジュール](https://career.itochu.co.jp/student/information/annual-schedule.html?njclid=itochu)｜2026-11-30｜本文全体。総合職の国内・海外大学向け冬春インターン経由の選考を記載。ラボ配属保証なし。
+- **F-SUMI-ORG** [デジタル・AIグループ](https://www.sumitomocorp.com/ja/jp/business/business10)｜2026-11-30｜本文全体。デジタルSBU、デジタル戦略推進部、IT企画推進部と、SCSK等との社会実装協働を説明。
+- **F-SUMI-DAIS** [住商デジタル・AI戦略DAIS](https://www.sumitomocorp.com/ja/jp/enrich/contents/0132)｜2026-11-30｜該当本文。社長・デジタルAIグループCEOが事業価値とSCSK協業、実装経験を重視する認定制度を説明。
+- **F-SUMI-ENTRY** [住友商事新卒採用](https://sumitomocorp-recruiting.com/recruit/new-graduate/)｜2026-11-30｜該当本文。ページ本文は27入社案内、ナビに28卒登録導線。一般新卒と希望部門配属は別。
+- **F-MC-ORG** [三菱商事会社案内2026](https://www.mitsubishicorp.com/jp/ja/about/cguide/pdf/cg2026.pdf)｜2026-11-30｜該当本文。2026/7組織にAI・IT戦略部、AIソリューションTFを掲載。社長のAIと産業知見を組み合わせる方針。
+- **F-MC-REORG** [2026年度組織再編概要](https://www.mitsubishicorp.com/jp/en/news/release/2025/files/mcpr251219e.pdf)｜2026-11-30｜該当本文。AI・IT戦略部を基盤開発・展開も含めて全社AI導入を加速する役割と説明。AIソリューションTFとは別。
+- **F-MC-ENTRY** [三菱商事新卒採用](https://www.career-mc.com/newgraduate/)｜2026-11-30｜本文全体。28年度総合職・バックオフィス選考への公式導線。AI専門部門配属の保証は未確認。
+- **F-TOK-ENTRY** [SPEC IT戦略：27年度募集要項](https://www.saiyou.tokiomarine-nichido.co.jp/recruiting/oubo/specit.html)｜2026-11-30｜該当本文。IT部門（グループIT会社を含む）への初期配属、IT戦略・開発推進・技術調査。対象27卒。
+- **F-TOK-QA** [SPEC IT戦略Q&A](https://www.saiyou.tokiomarine-nichido.co.jp/information/bosyu/sogo_spec_qa2.html)｜2026-11-30｜該当本文。若年次から開発・プロジェクトリーダーを経験し、本人適性による継続IT/異動の選択肢を説明。
+- **F-TOK-ROLE** [東京海上日動コース紹介](https://saiyou.tokiomarine-nichido.co.jp/information/bosyu/)｜2026-11-30｜該当本文。IT/AI/クラウドを活用する開発、経営課題に対するIT戦略企画を担う。
+- **F-NIP-ROLE** [日本生命IT戦略コース](https://www.nissay-saiyo.com/works/job/course/sogo03.html)｜2026-11-30｜該当本文。IT領域初期配属確約、全社横断企画開発、事業部門・IT子会社を含む育成。
+- **F-NIP-ENTRY** [日本生命27新卒要項](https://www.nissay-saiyo.com/data/recruit/newg_index.html)｜2026-11-30｜本文全体。27年度IT戦略コースと28インターンの導線を区別して掲載。
+- **F-NIP-CAREER** [第二新卒：IT戦略/社内SE/DX推進](https://hrmos.co/pages/nissay/jobs/98002)｜2026-11-30｜該当本文。IT企画・要件定義・UAT・開発管理、AI基盤とAI推進室を説明。一方システム開発はベンダー委託と明記。対象は社会人3〜5年。
+- **F-JPX-ENTRY** [JPX募集要項](https://www.jpx-recruit.jp/recruit/requirements/)｜2026-11-30｜該当本文。DSはデジタルソリューション、IT領域特定育成。28MyPageがあるが要項の年度・当該回は別。
+- **F-JPX-PEOPLE** [DSコース若手社員クロストーク](https://www.jpx-recruit.jp/career/crosstalk03/)｜2026-11-30｜該当本文。ITビジネス/開発部署でのアプリ・デリバティブシステム、J-LAKEを紹介。生命科学・脳生命統御科学専攻修了者も掲載。
+- **F-JPX-HR** [JPX社員の活躍に向けて](https://www.jpx.co.jp/corporate/sustainability/jpx-esg/employee/index.html)｜2026-11-30｜該当本文。基幹/情報系開発運用を対象とするDSコース、業務とITをつなぐ人材育成を説明。
+- **F-MF-ROLE** [三井不動産：ロールと役割](https://www.dx-recruit.mitsuifudosan.co.jp/careers/roles/)｜2026-11-30｜該当本文。DXコンサル、社内基幹系システムPM、顧客系PM、PdMを明確に分けて説明。
+- **F-MF-JOB** [三井不動産：ITエキスパート職募集要項](https://www.dx-recruit.mitsuifudosan.co.jp/careers/description/)｜2026-11-30｜該当本文。DXコンサルはAI業務構想・PoC・定着。システム開発系には募集休止表示もある。経験者要件。
+- **F-MF-AI** [独自AI開発と全社AI推進リーダー](https://www.mitsuifudosan.co.jp/corporate/news/2025/1223/download/20251223.pdf)｜2026-11-30｜該当本文。内製AI環境のプロダクト運用、部門別カスタムGPT、AIリーダーを説明。2025年末時点の数と将来目標は別。
+- **F-MF-NEWGRAD** 【検索本文のみ】[三井不動産27新卒募集要項](https://recruit.mitsuifudosan.co.jp/shinsotsu/recruit/requirements/)｜2026-11-30｜検索本文のみ・直接未確認。本体総合職等の27年度要項。ITエキスパートの直接新卒採用とは異なる。
+- **F-MF-LEADER** 【検索本文のみ】[三井不動産DX戦略](https://www.mitsuifudosan.co.jp/corporate/ir/library/integratedreport/ir2025/dx/)｜2026-11-30｜検索本文のみ・直接未確認。DX担当役員がリアルとデジタルの事業変革と人材・システム刷新を説明。
+- **F-MEC-TEAM** [三菱地所：新規デジタル変革・既存事業強化](https://career.mec.co.jp/dx/job/team01.html)｜2026-11-30｜該当本文。SoR、BPR、UX、データアナリティクス等のチームを区別し、AI活用基盤も記載。
+- **F-MEC-ROLE** [三菱地所：専任職の職種](https://career.mec.co.jp/dx/occupation/index.html)｜2026-11-30｜該当本文。SoEアプリ企画PM/PL、SoR、データサイエンティスト等を区別。職務には実務経験要件。
+- **F-MEC-ENTRY** [三菱地所：専任職デジタルIT募集要項](https://career.mec.co.jp/dx/recruit/application.html)｜2026-11-30｜該当本文。専任職採用の入口。総合職新卒とは別。
+- **F-MEC-NEWGRAD** 【検索本文のみ】[三菱地所新卒採用](https://fresh.mec.co.jp/)｜2026-11-30｜検索本文のみ・直接未確認。一般/グローバル28新卒導線。専任IT職への新卒配属保証ではない。
+- **F-BOJ-ROLE** [日本銀行システム企画・開発](https://www.boj.or.jp/about/recruit/fresh/outline/sub_system.htm)｜2026-11-30｜本文全体。システム情報局が日銀ネット、政策/組織業務の開発・運行。技術選定と構成・設計製造テストを説明。
+- **F-BOJ-COURSE** [日本銀行のコース制度とキャリア](https://www.boj.or.jp/about/recruit/fresh/information/course.htm)｜2026-11-30｜本文全体。2028年度から総合/特定の2コースへ再編計画。特定コースに統計・情報技術を記載。
+- **F-BOJ-ENTRY** [日本銀行27年度夏募集](https://www.boj.or.jp/about/recruit/fresh/information/point.htm)｜2026-11-30｜本文全体。旧制度SE募集と2028年制度移行の注意を掲載。27夏回を28受付としない。
+- **F-GS-ROLE** [GS日本エンジニアリング](https://www.goldmansachs.com/japan/careers/divisions/engineering)｜2026-11-30｜該当本文。自社開発運用、東京拠点のアジア支援と、仕様調査から運用までのソフトウェア開発全工程。
+- **F-GS-ENTRY** [GS国内28新卒](https://www.goldmansachs.com/japan/careers/students/students-local)｜2026-11-30｜本文全体。Engineeringを募集部門に明記。2027/8〜2028/7卒、締切2026/11/5 23:59。
+- **F-GS-TECH** [GS日本部門紹介](https://www.goldmansachs.com/japan/careers/divisions)｜2026-11-30｜該当本文。Engineeringと証券・投資銀行等を別部門として紹介。
+- **F-MS-ROLE** [MS日本情報技術](https://www.morganstanley.co.jp/ja/people/students-graduates/resources/business-areas/technology)｜2026-11-30｜本文全体。ApplicationとInfrastructureの開発運用、言語、クラウド・コンテナ・API等を明示。
+- **F-MS-ENTRY** [MS東京Technology夏インターン](https://www.morganstanley.co.jp/ja/people/students-graduates/events-programs/2026-technology-summer-analyst-program)｜2026-11-30｜本文全体。2027/9〜2028/7卒国内大学・院対象、東京実務10週。2026/5/7締切済み。
+- **F-MS-LEADER** [MS日本CIO Hirai社員記事](https://www.morganstanley.co.jp/ja/profiles/s-hirai-managing-director-technology)｜2026-11-30｜本文全体。新卒→運用・導入・統合→アジア責任者→CIOの経験と、点を結び全体像を作る仕事。
+- **F-JPM-ROLE** 【検索本文のみ】[JPM東京Rates Live Risk Lead Software Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787857)｜2026-11-30｜検索本文のみ・直接未確認。東京でPythonの低遅延高可用性のリスク・PnL系を開発運用する経験者求人。本文直取得不可、検索本文。
+- **F-JPM-PROG** [JPM Software Engineer Program](https://www.jpmorganchase.com/careers/explore-opportunities/programs/software-engineer-fulltime)｜2026-11-30｜該当本文。global新卒SEは設計構築テスト改善、AI補助開発、2年育成。日本採用・配属保証とは別。
+- **F-JPM-SEARCH** 【検索本文のみ】[JPM28年求人検索](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?keyword=2028)｜2026-11-30｜検索本文のみ・直接未確認。東京28の別職種はあるが、この検索ではJapan SEPを確認できず。
+- **F-MIZ-AI** [MIZUHO DX 採用情報](https://www.mizuho-fg.co.jp/dx/recruit/index.html)｜2026-11-30｜該当本文。FG AIエンジニア、PM、AIテックリード、クラウド等を明確に区別。日本語の内製AI・共通基盤・全社業務変革。
+- **F-MIZ-IT** [みずほIT職務紹介](https://www.mizuho-fg.co.jp/saiyou/job/it/index.html)｜2026-11-30｜該当本文。課題ヒアリングからシステム企画設計構築運用、半年の育成、事業戦略への関与を説明。
+- **F-MIZ-NEWGRAD** [みずほ27年度新卒コース](https://www.mizuho-fg.co.jp/saiyou/group/recruit/course/index.html)｜2026-11-30｜該当本文。当該本文は27年度。旧MHRTとの2026/4合併注記あり。新卒入口とキャリア職務を混ぜない。
+- **RANK-ATTACHMENT** ユーザー添付：2026年度 文系就職偏差値 11/1更新（チャット添付）｜2026-11-30｜image_read。同日チャット添付。出典媒体と算定法は画像内では未確認。参考例であり唯一の選定表ではない。
+- **RANK-T** [就職偏差値・就職難易度ランキング2026 全511社](https://techstudywork.jp/ranking)｜2026-11-30｜ranking_table_and_method。編集部が公開情報を参考に付ける目安。計算式による偏差値ではない。Accenture65。同一資料内の相対比較に限定。
+- **RANK-R-overall** [就活の教科書：文理総合 企業入社難易度表](https://reashu.com/shukatsuhensachi/)｜2026-11-30｜ranking_table_and_method。同ページの総合表は採用大学の入試難易度に基づく指標を引用。Accenture60.9。他の業界別表や編集部の就職偏差値とは混ぜない。原資料へのアクセスはrobots制約。
+- **V2R001** [PFN：ソリューションアーキテクトとエンジニアの分担](https://www.preferred.jp/ja/careers/interviews/954)｜2026-12-01｜該当本文。技術選定・要件定義を担うSAを新設。小規模チームの製造業設計効率化例があり、全社経営変革の完了例ではない。2026/6/4外部掲載記事を公式転載。
+- **V2R002** [PFN：2028年新卒採用](https://www.preferred.jp/ja/news/pr20261102)｜2026-12-01｜該当本文。エンジニア・リサーチャー募集。第1期11/30終了、第2期12/20 23:59、第3期1/31、第4期2/28。SA専用新卒採用は確認していない。
+- **V2R003** [PFN：PlantPilot](https://www.preferred.jp/ja/industries/manufacturing/plantpilot-details)｜2026-12-01｜該当本文。操業データと運転ノウハウから予測し操作を最適化するプラント自動運転AI。制御の刷新であり会社全体の方針転換とは別。
+- **V2R004** [PFN：教育プロダクトの新卒エンジニア](https://www.preferred.jp/ja/careers/interviews/618)｜2026-12-01｜該当本文。2023新卒が教育機能の企画設計実装を担当し、生成AI教育サービスは試作段階と説明。
+- **V2R005** [リクルート：データ推進室部長と事業の当事者性](https://blog.recruit.co.jp/data/articles/interview5/)｜2026-12-01｜該当本文。事業目的から課題を定義し、投資判断や営業優先順位をデータで支える考えと例。部長の経験を全新卒の権限へ一般化しない。
+- **V2R006** [リクルート：データスペシャリスト新卒職務](https://www.recruit.co.jp/employment/students/data_specialist/)｜2026-12-01｜公開HTML本文。DSは意思決定・戦略推進とモデル実装、MLEは短中期施策と開発、DEは分析基盤運営等。27卒受付終了、28受付未確認。web403後curlで公開HTML本文取得。
+- **V2R007** [リクルート：飲食データ案件の立上げと発展](https://blog.recruit.co.jp/data/articles/interview8/)｜2026-12-01｜該当本文。2019新卒の社員が推薦案件を提案し、事業側と協働して検索基盤等へ拡張した経験。現在の責任者職と初年度の役割は別。
+- **V2R008** [リクルート：エンジニア新卒職務](https://www.recruit.co.jp/employment/students/engineer/)｜2026-12-01｜公開HTML本文。開発職初期配属、将来アーキテクト/PM/BA等。27受付終了、28不明。公開HTMLをcurlで本文再読。
+- **V2R009** [リクルート：ネイティブアプリ社員](https://www.recruit.co.jp/employment/students/people/interview/kokubo/)｜2026-12-01｜公開HTML本文。アプリUXと開発生産性改善の例。企画と技術方針の判断があるが全社戦略の決定とは別。公開HTMLをcurlで本文再読。
+- **V2R010** [LINEヤフー：若手によるAIエージェント開発](https://www.lycorp.co.jp/ja/recruit/interview/20890/)｜2026-12-01｜該当本文。2023新卒の4年目テックリード。設計実装・品質評価・案件判断を説明。取材2026/9、役割やサービス名は取材当時。
+- **V2R011** [LINEヤフー：Software Engineering Specialist](https://www.lycorp.co.jp/ja/recruit/newgrads/engineer/jd0001/)｜2026-12-01｜該当本文。28入社要件、ML領域のみ募集終了、適性配属。Server-sideの募集表示はAI担当保証と別。
+- **V2R012** [LINEヤフー：Infra Engineering Expert](https://www.lycorp.co.jp/ja/recruit/newgrads/engineer/jd0002/)｜2026-12-01｜該当本文。28要件。システム/ネットワークの設計構築運用自動化。CloudPlatform領域終了。
+- **V2R013** [LINEヤフー：全社AI戦略と組織変革](https://www.lycorp.co.jp/ja/story/20260220/ai_policy.html)｜2026-12-01｜公開HTML本文。経営戦略CBU責任者が旧生成AI統括の機能を2025/10経営戦略部門へ統合したと説明。業務再設計、人材・ツール制度と連携。全社利用の普及と変革完成を区別。web一部取得後curlで本文全体再読。
+- **V2R014** [LINEヤフー：社内AI推進担当の仕事](https://www.lycorp.co.jp/ja/story/20260707/ai_transformation.html)｜2026-12-01｜該当本文。CTOドメインAI CBU AI Strategy & EnablementユニットAI推進ディビジョンの担当者による教育・利用環境・情報集約の実例。経営戦略部門とは同一職務に合成しない。
+- **V2R015** [LINEヤフー：CTOメッセージ](https://www.lycorp.co.jp/ja/technology-design/cto/)｜2026-12-01｜該当本文。AIとデータでサービス横断のユーザー体験を再設計する方針。会社方針は個人の戦略権限証拠ではない。
+- **V2R016** [FR：デジタル業務改革サービス部の学生実務体験](https://www.fastretailing.com/employment/contents/ja/fastretailing/jp/gfs/events/global-business-internship/)｜2026-12-01｜該当本文。業務・システムの定義から活用まで横断的に担当し中核は内製。AIとEC等の学生実務。掲載IT回締切2026/6/15・8-10月実施は経過済み。部署横断型12月予定をIT部署回の受付と混ぜない。
+- **V2R017** [FR：人材確保と育成](https://www.fastretailing.com/jp/sustainability/employee/training.html)｜2026-12-01｜該当本文。グループ一括採用とデジタル/IT高度専門人材の新卒採用方針。28専門枠の現在受付や法人・配属確約とは別。
+- **V2R018** [Google FDE：Trustpilotの生成AI基盤刷新](https://cloud.google.com/blog/topics/customers/how-trustpilot-built-a-real-time-architecture-for-data-enrichment-using-gemma)｜2026-12-01｜該当本文。Google FDEと顧客技術者の共同執筆。Gemma調整・ストリーミング推論構成を解説する海外顧客例。日本の求人・配属の証明ではない。
+- **V2R019** [Google FDE：業務システム連携エージェント](https://cloud.google.com/blog/topics/developers-practitioners/how-to-build-onboarding-agents-with-gemini-enterprise)｜2026-12-01｜該当本文。FDEがADKと業務連携を用いたオンボーディングの実装構成を解説。説明用例であり顧客全社改革の実績とはしない。
+- **V2I001** [Sony D05 データサイエンティスト＆AIエンジニア](https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/coursese/27e/)｜2026-12-01｜該当本文。事業横断分析、生成AIアーキテクチャ、数年のAIオペレーション改革。3-5年後は分析PJリードと事業社員とのクロス分析。
+- **V2I002** [Sony D06 DevSecOpsエンジニア](https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/coursese/27f/)｜2026-12-01｜該当本文。Sony accountとSony Data Oceanのグループ横断プラットフォーム開発運用。規模は大きいが職務の中心は基盤。
+- **V2I004** [Sony Group新卒採用](https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/)｜2026-12-01｜該当本文。28マイページ登録あり。公開D05/D06詳細は27系列で28受付や専門配属を保証しない。
+- **V2I005** [サントリー デジタル＆AI本部長 宮脇潤治インタビュー](https://www.suntory.co.jp/recruit/dx/topinterview/)｜2026-12-01｜該当本文。2026/4デジタルマーケティングと情報システム統合・約400人横断型へ。事業と変革プランを描き実行。AI民主化と各VC高度化を区別。生活者AIによる商品アイデア検証を紹介。
+- **V2I006** [サントリー2028新卒募集要項](https://www.suntory.co.jp/recruit/fresh/)｜2026-12-01｜該当本文。28D&TのDX戦略企画、新事業開発、DS/AI、IT、先端技術等の職務。DX戦略は各事業戦略に基づく。11/9-12/6 23:59のES受付表示。
+- **V2I007** [生成AIの活用を任された新人が語るD&T職](https://www.suntory.co.jp/recruit/media/articles/000153.html)｜2026-12-01｜本文全体。新人が事業ヒアリング・生成AI技術検証・課題抽出・活用方法整理。本人は技術を生むより使うことへ関心。2025/4組織変更注記あり、現部署保証ではない。
+- **V2I008** [新技術をビジネスに最適化](https://www.suntory.co.jp/recruit/media/articles/000136.html)｜2026-12-01｜該当本文。自ら試作して事業へ提案。生成AIの研究文書自動作成は2023年時点で実用化間近。旧先端技術GのPoCと2万人NW刷新を紹介。
+- **V2I009** [ユーザーの声が原動力に。IT未経験からの挑戦](https://www.suntory.co.jp/recruit/media/articles/000134.html)｜2026-12-01｜該当本文。共通基盤の将来構造、支払システム要件定義など企画事例と、入社後営業システム運用の経験を紹介。プログラミング経験が技術判断に有用との説明。
+- **V2I010** [DX戦略部は大企業の中のベンチャー](https://www.suntory.co.jp/recruit/media/articles/000023.html)｜2026-12-01｜該当本文。2021当時全社DX戦略・人材育成と新規デジタル事業を担当。外食部門と提供価値・事業モデル検討。職務・所属は取材当時と明記。
+- **V2I011** [トヨタ2027 デジタル情報通信](https://recruit.toyota/saiyo/project/course_2027/information_system/)｜2026-12-01｜該当本文。開発生産販売の変革と企画開発運用、デジタルツイン・生成AI・車両起点データ連携を列挙。コネクティッドサービスの新価値と基盤の職務を区別。
+- **V2I012** [トヨタ デジタル変革推進部 AI・クラウド技術者](https://recruit.toyota/interview/120/)｜2026-12-01｜該当本文。2024キャリア入社者がAI基盤・コンタクトセンター回答支援・新技術検証の3PJ。POとして取りまとめ、現場の試用と改善。新卒事例ではない。
+- **V2I013** [トヨタ新卒募集要項](https://recruit.toyota/saiyo/info/)｜2026-12-01｜該当本文。28登録導線あるが資格本文は国内2027/3、海外2027/9まで。博士は通年キャリア採用の説明。28専用職務受付は未確認。
+- **V2I014** [東京ガス ソフトウェアエンジニア採用](https://www.tokyo-gas-dx.com/recruitment/engineer/index.html)｜2026-12-01｜本文全体。事業部所属プロダクト開発とDX推進部デジタル開発G(CoE)の2フィールド。後者は全社横断支援。脱炭素経営支援サービスに事業と8名スクラムで実装参画。
+- **V2I015** [東京ガスCDOトップメッセージ](https://www.tokyo-gas-dx.com/message/index.html)｜2026-12-01｜本文全体。CDO本文名清水精太（画像alt旧名と差あり）。全ビジネスプロセスへのAI・内製外販の方向、2023全社チャット/2024AIGNIS独自開発。方針と完了実績を分ける。
+- **V2I016** [東京ガス新卒 DX人材採用](https://www.tokyo-gas.co.jp/recruit/newgrads/dx/index.html)｜2026-12-01｜本文全体。DS/ソフトウェア2コース、初期デジタル職場。DSはデータAI活用と基盤、開発は基盤/アプリ/AIモデル。日程2025/12-2026/3の旧回。
+- **V2I017** [富士フイルム C-DX-01 ICT戦略部 IT戦略企画立案・推進(アプリ領域)](https://js02.jposting.net/fujifilm/u/recruitment/job.phtml?job_code=84)｜2026-12-01｜本文全体。グローバル基幹統合・データ活用の戦略策定実装、M&A方針やガバナンス。PL/PM経験必須、経験5年以上望ましい。富士フイルム採用後HD出向。
+- **V2I018** [富士フイルムDX推進体制](https://holdings.fujifilm.com/ja/about/dx/structure)｜2026-12-01｜本文全体。CEO議長/CDO副議長DX戦略会議。各事業DXチームとICT・経営企画・人事の横断支援。意思決定機関と各個人の権限は別。
+- **V2I019** [富士フイルム新卒仕事紹介](https://careers.fujifilm.com/graduates/work/)｜2026-12-01｜該当本文。医療ITソフト開発、ITエンジニアリング等。企業活動全般へ情報科学・DS・AI研究開発を応用。小組織の配属は保証しない。
+- **V2I020** [REiLI AI Development Platform](https://reili.fujifilm.com/development/index.html)｜2026-12-01｜本文全体。SYNAPSE Creative Spaceは画像診断AI開発の管理・アノテーション・学習・実行を提供する日本語サービス。顧客医療業務への価値と全社方針関与は別。
+- **V2I021** [富士フイルム新卒技術系採用](https://careers.fujifilm.com/graduates/recruit/)｜2026-12-01｜該当本文。28登録あり。ICT戦略専用の28配属コースは公開本文で未確認。
+- **V2I022** [味の素 デジタル・情報システムの職務](https://www.ajinomoto.co.jp/company/jp/recruit/fresh/work/job-digital.html)｜2026-12-01｜本文全体。DX=経営高度化・事業変革・新規事業開拓。情報システム=基盤基幹の企画設計運用。同じ入口名でも職務2系統。28マイページ導線あり。
+- **V2I023** [味の素DX戦略](https://www.ajinomoto.co.jp/company/jp/aboutus/dx/strategy.html)｜2026-12-01｜該当本文。DX経営KPI連動。ADAMS内製アジャイル開発保守を核に、2024から国内食品SCMデータ実務利用。流通在庫推計・生産計画/在庫削減等の取り組み。全社方針と個々の配属は別。
+- **V2I024** [味の素 DX推進部 Rintaro社員インタビュー](https://www.ajinomoto.co.jp/company/jp/recruit/fresh/interview/rintaro.html)｜2026-12-01｜本文全体。2017新卒、1-2年目はITインフラ維持管理。現在コミュニケーションツール導入/自動化、利用者課題を聞いて解く。AI全員活用は本人の目標。
+- **V2I025** [味の素デジタル情報システム募集要項(2027)](https://www.ajinomoto.co.jp/company/jp/recruit/fresh/recruit/requirements-digital.html)｜2026-12-01｜本文全体。27は情報システムのみ、DX募集なしと明記。締切2026/2/3正午経過。28DX専用募集・配属へ流用不可。
+- **V2I026** [DISCO 情報システム部Webアプリケーション開発](https://www.disco.co.jp/recruit/information/kyujin/detail.html?id=47)｜2026-12-01｜該当本文。新規フルスクラッチ多く、利用者提案から開発/運用保守。3年以上実務要件。全社事業方針を変える職責は未確認。
+- **V2I027** [任天堂コーポレートIT職種](https://www.nintendo.co.jp/jobs/introduction/engineer/soft-it.html)｜2026-12-01｜該当本文。基幹社内システム開発運用・利用者効率化・横断品質維持。内製Java/パッケージ/SaaS選択。新卒は京都予定。全社事業方針の改革ではなくビジネス支援の比重。
+- **V2I028** [任天堂ネットワークサービス開発](https://www.nintendo.co.jp/jobs/introduction/engineer/soft-network.html)｜2026-12-01｜該当本文。データ基盤の開発運用だけでなく自ら分析し顧客向けゲーム連携サービス開発。サービス全体を見るが全社戦略決定とは未確認。
+- **V2I029** [INPEX AIエンジニア](https://js01.jposting.net/inpex/u/job.phtml?job_code=237)｜2026-12-01｜本文全体。全社課題を問いに再定義、ロードマップ、技術選定実装、本番横展開、経営/事業戦略意思決定支援。グループに新卒/キャリア混在。求人は実務5年等必須。
+- **V2I030** [ENEOS AIプラント自動運転](https://www.eneos.co.jp/rd/research/digital/ai-plant.html)｜2026-12-01｜該当本文。PFN共同AIを川崎常圧蒸留装置で使用。24制御要素/930センサーの実操業。特定装置変革の実例で全社方針改革完了ではない。
+- **V2I031** [タケダのデジタルの取り組み](https://www.takeda.com/jp/about/digital/)｜2026-12-01｜該当本文。AI Forward・Takami全社E2E標準化とERP刷新。DD&T/事業部が課題からユースケース実装、ICC実証実装、国内TJICと海外連携。組織方針と新人担当は別。
+- **V2I032** [Creating the future-ready Takeda](https://www.takeda.com/our-impact/our-stories/create-the-future-ready-takeda/)｜2026-12-01｜該当本文。2026/6/24公開。TakamiでSAP S/4HANA基盤、製造SCM財務等のE2E標準化。効果の多くは将来実現の見通しで完了成果としない。
+- **V2I033** [武田薬品新卒採用](https://www.takeda.com/jp/careers/new-grads/)｜2026-12-01｜該当本文。28見出し/登録はあるが公開職種本文に27要件を含む。DD&T直接28新卒コースは未確認。
+- **V2I034** [P&G IT情報戦略本部](https://www.pgcareers.com/jp/ja/informationtechnology-r)｜2026-12-01｜本文全体。CEOのグローバル戦略を前提に自らビジネス課題をプロジェクト化しプロセス変革主導、成果まで責任。PMはソリューション/フロー/アプリ統括。コード実作業は主期待でない。
+- **V2I035** [P&G2028新卒採用](https://www.pgcareers.com/jp/ja/recent-grads)｜2026-12-01｜該当本文。職種別原則1職種、基本的に職種を変えず専門性育成。IT一覧は28夏職種。冬1/7締切・28本選考導線あるが冬IT有無は未確認。
+- **V2I036** [任天堂2028新卒募集要項](https://www.nintendo.co.jp/jobs/recruit/requirements/index.html)｜2026-12-01｜該当本文。ネットワークサービス/コーポレートITあり。2025/4-2028/3卒、28/4/1入社可、専攻以外に特性適性も考慮。
+- **V2I037** [ENEOS大学大学院卒募集要項](https://www.eneos.co.jp/recruit/recruit/info_new.html)｜2026-12-01｜本文全体。研究開発にAI。確認した27卒でIT企画等見送り。28受付やAI小職務配属は未確認。
+- **V2I038** [INPEX ビジネス総合職職種紹介](https://www.inpex-recruit.com/people/non_tech/)｜2026-12-01｜該当本文。28登録とマイページ導線。広い総合職の説明をAIグループ配属保証にしない。
+- **V2I039** [DISCO東京本社新卒採用](https://www.disco.co.jp/recruit/information/tokyo/new.html)｜2026-12-01｜該当本文。2026/1-2027/1末選考、27/4以降出社可能等。総合職の広い戦略/企画期待はWeb職専用配属証拠ではない。
+- **V2I040** [任天堂2028選考の流れ](https://www.nintendo.co.jp/jobs/recruit/process/index.html)｜2026-12-01｜該当本文。理工1回ES2026/12/15正午-2027/1/6正午JST、Web1/12 23:59。28専用小分野の配属保証は未確認。
+- **V2I041** [富士フイルムICT戦略部 戦略グループ 大久保インタビュー](https://careers.fujifilm.com/experienced/person/okubo.html)｜2026-12-01｜該当本文。2021キャリア入社、全社視点でヘルスケアDX新事業/ビジネスモデル開発。SYNAPSE Creative Spaceの利用申込/サポートというデリバリー部分を3か月弱でゼロから立上げ。AIアルゴリズム開発担当と混同しない。経営層との近さも証言。
+- **V2P001** [Microsoft 28卒夏インターン募集要項](https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-tech)｜2026-12-01｜本文全体。CSA/CSAMはビジネス・IT意思決定者と価値実現、SEはビジネスニーズの技術具体化を担う。対象28卒の夏回終了表示を再確認。
+- **V2P002** [Microsoft 新卒CSA職務](https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-work-support-tam)｜2026-12-01｜本文全体。ヒアリング、アーキテクチャ設計・展開・提案、技術課題解決。ビジネス成果を支援するが顧客全社経営方針決定の責任者とは書かれていない。
+- **V2P003** [Microsoft 新卒大手法人技術営業](https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-work-tech-sales)｜2026-12-01｜本文全体。営業とプリセールスSEが提案を分担。大企業・行政のIT投資と業務改善・ワークスタイル改革への貢献を説明。
+- **V2P004** [Copilot CSA Mauricio社員記事](https://www.microsoft.com/ja-jp/mscorp/mid-career/interview-mauricio)｜2026-12-01｜該当本文。技術説明に加えチェンジマネジメントによる利活用促進計画・施策実施を担当。経験者の官公庁担当例で、新卒の同一配属保証ではない。
+- **V2P005** [AWS ProServe新卒ページ](https://aws.amazon.com/jp/careers/newgraduate/Proserve/)｜2026-12-01｜本文全体。ML Engineer、Professional Services Business等の社員へのリンクを掲載。インターン説明会は未定。28専用募集・受付・配属は掲載を確認できない。
+- **V2P006** [AWS ProServe ML Engineer社員記事](https://aws.amazon.com/jp/careers/teams/professionalservices/employee2/)｜2026-12-01｜本文全体。2022新卒、ML基盤から業務アプリまで一貫支援を志向。現職は業務フロー聴取から生成AI適用のソリューションを提案・提供。約3年時のGroup Leadであり初任職責とは区別。
+- **V2P007** [AWS AI駆動の業務変革手法](https://aws.amazon.com/jp/blogs/news/ai-bpr/)｜2026-12-01｜該当本文。DevRel発AI-BPRは業務の強み・顧客価値から役割を組み替え、経営層参加事例も公表。全社KPI/部署調整が必要な規模へのProServe専用メニューは構築予定。全社改革完了の実績とはしない。
+- **V2P008** 【検索本文のみ】[AWS 28卒SA求人10503564](https://amazon.jobs/en-gb/jobs/10503564/2028-aws-solution-architect-field-ags-apj-tech-cs)｜2026-12-01｜検索本文のみ・直接未確認。顧客課題からシステム全体のボトルネックを特定し、AWSサービスを選択設計して導入完了まで伴走と説明。学士以上28/9まで、英語ビジネス、日本語ネイティブ。同時複数選考不可。
+- **V2P009** [AWS新卒SAページ](https://aws.amazon.com/jp/careers/newgraduate/solutionsarchitect/)｜2026-12-01｜本文全体。新卒SAのページは存在するが、今回取得本文にはオフィス紹介のみで2028/受付開始の記載なし。個別28求人は公式検索本文に残るが直接取得失敗、現在受付を確定できない。
+- **V2P010** [AWS ProServe Cloud Architect社員記事](https://aws.amazon.com/jp/careers/teams/professionalservices/employee5/)｜2026-12-01｜該当本文。プリセールスとコンサルタントを兼務し、顧客課題を捉えて生成AI・大規模移行・モダナイズの案件を立ち上げ遂行。12年ほどのエンジニア経験等を持つ人物例。
+- **V2P011** [AWS Support Engineering](https://aws.amazon.com/jp/careers/teams/supportengineering/)｜2026-12-01｜該当本文。技術課題の解決と効果的な利用の提案を担う。調査・検証で技術的障害を取り除く価値はあるが、全社方針の再設計を主務とする記述ではない。
+- **V2P012** [Salesforce Futureforce職種紹介](https://www.salesforce.com/jp/company/careers/university-homepage/)｜2026-12-01｜該当本文。SEは導入前の業務に合わせた製品デモ・提案、CSGは導入後の技術サポート/活用支援。新卒制度は確認、28現行専用受付は未確認。
+- **V2P013** [新卒SEによる営業AIチーム設計](https://www.salesforce.com/jp/blog/jp-solution-sketch-vol1/)｜2026-12-01｜該当本文。2023新卒の国内SEが2026/6イベント用に営業5役のAIソリューションを設計。仕事の文脈・役割・権限・評価・監督の統合を説明。デモであり顧客全社本番変革実績とは別。
+- **V2P014** [Agentforce World Tour Tokyo2026](https://www.salesforce.com/jp/news/press-releases/2026/06/09/agentforce-world-tour-tokyo2026/)｜2026-12-01｜該当本文。国内企業に対する人とAIの協働・エージェンティック企業変革の方向を紹介。会社方針とSE個人の責任範囲は分離する。
+- **V2P015** 【検索本文のみ】[Salesforce東京FDE JR355047](https://salesforce.wd12.myworkdayjobs.com/ja-JP/External_Career_Site/job/Forward-Deployed-Engineer--Multiple-Levels-_JR355047)｜2026-12-01｜検索本文のみ・直接未確認。5年以上の本番ソリューション実務。Agentforce/LLM、データ統合、初期から本番・継続最適化へ。日本語英語・出張要件あり。新卒枠ではない。
+- **V2P016** [Cisco Consulting Engineer新卒職務](https://www.cisco.com/c/ja_jp/about/careers/new-graduate/consulting-engineer.html)｜2026-12-01｜本文全体。課題言語化、要件設計、運用改善の3フェーズ。経験を積んだ後の全社ネットワーク刷新・データセンター設計例を説明。全社インフラ刷新と全社事業方針転換は別。
+- **V2P017** [Cisco Solutions Engineer新卒職務](https://www.cisco.com/c/ja_jp/about/careers/new-graduate/associate-solutions-engineer.html)｜2026-12-01｜本文全体。営業と連携して顧客IT環境を分析し要件整理、設計/PoC、デモ、提案。技術からビジネスの課題に挑むが経営戦略決定や本番実装責任は未記載。
+- **V2P018** [Cisco TCE新卒職務](https://www.cisco.com/c/ja_jp/about/careers/new-graduate/technical-consulting-engineer.html)｜2026-12-01｜本文全体。主に運用中の高度障害対応、ログ分析・再現検証・海外開発との解決。AI自動化の利用もあるが、今回の変革志向との距離は残る。
+- **V2P019** [Cisco28年度新卒本選考](https://www.cisco.com/c/ja_jp/about/careers/new-graduate/cisco-new-graduate-recruitment.html)｜2026-12-01｜本文全体。東京28卒まで・就業0-3年未満・全学部、SE/CE/TCEを掲載。希望職種は書類通過後提出、予告なく募集終了あり。
+- **V2P020** [Oracle Sales/Solution Engineer職務](https://www.oracle.com/jp/careers/opportunities/sales/)｜2026-12-01｜該当本文。SEもTechとApplication等で活動が異なる。Applicationは会計・人事・SCM・CX、戦略顧客/業種、技術/セキュリティ等の組織。経営層との戦略的関係は営業の説明でありSE全員へ転用しない。
+- **V2P021** [SAP Academy Customer Success](https://jobs.sap.com/en/students-and-graduates/academies/academy-for-customer-success/)｜2026-12-01｜該当本文。Solution Advisoryは業務課題をSAP解へ翻訳し価値を示す、顧客セールス過程の専門職。一般要項2-3年経験。日本28新卒枠の証明ではない。
+- **V2P022** [SAP日本Academy個別求人](https://careers.sap.com/job/Tokyo-All-programs-Academy-for-Customer-Success-JAPAN-(Hybrid)-Toky-100-0004/1426534433/)｜2026-12-01｜本文全体。確認求人はposition filledを再確認。
+- **V2P023** 【本文未取得】[SAP STAR28 DCEM個別求人](https://jobs.sap.com/job/Tokyo-SAP-Student-Training-and-Rotation-%28STAR%29-Program-Digital-Customer-Engagement-Manager%282028Grads%29-Toky-100-0004/1430643433/)｜2026-12-01｜本文未取得。直接取得は総合求人一覧へ転送。今回の本文再取得不可。前回記録のRegular Part Time・選考期限経過を継承し、現行受付とはしない。
+- **V2P024** [Amazon28/29 SDEインターン10503558](https://www.amazon.jobs/en/jobs/10503558/class-of-2028-2029-internship-software-development-engineers-amazon-international-stores)｜2026-12-01｜該当本文。日本拠点から複数市場のEC機能を設計開発運用。数百万人の利用規模を掲げ、機能の一貫担当とAI開発支援を説明。2027夏8-12週インターン。会社全体の事業方針変更を担当する根拠ではない。
+- **V2P025** [Amazon28 Applied Scientist10506482](https://amazon.jobs/en/jobs/10506482/class-of-2028-full-time-applied-scientists-amazon-international-stores-amazon-japan-store-tech)｜2026-12-01｜該当本文。検索・推薦等のMLモデル/アルゴリズム、ライブ実験、本番化。多数市場への影響がある一方、モデル研究が職責に明記。企業全社変革構想の役割とは異なる。
+- **V2P026** 【検索本文のみ】[Google東京AI CE別ID公式検索本文](https://www.google.com/about/careers/applications/jobs/results/135837305460925126-ai-customer-engineer-ai-platform-google-cloud-japanese?catego=&page=24)｜2026-12-01｜検索本文のみ・直接未確認。6年クラウド経験、技術/経営層への説明、AI採用の技術障害除去、デモとGTM技術戦略。顧客企業全社経営戦略ではなく製品採用・技術GTMの役割。
+- **V2P027** 【検索本文のみ】[Google東京FDE公式検索本文](https://www.google.com/about/careers/applications/jobs/results/116466339920388806-forward-deployed-engineer-generative-ai-google-cloud-japanese-english?hl=zh-SG&jid=195025001&page=13)｜2026-12-01｜検索本文のみ・直接未確認。Python/ML5年、事前学習モデル応用。PoCから本番エージェント、既存システム接続、評価・観測基盤、顧客と共開発。新卒入口ではない。
+- **V2P028** [AWS Associate Professional Services Business新卒社員](https://aws.amazon.com/jp/careers/teams/professionalservices/employee10/)｜2026-12-01｜本文全体。入社9カ月OJT中の新卒社員。BusinessはITだけでなく企業戦略・事業計画の課題支援を行い、本人もOJTで顧客案件に関与。初日から戦略決定の責任者とはしない。
+- **V2P029** [AWS Cloud Strategy & Operations Advisory社員](https://aws.amazon.com/jp/careers/teams/professionalservices/employee7/)｜2026-12-01｜該当本文。組織横断で全社IT/クラウド/AI戦略・ロードマップ、CCoE/AICoE組成、役割責任、人材育成を支援。本人は主に戦略計画、前職R&Dの経験者。
+- **V2P030** [AWS新卒Application Modernization社員](https://aws.amazon.com/jp/careers/newgraduate/Proserve/employee03/)｜2026-12-01｜該当本文。2023年新卒社員の職務例。本人が業務分析/要件整理からAIエージェント設計構築まで関与し、チームは企画/組織/開発過程を支援。社歴3年10カ月表示は確認日2026/12/1と時系列整合せず、記事時点未確定。
+- **V2F001** [SMFG 統合報告書2026 CIOメッセージ](https://www.smfg.co.jp/gr2026/transformation/)｜2026-12-01｜本文全体。経営・業務戦略とIT変革を一体推進。企画開発機能・人材を強化し、企画から実装の一貫性を掲げる。AIによる顧客体験・プロセス・提供価値の変革を目指す。
+- **V2F002** [AI-CEO 開発の舞台裏](https://www.smfg.co.jp/dx_link/article/0228.html)｜2026-12-01｜該当本文。業務部門と技術側の橋渡し、アーキテクチャ・データ・リスクの判断を担当者が説明。AI-CEOは文化醸成の第一歩で、AI導入の利益効果は自動的でない。保守データ更新も重要。
+- **V2F003** [SMBC データサイエンスコース](https://www.smbc-freshers.com/course07/)｜2026-12-01｜該当本文。分析・施策化とデータ基盤企画開発、ガバナンス、人材育成を職務として区別。分析専業とも全社戦略専業とも限らない。
+- **V2F004** [SMBC IT・デジタルコース](https://www.smbc-freshers.com/course06/)｜2026-12-01｜該当本文。グループ経営をIT起点で担い、IT戦略企画実行・プロジェクト推進・Olive/Trunk等の新価値を説明。安定社会インフラ提供もミッション。
+- **V2F005** [SMBC 募集要項](https://www.smbc-freshers.com/job/)｜2026-12-01｜該当本文。28MyPageリンクはあるが公開募集本文の学位期限は2027/9末。コース初期配属確約は記載するが28資格・当該受付とは別。
+- **V2F006** [MUFG コンサルティング&デリバリーチーム](https://www.mufg.jp/profile/strategy/dx/articles/0135/index.html)｜2026-12-01｜該当本文。40超の本部各部を対象にニーズ構造化・企画要件整理・実装定着。約30AIユースケース、個別業務改善と横断組織を区別。
+- **V2F007** [MUFG ML/AIガバナンスチーム](https://www.mufg.jp/profile/strategy/dx/articles/0137/index.html)｜2026-12-01｜該当本文。AI/データPoC支援の採択案件を外部専門家と業務適用まで支援。AI推進担当2名とガバナンスも担うリーダーを区別。経験者例であり新卒担当ではない。
+- **V2F008** [MUFGがAI Nativeな組織をめざす理由](https://www.mufg.jp/profile/strategy/dx/articles/0130/index.html?link_id=top_pickup02)｜2026-12-01｜該当本文。AI-bowを独自開発し全行展開。新卒は教育・利用分析例、基盤開発は経験者例。会社方針への近さと個人担当を区別。
+- **V2F009** [MUFG システム・デジタルコース](https://www.saiyo.bk.mufg.jp/job/system/index.html)｜2026-12-01｜該当本文。システム/デジタルのミッション・MUIT出向で開発リリース・ビジネス部門との要件策定から、将来の全体IT戦略と超上流への経路を説明。保証された単一経路ではない。
+- **V2F010** [MUFG 夏就労型デジタルインターン](https://www.saiyo.bk.mufg.jp/internship/digital/)｜2026-12-01｜該当本文。現場AsIs/ToBe、ローコード開発・PM、生成AI企画設計試作実装の学生体験。2026夏の期限/実施済み資料で当該本採用保証ではない。
+- **V2F011** [丸紅 機構改革および役員人事](https://www.marubeni.com/jp/news/2026/release/data/202601231-2J.pdf)｜2026-12-01｜該当本文。2026/4/1社長直轄VCO新設とDI部廃止を正式公表。古い採用ページの部名を現組織としない。
+- **V2F012** [丸紅 統合報告書2026 SECTION3](https://www.marubeni.com/jp/ir/reports/integrated_report/pdf/2026_jp_03.pdf)｜2026-12-01｜該当本文。p33旧DI等のVCO集約を明記。VCOがCDIO傘下機能等と連携し、事業会社価値向上を推進。p21投資前価値向上仮説と投資後施策、p33-34内製AIと現場展開。
+- **V2F013** [Marubeni IR Day2026 VCO説明スクリプト](https://www.marubeni.com/en/ir/reports/ir_day/pdf/ir_day_202609_vco_script_en.pdf)｜2026-12-01｜該当本文。約60名のAI/IT・PMI・財務等CoE、経営改善と現場実装。AI分析ツールを約300主要グループ会社に展開予定、内製AI基盤利用者25000超等を会社公表。予定・自社算定効果は独立測定と区別。
+- **V2F014** [丸紅 Career Vision DI部（旧表示）](https://www.marubeni-recruit.com/new-graduate/career-vision/digital-innovation/)｜2026-12-01｜該当本文。公開本文は旧DI部と2027/7末卒資格。事業開発→全社デジタル戦略/事業推進の経路を説明。現VCO28卒配属募集と自動同一視しない。
+- **V2F015** [丸紅 エントリーページ](https://www.marubeni-recruit.com/entry)｜2026-12-01｜本文全体。28年度Entry/MyPageを掲載、募集情報の本文は27年度への導線。28VCO募集要項の代替にはしない。
+- **V2F016** [三井物産 統合報告書2026 CDIOメッセージ](https://www.mitsui.com/jp/ja/ir/library/online2026/message/cdio.html)｜2026-12-01｜本文全体。グループ共通DDM基盤から100以上組織200件超案件（2026/6末）を推進。新AI戦略推進ユニットをICT事業本部に設け、事業現場で実装展開し事業価値/新機会を生む方針。
+- **V2F017** [三井物産 次期中期計画に向けた機構改組](https://www.mitsui.com/jp/ja/release/2026/1252734_15330.html)｜2026-12-01｜該当本文。2026/4/1付AI戦略推進ユニット新設。知見集約し全社戦略を実現する主軸として現場AI実装とビジネス創出。
+- **V2F018** [三井物産 デジタル総合戦略部キャリア募集](https://career.mitsui.com/career-jobs/dcs_2401/)｜2026-12-01｜該当本文。全社DX/AI変革を担う部の職務をDX戦略・価値創造・R&D・データ・基盤PM等へ区分。経験者募集であり新卒R&D確約ではない。
+- **V2F019** [三井物産 新卒採用情報](https://career.mitsui.com/recruit/recruit/)｜2026-12-01｜該当本文。28卒総合職、2028/9末学位取得見込み資格を確認。専門組織/AIユニット配属を記載する専用入口ではない。
+- **V2F020** [伊藤忠 生成AI活用](https://www.itochu.co.jp/ja/about/dx/ai/index.html)｜2026-12-01｜本文全体。生成AIラボ/内製AIを経営支援へ発展。素材提案ユースケース横展開、投資候補探索〜調査〜申請にAIを使い社内知見と組合せる。
+- **V2F021** [伊藤忠 AIX推進体制](https://www.itochu.co.jp/ja/about/dx/organization/index.html)｜2026-12-01｜本文全体。IT・デジタル戦略部はコーポレート/ビジネス横断推進、情報通信部門の事業推進と分ける。内製生成AIラボ・データ活用組織も掲載。
+- **V2F022** [住友商事 DAIS全貌](https://www.sumitomocorp.com/ja/jp/enrich/contents/0132)｜2026-12-01｜該当本文。事業構造の進化、900社事業現場とSCSK等技術の組合せ、事業現場実装経験を重視するDグレード。中長期産業モデルは目標であり実現済みとしない。
+- **V2F023** [住友商事 IR Day2026 DAIS更新](https://www.sumitomocorp.com/-/media/Files/hq/ir/explain/irday/20261127-Presentation.pdf?sc_lang=ja)｜2026-12-01｜該当本文。p11Sakana/SCSK/住商3社の研究開発→実装運用→産業展開の分担を明示。住商は事業化・顧客基盤・展開の強み。SCSK技術実装を住商社員の担当と誤認しない。
+- **V2F024** [住友商事 新卒採用（本文27）](https://sumitomocorp-recruiting.com/recruit/new-graduate/)｜2026-12-01｜該当本文。28登録あり、本文27WILL/OPEN選考の説明。28デジタルAI組織配属や受付を証明しない。
+- **V2F025** [三菱商事 FY2026役員・組織改組](https://www.mitsubishicorp.com/jp/en/news/release/2025/files/mcpr251219e.pdf)｜2026-12-01｜該当本文。p12AIソリューションTFは事業変革/新事業、ソリューション開発、AI基盤戦略等。AI&IT戦略部はIT運営に加えグループAI基盤開発展開。別組織と明記。
+- **V2F026** [東京海上日動 SPEC IT戦略Q&A](https://www.saiyou.tokiomarine-nichido.co.jp/information/bosyu/sogo_spec_qa2.html)｜2026-12-01｜該当本文。経営課題解決・業務イノベーション・新ビジネスモデルを明記し、稼働追求も行う。事業当事者として戦略から開発運用改善まで関与との採用説明。
+- **V2F027** [東京海上日動 SPEC IT戦略募集27](https://www.saiyou.tokiomarine-nichido.co.jp/recruiting/oubo/specit.html)｜2026-12-01｜該当本文。27年度の正式要項。28募集本文や28受付へ転用しない。
+- **V2F028** [JPX DSコース若手社員クロストーク](https://www.jpx-recruit.jp/career/crosstalk03/)｜2026-12-01｜該当本文。2025入社社員がJ-WSクラウド移行とJ-LAKE新規データ事業を担当。別社員のJ-GATE/J-NET開発維持とは区別。業務理解/ベンダ協働/全体技術俯瞰も説明。
+- **V2F029** [JPX 募集要項](https://www.jpx-recruit.jp/recruit/requirements/)｜2026-12-01｜該当本文。本文2027/3卒資格、28MyPage導線。DSはデジタルソリューションでデータ技術領域を特定、事業多角化/サービス高度化と将来経営人材を期待。
+- **V2F030** 【検索本文のみ】[JPX総研寄稿 J-LAKE活用](https://aws.amazon.com/jp/blogs/news/jpx-quicksight-dashboard-competition/)｜2026-12-01｜検索本文のみ・直接未確認。JPX社員による日本語技術寄稿、QuickSight/LakeFormationを用いたデータ活用とAIデータ検索ポータル。今回は公式検索本文確認に限定。
+- **V2F031** [三井不動産 エキスパートIT募集](https://www.dx-recruit.mitsuifudosan.co.jp/careers/description/)｜2026-12-01｜該当本文。DXコンサルは課題分析/構想/企画/PoC中心、設計構築運用の関与は案件次第。AIエージェントや営業/マンション管理等変革例、2年以上経験。業務基幹PMは募集休止。
+- **V2F032** [三井不動産 統合報告書2026 DX戦略](https://www.mitsuifudosan.co.jp/corporate/ir/library/integratedreport/ir2026/dx/)｜2026-12-01｜該当本文。意思決定支援・業務プロセス/組織共通業務見直しと新顧客価値へAIを広げる方向。役員方針を各社員の権限としない。
+- **V2F033** [三菱地所 DXチーム](https://career.mec.co.jp/dx/job/team01.html)｜2026-12-01｜本文全体。SoRは社内基幹/AI基盤企画開発運用保守、BPRは部門横断業務改革、UX/コンテンツは街プラットフォームの戦略と体験設計。別チームの職責を混ぜない。
+- **V2F034** [三菱地所 デジタルIT職種](https://career.mec.co.jp/dx/occupation/index.html)｜2026-12-01｜該当本文。SoE企画PMと共通機能開発、SoR側PMはBPRから導入へ。実開発は関連会社/ベンダ等という職務もある。リーダー経験等を求める経験者職。
+- **V2F035** [日本銀行 システム企画開発](https://www.boj.or.jp/about/recruit/fresh/outline/sub_system.htm)｜2026-12-01｜本文全体。日銀ネット高度化・政策組織業務IT、企画側要望を技術選定〜設計製造テストへ。運行管理/安全性も対象。
+- **V2F036** [日本銀行28予定コース](https://www.boj.or.jp/about/recruit/fresh/information/course.htm)｜2026-12-01｜本文全体。特定コースにSE分野が独立記載、システム企画開発/運行維持、モデル②SE採用者はシステム情報局経験。28正式募集受付/資格の別確認は必要。
+- **V2F037** [GS日本 Engineering](https://www.goldmansachs.com/japan/careers/divisions/engineering)｜2026-12-01｜該当本文。東京のアジア業務の内製システム、ビジネス要望に基づく開発全工程。自社運用/社内ITも範囲。全社方針変革の職務保証はない。
+- **V2F038** [GS28卒新卒情報](https://www.goldmansachs.com/japan/careers/students/students-local)｜2026-12-01｜該当本文。Engineeringを部門別採用対象に含める。2027/8〜2028/7卒、確認回2026/11/5締切で終了。
+- **V2F039** [MS日本 情報技術](https://www.morganstanley.co.jp/ja/people/students-graduates/resources/business-areas/technology)｜2026-12-01｜本文全体。Applicationは金融業務開発運用、InfrastructureはOS/DB/ネットワーク/共通API/監視ヘルプデスク等。全社経営変革専業という説明ではない。
+- **V2F040** [MS東京2026 Technology夏](https://www.morganstanley.co.jp/ja/people/students-graduates/events-programs/2026-technology-summer-analyst-program)｜2026-12-01｜本文全体。28卒相当国内大学院可、10週実務、システム開発・クラウド化・保守効率化も例。5/7締切済み。
+- **V2F041** [JPM Global Software Engineer Program](https://www.jpmorganchase.com/careers/explore-opportunities/programs/software-engineer-fulltime)｜2026-12-01｜該当本文。新卒はアジャイルチームで設計構築テスト改善、業務/社内機能を支援。global職務でありJapan28SE入口/全社戦略関与の証拠ではない。
+- **V2F042** [MIZUHO DX 採用](https://www.mizuho-fg.co.jp/dx/recruit/index.html)｜2026-12-01｜該当本文。GCDTO配下、全社AIとEndToEnd業務変革。AIEngineer/PM等を区別する経験者職。活動適合は強いが前回同一表ゲート未達を覆す証拠は今回なし。
+- **V2F043** [みずほ IT業務](https://www.mizuho-fg.co.jp/saiyou/job/it/index.html)｜2026-12-01｜該当本文。設計開発/企画・管理/保守運用全域、新規サービス/事業戦略も例。通常業務の変革比率は未公表。
+- **V2F044** [日本生命 IT戦略コース](https://www.nissay-saiyo.com/works/job/course/sogo03.html)｜2026-12-01｜該当本文。IT初期配属確約、全社企画開発と若手大規模案件を説明。ただし当該ITコースの偏差値ゲート未達を覆す証拠なし。

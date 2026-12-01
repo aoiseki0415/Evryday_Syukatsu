@@ -1,10 +1,11 @@
 {
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "initial_index": {
     "source_id": "RANK-T",
     "listed_by_band_read": 493,
     "at_or_above_accenture": 149,
-    "meaning": "ランキング表の企業表記確認。全社の職務を詳細調査した件数ではない。"
+    "meaning": "ランキング表の企業表記確認。全社の職務を詳細調査した件数ではない。",
+    "checked": "2026-11-30"
   },
   "gate_positive_index": [
     {
@@ -1082,7 +1083,7 @@
       "label": "資料差あり",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 0,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "Goldman Sachs",
@@ -1106,8 +1107,8 @@
       "disagreement": false,
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
-      "recommended_count": 1,
-      "detail_status": "official_role_investigated"
+      "recommended_count": 0,
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "Google",
@@ -1138,8 +1139,8 @@
       "disagreement": false,
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
-      "recommended_count": 1,
-      "detail_status": "official_role_investigated"
+      "recommended_count": 2,
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "INPEX",
@@ -1171,7 +1172,7 @@
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 1,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "JPMorganChase",
@@ -1196,7 +1197,7 @@
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 0,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "LINEヤフー",
@@ -1221,7 +1222,7 @@
       "label": "資料差あり",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 2,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "Morgan Stanley",
@@ -1245,8 +1246,8 @@
       "disagreement": false,
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
-      "recommended_count": 1,
-      "detail_status": "official_role_investigated"
+      "recommended_count": 0,
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "P&Gジャパン",
@@ -1278,7 +1279,7 @@
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 1,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "Preferred Networks",
@@ -1296,7 +1297,7 @@
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 2,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "SAPジャパン",
@@ -1321,7 +1322,7 @@
       "label": "資料差あり",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 0,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "みずほフィナンシャルグループ",
@@ -1339,7 +1340,7 @@
       "label": "同等以上の根拠未充足",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 0,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "みずほ銀行",
@@ -1357,7 +1358,7 @@
       "label": "同等以上の根拠未充足",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 0,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "アマゾンウェブサービスジャパン",
@@ -1374,8 +1375,8 @@
       "disagreement": false,
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。 Amazon Japanの店舗系スコアは別主体として未転用。添付AWS表記を使用。",
-      "recommended_count": 2,
-      "detail_status": "official_role_investigated"
+      "recommended_count": 4,
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "アマゾンジャパン",
@@ -1407,7 +1408,7 @@
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 1,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "サントリーホールディングス",
@@ -1439,7 +1440,7 @@
       "label": "資料差あり",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 4,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "シスコシステムズ",
@@ -1456,8 +1457,8 @@
       "disagreement": false,
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
-      "recommended_count": 2,
-      "detail_status": "official_role_investigated"
+      "recommended_count": 1,
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "セールスフォース・ジャパン",
@@ -1482,7 +1483,7 @@
       "label": "資料差あり",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 1,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "ソニーグループ",
@@ -1514,7 +1515,7 @@
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 2,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "ディスコ",
@@ -1538,8 +1539,8 @@
       "disagreement": false,
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
-      "recommended_count": 1,
-      "detail_status": "official_role_investigated"
+      "recommended_count": 0,
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "トヨタ自動車",
@@ -1571,7 +1572,7 @@
       "label": "資料差あり",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 2,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "リクルート",
@@ -1602,8 +1603,8 @@
       "disagreement": true,
       "label": "資料差あり",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
-      "recommended_count": 3,
-      "detail_status": "official_role_investigated"
+      "recommended_count": 2,
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "三井不動産",
@@ -1634,8 +1635,8 @@
       "disagreement": false,
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
-      "recommended_count": 0,
-      "detail_status": "official_role_investigated"
+      "recommended_count": 1,
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "三井住友銀行",
@@ -1667,7 +1668,7 @@
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 2,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "三井物産",
@@ -1698,8 +1699,8 @@
       "disagreement": false,
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
-      "recommended_count": 1,
-      "detail_status": "official_role_investigated"
+      "recommended_count": 2,
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "三菱UFJ銀行",
@@ -1731,7 +1732,7 @@
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 3,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "三菱商事",
@@ -1762,8 +1763,8 @@
       "disagreement": false,
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
-      "recommended_count": 1,
-      "detail_status": "official_role_investigated"
+      "recommended_count": 2,
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "三菱地所",
@@ -1795,7 +1796,7 @@
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 0,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "丸紅",
@@ -1827,7 +1828,7 @@
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 1,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "任天堂",
@@ -1858,8 +1859,8 @@
       "disagreement": true,
       "label": "資料差あり",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
-      "recommended_count": 2,
-      "detail_status": "official_role_investigated"
+      "recommended_count": 0,
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "伊藤忠商事",
@@ -1891,7 +1892,7 @@
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 1,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "住友商事",
@@ -1923,7 +1924,7 @@
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 1,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "味の素",
@@ -1955,7 +1956,7 @@
       "label": "資料差あり",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 1,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "富士フイルム",
@@ -1986,8 +1987,8 @@
       "disagreement": false,
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
-      "recommended_count": 2,
-      "detail_status": "official_role_investigated"
+      "recommended_count": 3,
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "日本オラクル",
@@ -2011,8 +2012,8 @@
       "disagreement": true,
       "label": "資料差あり",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
-      "recommended_count": 1,
-      "detail_status": "official_role_investigated"
+      "recommended_count": 0,
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "日本マイクロソフト",
@@ -2044,7 +2045,7 @@
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 2,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "日本取引所グループ（JPX）",
@@ -2076,7 +2077,7 @@
       "label": "同等以上を確認",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 1,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "日本生命保険",
@@ -2108,7 +2109,7 @@
       "label": "同等以上の根拠未充足",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 0,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "日本銀行",
@@ -2140,7 +2141,7 @@
       "label": "資料差あり",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 0,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "東京ガス",
@@ -2172,7 +2173,7 @@
       "label": "資料差あり",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 2,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "東京海上日動火災保険",
@@ -2204,7 +2205,7 @@
       "label": "資料差あり",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 1,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
     },
     {
       "company": "武田薬品",
@@ -2236,7 +2237,32 @@
       "label": "資料差あり",
       "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。",
       "recommended_count": 1,
-      "detail_status": "official_role_investigated"
+      "detail_status": "official_role_reassessed_v2"
+    },
+    {
+      "company": "ファーストリテイリング",
+      "eligible": true,
+      "comparisons": [
+        {
+          "source_id": "RANK-ATTACHMENT",
+          "value": 57,
+          "reference": 65,
+          "label": "ファーストリテイリング",
+          "comparison": "below"
+        },
+        {
+          "source_id": "RANK-T",
+          "value": 65,
+          "reference": 65,
+          "label": "ファーストリテイリング",
+          "comparison": "above_or_equal"
+        }
+      ],
+      "disagreement": true,
+      "label": "資料差あり：添付57<65／T65=65",
+      "scope_note": "企業の探索条件。FRグループの雇用法人とDTS職種の選考難易度・配属保証は別。",
+      "recommended_count": 1,
+      "detail_status": "official_role_reassessed_v2"
     }
   ],
   "extra_exploration": [
@@ -2246,5 +2272,6 @@
     "NTTデータ：添付64、既存IT志向資料は維持。今回の主表へ新規追加せず",
     "キーエンス：技術営業と開発の重心、AI全社変革の職務接続の根拠が不足"
   ],
-  "uninvestigated_scope": "149表記すべての採用・技術記事を精読したわけではない。表のみの企業と職務調査企業を区別。インターネット全体の完全網羅は主張しない。"
+  "uninvestigated_scope": "149表記すべての採用・技術記事を精読したわけではない。表のみの企業と職務調査企業を区別。インターネット全体の完全網羅は主張しない。",
+  "revision": "V2：全80活動の再評価、FR追加。元149表記抽出は履歴として継承。"
 }

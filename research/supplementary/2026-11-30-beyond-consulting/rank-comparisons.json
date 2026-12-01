@@ -1102,5 +1102,28 @@
     "disagreement": true,
     "label": "資料差あり",
     "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+  },
+  {
+    "company": "ファーストリテイリング",
+    "eligible": true,
+    "comparisons": [
+      {
+        "source_id": "RANK-ATTACHMENT",
+        "value": 57,
+        "reference": 65,
+        "label": "ファーストリテイリング",
+        "comparison": "below"
+      },
+      {
+        "source_id": "RANK-T",
+        "value": 65,
+        "reference": 65,
+        "label": "ファーストリテイリング",
+        "comparison": "above_or_equal"
+      }
+    ],
+    "disagreement": true,
+    "label": "資料差あり：添付57<65／T65=65",
+    "scope_note": "企業の探索条件。FRグループの雇用法人とDTS職種の選考難易度・配属保証は別。"
   }
 ]

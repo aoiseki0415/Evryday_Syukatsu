@@ -1,0 +1,1257 @@
+{
+  "revision": "2026-12-01",
+  "sources": [
+    {
+      "id": "V2I001",
+      "url": "https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/coursese/27e/",
+      "title": "Sony D05 データサイエンティスト＆AIエンジニア",
+      "summary": "事業横断分析、生成AIアーキテクチャ、数年のAIオペレーション改革。3-5年後は分析PJリードと事業社員とのクロス分析。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I002",
+      "url": "https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/coursese/27f/",
+      "title": "Sony D06 DevSecOpsエンジニア",
+      "summary": "Sony accountとSony Data Oceanのグループ横断プラットフォーム開発運用。規模は大きいが職務の中心は基盤。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I004",
+      "url": "https://www.sony.com/ja/SonyInfo/Jobs/sgc-recruit/newgrads/",
+      "title": "Sony Group新卒採用",
+      "summary": "28マイページ登録あり。公開D05/D06詳細は27系列で28受付や専門配属を保証しない。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I005",
+      "url": "https://www.suntory.co.jp/recruit/dx/topinterview/",
+      "title": "サントリー デジタル＆AI本部長 宮脇潤治インタビュー",
+      "summary": "2026/4デジタルマーケティングと情報システム統合・約400人横断型へ。事業と変革プランを描き実行。AI民主化と各VC高度化を区別。生活者AIによる商品アイデア検証を紹介。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I006",
+      "url": "https://www.suntory.co.jp/recruit/fresh/",
+      "title": "サントリー2028新卒募集要項",
+      "summary": "28D&TのDX戦略企画、新事業開発、DS/AI、IT、先端技術等の職務。DX戦略は各事業戦略に基づく。11/9-12/6 23:59のES受付表示。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I007",
+      "url": "https://www.suntory.co.jp/recruit/media/articles/000153.html",
+      "title": "生成AIの活用を任された新人が語るD&T職",
+      "summary": "新人が事業ヒアリング・生成AI技術検証・課題抽出・活用方法整理。本人は技術を生むより使うことへ関心。2025/4組織変更注記あり、現部署保証ではない。",
+      "published": "2024-01-01",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text"
+    },
+    {
+      "id": "V2I008",
+      "url": "https://www.suntory.co.jp/recruit/media/articles/000136.html",
+      "title": "新技術をビジネスに最適化",
+      "summary": "自ら試作して事業へ提案。生成AIの研究文書自動作成は2023年時点で実用化間近。旧先端技術GのPoCと2万人NW刷新を紹介。",
+      "published": "2023-12-01",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I009",
+      "url": "https://www.suntory.co.jp/recruit/media/articles/000134.html",
+      "title": "ユーザーの声が原動力に。IT未経験からの挑戦",
+      "summary": "共通基盤の将来構造、支払システム要件定義など企画事例と、入社後営業システム運用の経験を紹介。プログラミング経験が技術判断に有用との説明。",
+      "published": "2023-12-01",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I010",
+      "url": "https://www.suntory.co.jp/recruit/media/articles/000023.html",
+      "title": "DX戦略部は大企業の中のベンチャー",
+      "summary": "2021当時全社DX戦略・人材育成と新規デジタル事業を担当。外食部門と提供価値・事業モデル検討。職務・所属は取材当時と明記。",
+      "published": "2021-11-01",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I011",
+      "url": "https://recruit.toyota/saiyo/project/course_2027/information_system/",
+      "title": "トヨタ2027 デジタル情報通信",
+      "summary": "開発生産販売の変革と企画開発運用、デジタルツイン・生成AI・車両起点データ連携を列挙。コネクティッドサービスの新価値と基盤の職務を区別。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I012",
+      "url": "https://recruit.toyota/interview/120/",
+      "title": "トヨタ デジタル変革推進部 AI・クラウド技術者",
+      "summary": "2024キャリア入社者がAI基盤・コンタクトセンター回答支援・新技術検証の3PJ。POとして取りまとめ、現場の試用と改善。新卒事例ではない。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I013",
+      "url": "https://recruit.toyota/saiyo/info/",
+      "title": "トヨタ新卒募集要項",
+      "summary": "28登録導線あるが資格本文は国内2027/3、海外2027/9まで。博士は通年キャリア採用の説明。28専用職務受付は未確認。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I014",
+      "url": "https://www.tokyo-gas-dx.com/recruitment/engineer/index.html",
+      "title": "東京ガス ソフトウェアエンジニア採用",
+      "summary": "事業部所属プロダクト開発とDX推進部デジタル開発G(CoE)の2フィールド。後者は全社横断支援。脱炭素経営支援サービスに事業と8名スクラムで実装参画。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text"
+    },
+    {
+      "id": "V2I015",
+      "url": "https://www.tokyo-gas-dx.com/message/index.html",
+      "title": "東京ガスCDOトップメッセージ",
+      "summary": "CDO本文名清水精太（画像alt旧名と差あり）。全ビジネスプロセスへのAI・内製外販の方向、2023全社チャット/2024AIGNIS独自開発。方針と完了実績を分ける。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text"
+    },
+    {
+      "id": "V2I016",
+      "url": "https://www.tokyo-gas.co.jp/recruit/newgrads/dx/index.html",
+      "title": "東京ガス新卒 DX人材採用",
+      "summary": "DS/ソフトウェア2コース、初期デジタル職場。DSはデータAI活用と基盤、開発は基盤/アプリ/AIモデル。日程2025/12-2026/3の旧回。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text"
+    },
+    {
+      "id": "V2I017",
+      "url": "https://js02.jposting.net/fujifilm/u/recruitment/job.phtml?job_code=84",
+      "title": "富士フイルム C-DX-01 ICT戦略部 IT戦略企画立案・推進(アプリ領域)",
+      "summary": "グローバル基幹統合・データ活用の戦略策定実装、M&A方針やガバナンス。PL/PM経験必須、経験5年以上望ましい。富士フイルム採用後HD出向。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text"
+    },
+    {
+      "id": "V2I018",
+      "url": "https://holdings.fujifilm.com/ja/about/dx/structure",
+      "title": "富士フイルムDX推進体制",
+      "summary": "CEO議長/CDO副議長DX戦略会議。各事業DXチームとICT・経営企画・人事の横断支援。意思決定機関と各個人の権限は別。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text"
+    },
+    {
+      "id": "V2I019",
+      "url": "https://careers.fujifilm.com/graduates/work/",
+      "title": "富士フイルム新卒仕事紹介",
+      "summary": "医療ITソフト開発、ITエンジニアリング等。企業活動全般へ情報科学・DS・AI研究開発を応用。小組織の配属は保証しない。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I020",
+      "url": "https://reili.fujifilm.com/development/index.html",
+      "title": "REiLI AI Development Platform",
+      "summary": "SYNAPSE Creative Spaceは画像診断AI開発の管理・アノテーション・学習・実行を提供する日本語サービス。顧客医療業務への価値と全社方針関与は別。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text"
+    },
+    {
+      "id": "V2I021",
+      "url": "https://careers.fujifilm.com/graduates/recruit/",
+      "title": "富士フイルム新卒技術系採用",
+      "summary": "28登録あり。ICT戦略専用の28配属コースは公開本文で未確認。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I022",
+      "url": "https://www.ajinomoto.co.jp/company/jp/recruit/fresh/work/job-digital.html",
+      "title": "味の素 デジタル・情報システムの職務",
+      "summary": "DX=経営高度化・事業変革・新規事業開拓。情報システム=基盤基幹の企画設計運用。同じ入口名でも職務2系統。28マイページ導線あり。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text"
+    },
+    {
+      "id": "V2I023",
+      "url": "https://www.ajinomoto.co.jp/company/jp/aboutus/dx/strategy.html",
+      "title": "味の素DX戦略",
+      "summary": "DX経営KPI連動。ADAMS内製アジャイル開発保守を核に、2024から国内食品SCMデータ実務利用。流通在庫推計・生産計画/在庫削減等の取り組み。全社方針と個々の配属は別。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I024",
+      "url": "https://www.ajinomoto.co.jp/company/jp/recruit/fresh/interview/rintaro.html",
+      "title": "味の素 DX推進部 Rintaro社員インタビュー",
+      "summary": "2017新卒、1-2年目はITインフラ維持管理。現在コミュニケーションツール導入/自動化、利用者課題を聞いて解く。AI全員活用は本人の目標。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text"
+    },
+    {
+      "id": "V2I025",
+      "url": "https://www.ajinomoto.co.jp/company/jp/recruit/fresh/recruit/requirements-digital.html",
+      "title": "味の素デジタル情報システム募集要項(2027)",
+      "summary": "27は情報システムのみ、DX募集なしと明記。締切2026/2/3正午経過。28DX専用募集・配属へ流用不可。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text"
+    },
+    {
+      "id": "V2I026",
+      "url": "https://www.disco.co.jp/recruit/information/kyujin/detail.html?id=47",
+      "title": "DISCO 情報システム部Webアプリケーション開発",
+      "summary": "新規フルスクラッチ多く、利用者提案から開発/運用保守。3年以上実務要件。全社事業方針を変える職責は未確認。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I027",
+      "url": "https://www.nintendo.co.jp/jobs/introduction/engineer/soft-it.html",
+      "title": "任天堂コーポレートIT職種",
+      "summary": "基幹社内システム開発運用・利用者効率化・横断品質維持。内製Java/パッケージ/SaaS選択。新卒は京都予定。全社事業方針の改革ではなくビジネス支援の比重。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I028",
+      "url": "https://www.nintendo.co.jp/jobs/introduction/engineer/soft-network.html",
+      "title": "任天堂ネットワークサービス開発",
+      "summary": "データ基盤の開発運用だけでなく自ら分析し顧客向けゲーム連携サービス開発。サービス全体を見るが全社戦略決定とは未確認。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I029",
+      "url": "https://js01.jposting.net/inpex/u/job.phtml?job_code=237",
+      "title": "INPEX AIエンジニア",
+      "summary": "全社課題を問いに再定義、ロードマップ、技術選定実装、本番横展開、経営/事業戦略意思決定支援。グループに新卒/キャリア混在。求人は実務5年等必須。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text"
+    },
+    {
+      "id": "V2I030",
+      "url": "https://www.eneos.co.jp/rd/research/digital/ai-plant.html",
+      "title": "ENEOS AIプラント自動運転",
+      "summary": "PFN共同AIを川崎常圧蒸留装置で使用。24制御要素/930センサーの実操業。特定装置変革の実例で全社方針改革完了ではない。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I031",
+      "url": "https://www.takeda.com/jp/about/digital/",
+      "title": "タケダのデジタルの取り組み",
+      "summary": "AI Forward・Takami全社E2E標準化とERP刷新。DD&T/事業部が課題からユースケース実装、ICC実証実装、国内TJICと海外連携。組織方針と新人担当は別。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I032",
+      "url": "https://www.takeda.com/our-impact/our-stories/create-the-future-ready-takeda/",
+      "title": "Creating the future-ready Takeda",
+      "summary": "2026/6/24公開。TakamiでSAP S/4HANA基盤、製造SCM財務等のE2E標準化。効果の多くは将来実現の見通しで完了成果としない。",
+      "published": "2026-06-24",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I033",
+      "url": "https://www.takeda.com/jp/careers/new-grads/",
+      "title": "武田薬品新卒採用",
+      "summary": "28見出し/登録はあるが公開職種本文に27要件を含む。DD&T直接28新卒コースは未確認。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I034",
+      "url": "https://www.pgcareers.com/jp/ja/informationtechnology-r",
+      "title": "P&G IT情報戦略本部",
+      "summary": "CEOのグローバル戦略を前提に自らビジネス課題をプロジェクト化しプロセス変革主導、成果まで責任。PMはソリューション/フロー/アプリ統括。コード実作業は主期待でない。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text"
+    },
+    {
+      "id": "V2I035",
+      "url": "https://www.pgcareers.com/jp/ja/recent-grads",
+      "title": "P&G2028新卒採用",
+      "summary": "職種別原則1職種、基本的に職種を変えず専門性育成。IT一覧は28夏職種。冬1/7締切・28本選考導線あるが冬IT有無は未確認。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I036",
+      "url": "https://www.nintendo.co.jp/jobs/recruit/requirements/index.html",
+      "title": "任天堂2028新卒募集要項",
+      "summary": "ネットワークサービス/コーポレートITあり。2025/4-2028/3卒、28/4/1入社可、専攻以外に特性適性も考慮。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I037",
+      "url": "https://www.eneos.co.jp/recruit/recruit/info_new.html",
+      "title": "ENEOS大学大学院卒募集要項",
+      "summary": "研究開発にAI。確認した27卒でIT企画等見送り。28受付やAI小職務配属は未確認。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "full_text"
+    },
+    {
+      "id": "V2I038",
+      "url": "https://www.inpex-recruit.com/people/non_tech/",
+      "title": "INPEX ビジネス総合職職種紹介",
+      "summary": "28登録とマイページ導線。広い総合職の説明をAIグループ配属保証にしない。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I039",
+      "url": "https://www.disco.co.jp/recruit/information/tokyo/new.html",
+      "title": "DISCO東京本社新卒採用",
+      "summary": "2026/1-2027/1末選考、27/4以降出社可能等。総合職の広い戦略/企画期待はWeb職専用配属証拠ではない。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I040",
+      "url": "https://www.nintendo.co.jp/jobs/recruit/process/index.html",
+      "title": "任天堂2028選考の流れ",
+      "summary": "理工1回ES2026/12/15正午-2027/1/6正午JST、Web1/12 23:59。28専用小分野の配属保証は未確認。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    },
+    {
+      "id": "V2I041",
+      "url": "https://careers.fujifilm.com/experienced/person/okubo.html",
+      "title": "富士フイルムICT戦略部 戦略グループ 大久保インタビュー",
+      "summary": "2021キャリア入社、全社視点でヘルスケアDX新事業/ビジネスモデル開発。SYNAPSE Creative Spaceの利用申込/サポートというデリバリー部分を3か月弱でゼロから立上げ。AIアルゴリズム開発担当と混同しない。経営層との近さも証言。",
+      "published": null,
+      "accessed": "2026-12-01",
+      "type": "official",
+      "read_status": "partial"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "I01",
+      "transformation_scope": "グループ横断・事業/業務改革",
+      "transformation_fact": "複数事業の分析と生成AIアーキテクチャ、数年にわたるAIオペレーション改革を職務として明示。",
+      "fact_source_ids": [
+        "V2I001",
+        "V2I004"
+      ],
+      "decision_connection": "プロモーションや施策を支援し分析PJをリードするが、全社経営方針の最終決定権ではない。",
+      "implementation_connection": "LLMアーキテクチャ構築/チューニングまで接続。",
+      "junior_connection": "新卒職務に3-5年後のPJリードが記載。28本選考専門配属は未確認。",
+      "impact_evidence": "幅広い事業を横断する環境の根拠は具体的。社会全体の効果量や全社経営転換成果は未測定。",
+      "maintenance_balance": "単なる保守ではないが分析単発案件も含む。",
+      "verdict": "維持",
+      "recommended_band": 1,
+      "reason": "前回推薦は今回の追加軸でも妥当。技術と複数事業の意思決定に接続できる点を強調。",
+      "caveats": "DS中心の比重、全社構想策定への本人関与、28受付を確認。",
+      "new_facts": [
+        {
+          "text": "D05は短期分析から数年のAI業務改革まで幅があり、3-5年後は分析PJをリードすると明示。",
+          "source_ids": [
+            "V2I001"
+          ]
+        }
+      ],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I02",
+      "transformation_scope": "グループ横断の共通基盤",
+      "transformation_fact": "Sony account/SDOの大規模グローバルな開発運用。",
+      "fact_source_ids": [
+        "V2I002",
+        "V2I004"
+      ],
+      "decision_connection": "基盤を通じ事業横断を可能にするが事業方針や変革テーマの策定は主職責に明記なし。",
+      "implementation_connection": "基盤実装と運用が明確。",
+      "junior_connection": "新卒コースはあるが28詳細は未確認。",
+      "impact_evidence": "横断利用規模は大きい。大規模利用と大規模な意思決定変革を分ける。",
+      "maintenance_balance": "開発と運用を継続する職務。変更を生む側もあるが安定稼働責任もある。",
+      "verdict": "降下",
+      "recommended_band": 2,
+      "reason": "IT技術の構想実装には合う一方、今回重視する全社変革の目的設定への近さでD05/DX戦略より下。",
+      "caveats": "職名にAIエージェントはあるが全社AI戦略担当とは扱わない。",
+      "new_facts": [
+        {
+          "text": "グループ共通プラットフォームという広さの一方、職務本文の中心は開発運用である。",
+          "source_ids": [
+            "V2I002"
+          ]
+        }
+      ],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I03",
+      "transformation_scope": "事業と組むAI変革・全社横断環境",
+      "transformation_fact": "2026横断型の本部が事業と変革プランを実行し、28職務に事業/研究と組むDS/AI設計導入。",
+      "fact_source_ids": [
+        "V2I005",
+        "V2I006",
+        "V2I008"
+      ],
+      "decision_connection": "本部は事業変革に接続。DS/AI個人の全社方針策定の比率は未確認。",
+      "implementation_connection": "現場の問い・AI分析設計・試作提案まで。すべて本番担当とは未確認。",
+      "junior_connection": "28D&T正式職務、個別希望職務の配属保証は未確認。",
+      "impact_evidence": "商品/製造/営業を含むVC変革の方針。生活者AI商品アイデア検証の開始例はあるが社会効果は未確定。",
+      "maintenance_balance": "既存業務分析・効率化も含む。",
+      "verdict": "維持",
+      "recommended_band": 1,
+      "reason": "AIで何を変えるかを事業と考える環境が追加軸に合う。前回の上位推薦を補強。",
+      "caveats": "分析専門化や試作の担当比率と、変革テーマ選定への接点を確認。",
+      "new_facts": [
+        {
+          "text": "2026/4の横断組織統合と、単なる導入効率化を超えて事業の強みを磨くという本部長方針を再確認。",
+          "source_ids": [
+            "V2I005"
+          ]
+        }
+      ],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I04",
+      "transformation_scope": "グローバル共通基盤/業務アプリの刷新",
+      "transformation_fact": "28ITエンジニアリングはアプリ設計開発とIT基盤構築。社員例は共通基盤の将来構造検討と支払システム要件定義。",
+      "fact_source_ids": [
+        "V2I006",
+        "V2I009",
+        "V2I005"
+      ],
+      "decision_connection": "業務構想/技術判断へ接続するが、全社の方針変更をITエンジニア本人が主導する根拠は限定。",
+      "implementation_connection": "設計開発・プログラミング経験を技術判断に戻す実例。",
+      "junior_connection": "28入口あり。一方旧社員例は初期に営業システム運用を経験。",
+      "impact_evidence": "全国卸店を含むシステム刷新の広さ。社会インパクトは間接。",
+      "maintenance_balance": "運用/改善と構造刷新が併存、変革専従保証なし。",
+      "verdict": "降下",
+      "recommended_band": 2,
+      "reason": "IT軸には強いが今回の中心はDX戦略/AI事業変革。技術経験を得る経路として有力。",
+      "caveats": "旧2023社員例と2026組織/28職務を区別。",
+      "new_facts": [
+        {
+          "text": "IT社員例は初期の営業システム運用も語っており、変革だけを担うと読めない。",
+          "source_ids": [
+            "V2I009"
+          ]
+        }
+      ],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I05",
+      "transformation_scope": "先端技術の業務適用/PoC",
+      "transformation_fact": "新人が生成AIの事業ヒアリング、技術検証、課題抽出、活用方法整理まで担当した。",
+      "fact_source_ids": [
+        "V2I006",
+        "V2I007",
+        "V2I008",
+        "V2I005"
+      ],
+      "decision_connection": "事業へ提案できるが全社変革プラン/資源配分の主担当という証拠はない。",
+      "implementation_connection": "自作試作・検証・事業提案という実践の接続は強い。",
+      "junior_connection": "実際の新人生成AI担当例は具体的。ただし2024記事/2025改組注記。",
+      "impact_evidence": "技術の事業適用余地はあるが全社展開・本番成果の実証は薄い。",
+      "maintenance_balance": "保守より探索/試作の比重を確認できる。",
+      "verdict": "降下",
+      "recommended_band": 2,
+      "reason": "変化を起こす活動には合う。一方、全社戦略との近さを重くするとDX戦略企画を上に置くのが自然。",
+      "caveats": "最新技術探索自体が目的化しないか、PoC後の本番/横展開関与を確認。",
+      "new_facts": [
+        {
+          "text": "2024新人例は技術をどう使うかを探りヒアリングから検証まで担当しており、研究そのものより活用への志向に合う。",
+          "source_ids": [
+            "V2I007"
+          ]
+        }
+      ],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I06",
+      "transformation_scope": "全社/事業DX戦略・新規事業",
+      "transformation_fact": "28DX戦略企画は各事業戦略を起点にDX戦略を企画推進し、新規事業を開発する。",
+      "fact_source_ids": [
+        "V2I006",
+        "V2I005",
+        "V2I010"
+      ],
+      "decision_connection": "全社/各事業の未来を描く本部方針と、DX戦略企画の職務が直接対応。経営最終決定権ではない。",
+      "implementation_connection": "comado/スマートファクトリーなど構想から実行へつなぐ活動例。本人のコード担当範囲は未確認。",
+      "junior_connection": "28D&Tの正式職務。ただし配属細分化/初期担当は未保証。",
+      "impact_evidence": "グループのリアルアセットを使う事業変革へ関与しうる。旧全社DX戦略例と2026横断本部で環境を補強。",
+      "maintenance_balance": "基盤管理より変革テーマ/事業づくり側の職務として明確。",
+      "verdict": "上昇",
+      "recommended_band": 1,
+      "reason": "今回もっとも大きく上げるべきI系候補。前回は技術実装の距離を重く見てtier3だったが、全社方針/事業変革志向で強く合う。",
+      "caveats": "AI専任や実装を自ら担う保証はない。戦略担当とAI技術担当の共同実践を面談確認。",
+      "new_facts": [
+        {
+          "text": "2026本部長は縦割りから横断組織へ統合し事業と変革プランを描き実行する共創パートナーを掲げる。",
+          "source_ids": [
+            "V2I005"
+          ]
+        },
+        {
+          "text": "28募集は事業戦略→DX戦略企画推進→新規事業の担当を明示。",
+          "source_ids": [
+            "V2I006"
+          ]
+        }
+      ],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I07",
+      "transformation_scope": "全社のデジタル変革・開発生産販売",
+      "transformation_fact": "27コースはビジネスプロセス変革・生成AIアプリ・デジタルツイン。新しい社員例はデジタル変革推進部でAI基盤/他部署AI/新技術検証。",
+      "fact_source_ids": [
+        "V2I011",
+        "V2I012",
+        "V2I013"
+      ],
+      "decision_connection": "競争力強化と全社変革ミッションに接続するが、具体社員担当はAI基盤と特定業務。全社事業方針の最終策定ではない。",
+      "implementation_connection": "課題からAI/クラウド選定、PO、プロトタイプ評価改善へ接続。",
+      "junior_connection": "具体実例はキャリア入社。28登録と新卒制度から当該配属を保証しない。",
+      "impact_evidence": "開発生産販売の広い影響余地、実例はコンタクトセンター等の局所業務を含む。",
+      "maintenance_balance": "管理だけでなく新規AI活用やプロセス変革を担当する明示あり。",
+      "verdict": "維持",
+      "recommended_band": 1,
+      "reason": "前回推薦は正しく、社内ITにも変革専任的活動がある根拠を強調。",
+      "caveats": "全社ミッションと個人の局所案件を同一視しない。28資格/受付/配属は未確認。",
+      "new_facts": [
+        {
+          "text": "デジタル変革推進部の2024キャリア入社者がAI基盤のPOや他部署AIアプリを担当する具体例を追加。",
+          "source_ids": [
+            "V2I012"
+          ]
+        }
+      ],
+      "checked": "2026-12-01",
+      "suggested_overrides": {
+        "unit": "デジタル情報通信／デジタル変革推進部等の社内DX",
+        "role": "ビジネスプロセス変革・生成AIアプリ企画開発"
+      }
+    },
+    {
+      "id": "I08",
+      "transformation_scope": "モビリティサービス/クラウド基盤",
+      "transformation_fact": "コネクティッドサービス企画開発、OTA基盤、データ利活用や新サービスを職務として明示。",
+      "fact_source_ids": [
+        "V2I011",
+        "V2I013"
+      ],
+      "decision_connection": "モビリティへの事業転換に寄与するが、サービス基盤職の全社方針への本人関与は未確認。",
+      "implementation_connection": "企画からクラウド研究開発/システム実装運用。",
+      "junior_connection": "27新卒職務、28当該配属未確認。",
+      "impact_evidence": "車両/社会をつなぐ新サービスという事業インパクトの経路。効果規模を確定しない。",
+      "maintenance_balance": "新価値開発と継続運用が併存。",
+      "verdict": "維持",
+      "recommended_band": 2,
+      "reason": "IT実装で新しい事業価値を作る候補として有力。ただし全社改革の構想に近いI07より下。",
+      "caveats": "規模の大きい基盤を全社意思決定変革と同一視しない。",
+      "new_facts": [],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I09",
+      "transformation_scope": "DX推進部CoEの全社横断実装",
+      "transformation_fact": "公式は事業部プロダクトとDX推進部CoEを分け、CoEデジタル開発Gが事業ドメインを越え全社DXを支える。",
+      "fact_source_ids": [
+        "V2I014",
+        "V2I015",
+        "V2I016"
+      ],
+      "decision_connection": "事業/経営判断につなぐ内製の方針と、全社技術CoEが接続。ただし経営方針決定は職責未確認。",
+      "implementation_connection": "課題発見提案から設計実装、事業チームのPO補佐/SM/Dev参加まで具体的。",
+      "junior_connection": "新卒DX開発コースの初期デジタル職場は確認。CoE指定配属と28現行回は未確認。",
+      "impact_evidence": "エネルギーを届ける企業から新サービス創出への変革。脱炭素サービスは実例、社会成果量は未測定。",
+      "maintenance_balance": "企画開発運用を自社で継続。守りも伴うが全社変革を技術面から促す機能が具体的。",
+      "verdict": "維持・対象を精密化",
+      "recommended_band": 1,
+      "reason": "前回上位推薦を強化。ただし活動単位を広い社内DXからCoEへ絞ると今回軸の根拠が明瞭。",
+      "caveats": "キャリア職務ページを新卒配属保証へ変換しない。ビジネスモデルAI化は将来方針。",
+      "new_facts": [
+        {
+          "text": "DX推進部デジタル開発Gは全社横断CoE、事業部内開発とは違う配置だと公式が明示。",
+          "source_ids": [
+            "V2I014"
+          ]
+        }
+      ],
+      "checked": "2026-12-01",
+      "suggested_overrides": {
+        "unit": "DX推進部 デジタル開発グループ（CoE）を主に比較",
+        "role": "DX ソフトウェアエンジニアリング／全社横断の内製開発"
+      }
+    },
+    {
+      "id": "I10",
+      "transformation_scope": "データAIによる事業/業務変革",
+      "transformation_fact": "新卒DSは課題設定からAIデータ活用・基盤整備を通じ新価値と社内高度化へ。CDOはビジネスプロセス全体へのAIを方針化。",
+      "fact_source_ids": [
+        "V2I016",
+        "V2I015"
+      ],
+      "decision_connection": "経営としてAIを重視する環境は確認。DS本人が全社の戦略/テーマ選定に関与する比重は未確認。",
+      "implementation_connection": "分析のみでなくAIとデータ基盤も職務範囲。具体本番担当比率は未確認。",
+      "junior_connection": "新卒DS入口あり、28現行日程は未確認。",
+      "impact_evidence": "エネルギー事業の変革に接続しうるが、部署横断案件/効果の個人証拠は限る。",
+      "maintenance_balance": "保守中心とは説明されないが、分析や個別課題中心となる可能性。",
+      "verdict": "維持",
+      "recommended_band": 2,
+      "reason": "AIを事業に使う方向は合う。全社横断の技術実装が具体的なI09CoEより一段確認が多い。",
+      "caveats": "DS専業/モデル研究とAI実装・変革の比率を確認。",
+      "new_facts": [],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I11",
+      "transformation_scope": "医療製品/医師のAI開発ワークフロー",
+      "transformation_fact": "SYNAPSE Creative Spaceは医師が画像診断AIを作り実行する環境をサービス化。",
+      "fact_source_ids": [
+        "V2I019",
+        "V2I020"
+      ],
+      "decision_connection": "顧客医療への提供価値を作るが、医療機関全社の方針変革を主導する職務とは未確認。",
+      "implementation_connection": "管理/アノテーション/学習/実行のプロダクト実装。",
+      "junior_connection": "新卒ソフト/IT入口あり、専用サービスチーム配属は未確認。",
+      "impact_evidence": "臨床のAI活用障壁を下げる仕組み。実患者アウトカムや全医療影響はこの資料で未検証。",
+      "maintenance_balance": "新規開発/サービス化側、運用も必要。",
+      "verdict": "維持",
+      "recommended_band": 2,
+      "reason": "社会的価値の経路が見える製品開発として合う。全社方針変革とは異なる社会への広がりとして比較。",
+      "caveats": "医療AIアルゴリズム研究そのものを志望したと解釈しない。新卒が当該サービス開発担当とは未確認。",
+      "new_facts": [],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I12",
+      "transformation_scope": "グループ横断の基幹刷新/IT戦略",
+      "transformation_fact": "現経験者職務はアプリ/データの戦略策定と実装、基幹統合、M&A発生時の方針と実行。",
+      "fact_source_ids": [
+        "V2I017",
+        "V2I018",
+        "V2I021"
+      ],
+      "decision_connection": "CEO/CDOのDX戦略会議と事業DXチーム/ICT横断支援の体制。職務自身もアーキテクチャ方針を担当。",
+      "implementation_connection": "構想、アーキテクチャ、データ設計、プロジェクト立上げ実行が一貫。",
+      "junior_connection": "現求人PL/PM必須、経験5年以上望ましい。新卒制度はあるがこの職への直接経路は未確認。",
+      "impact_evidence": "グループ全体の統合と複数事業への展開という変革範囲。成果量は別。",
+      "maintenance_balance": "運用ガバナンスも担当するが保守だけでなく戦略/構造刷新を明示。",
+      "verdict": "上昇",
+      "recommended_band": 2,
+      "reason": "新軸のIT側適合は強く、前回tier3より上げる価値がある。仕事内容と新卒応募可能性の条件付き推薦。",
+      "caveats": "富士フイルム採用後HD出向。経験者職務を28新卒募集に読み替えない。",
+      "new_facts": [
+        {
+          "text": "現正式職名はC-DX-01 IT戦略企画立案・推進(アプリ領域)。戦略策定実装・M&A方針まで担当。",
+          "source_ids": [
+            "V2I017"
+          ]
+        }
+      ],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I13",
+      "transformation_scope": "IT基盤と基幹によるDXの支え",
+      "transformation_fact": "情報システムの企画設計運用と、社員の初期ITインフラ維持管理が明記。",
+      "fact_source_ids": [
+        "V2I022",
+        "V2I024",
+        "V2I025",
+        "V2I023"
+      ],
+      "decision_connection": "全社DX目標は経営目標と連動。ただし情報システム職と新事業DX職は公式に区別。",
+      "implementation_connection": "基盤企画/設計運用から変革を支える。",
+      "junior_connection": "直近27は情報システムのみ、DX募集なし。新卒1-2年維持管理の実例。28詳細未確認。",
+      "impact_evidence": "グループ全体へ影響する基盤だが、全社事業方針を変える職務とは別。",
+      "maintenance_balance": "保守管理経験が実在する。改善と刷新もあり、守りだけと断定はしない。",
+      "verdict": "降下",
+      "recommended_band": 3,
+      "reason": "前回IT適合は妥当だが今回の変革構想志向ではDX側I22と区別し順位を下げる。",
+      "caveats": "全社DXの大きな目標をこの情報システム職の直接担当に転写しない。",
+      "new_facts": [
+        {
+          "text": "27公式は情報システムのみでDX募集なし、社員例も1-2年はITインフラ維持管理。",
+          "source_ids": [
+            "V2I025",
+            "V2I024"
+          ]
+        }
+      ],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I14",
+      "transformation_scope": "利用者起点の業務システム改善",
+      "transformation_fact": "フルスクラッチ新規開発が多く、利用者へ提案し業務設計から実装運用を担う。",
+      "fact_source_ids": [
+        "V2I026",
+        "V2I039"
+      ],
+      "decision_connection": "業務提案/設計には近いが、全社の事業方針/戦略転換を担う根拠はない。",
+      "implementation_connection": "上流からコードまで明確に近い。",
+      "junior_connection": "具体求人は3年実務、新卒制度と当該職配属は別。",
+      "impact_evidence": "変革の主体性はあるが主に業務/アプリ単位。",
+      "maintenance_balance": "保守だけでないことは明確。局所改善の比重が高く見える。",
+      "verdict": "降下",
+      "recommended_band": 3,
+      "reason": "前回の実装適合は維持する一方、全社的な大変革を最優先する今回では下位。",
+      "caveats": "変革なし/管理だけという評価ではない。案件範囲と裁量を要確認。",
+      "new_facts": [],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I15",
+      "transformation_scope": "プラント操業変革（実本番）",
+      "transformation_fact": "PFN共同AIが川崎常圧蒸留装置の実操業に使われる。",
+      "fact_source_ids": [
+        "V2I030",
+        "V2I037"
+      ],
+      "decision_connection": "技術による操業方式の転換。全社経営方針を決める職務/担当は未確認。",
+      "implementation_connection": "実システムまで接続しており研究だけで完結しない。",
+      "junior_connection": "27AI研究開発職は確認、28小職務配属/受付不明。",
+      "impact_evidence": "重要インフラの運転方式を変える具体的実績。会社公表の効果で独立評価ではない。",
+      "maintenance_balance": "安定操業を守る目的でも、その実現手段をAIで作り変える活動。",
+      "verdict": "保留維持",
+      "recommended_band": 0,
+      "reason": "研究開発色と全社構想への距離を残す。今回求める全社方針の変革とは対象が一段狭い。",
+      "caveats": "本人はAIモデル研究自体が中心志望ではない。装置の安全運転を守ることも変革の結果になりうる。",
+      "new_facts": [],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I16",
+      "transformation_scope": "全社の課題定義/AI実装/意思決定支援",
+      "transformation_fact": "生産現場から経営企画等まで問い再定義、中長期ロードマップ、技術選定本番横展開、経営層意思決定支援を明示。",
+      "fact_source_ids": [
+        "V2I029",
+        "V2I038"
+      ],
+      "decision_connection": "経営層/事業戦略部門へインサイト、ロードマップ策定。全社最終意思決定者ではない。",
+      "implementation_connection": "Python/クラウド/ML/LLM/RAG/Agentを選び実装しKPI改善。",
+      "junior_connection": "グループに新卒メンバー在籍と明記。ただし今回求人実務5年以上、28直接入口未確認。",
+      "impact_evidence": "国内外グループ・操業から財務経企まで対象の幅。社会インパクト実測や全社転換完了は未確認。",
+      "maintenance_balance": "既存基盤保守部門とAI活用Gの仕事は別。AI職は変革を加速する内製拡大。",
+      "verdict": "上昇",
+      "recommended_band": 2,
+      "reason": "仕事の内容は追加志向に非常に近い。新卒社員在籍の具体証拠が前回の入口距離を一部補強する。",
+      "caveats": "新卒在籍から28採用や本人の担当を保証しない。5年実務求人には現状応募可能と書かない。",
+      "new_facts": [
+        {
+          "text": "AI・データ活用推進Gに新卒メンバー在籍、経営戦略側への意思決定支援を明示。",
+          "source_ids": [
+            "V2I029"
+          ]
+        }
+      ],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I17",
+      "transformation_scope": "社内業務の効率化/基幹の継続提供",
+      "transformation_fact": "内製Java/パッケージ/SaaSを選び基幹等を開発運用し、横断で品質維持と改善。",
+      "fact_source_ids": [
+        "V2I027",
+        "V2I036",
+        "V2I040"
+      ],
+      "decision_connection": "全社に広い関わりはあるが全社の方針/事業モデル変革を担う証拠は薄い。",
+      "implementation_connection": "実装と長期運用に直接関与。",
+      "junior_connection": "28職種/日程確認、小分野適性配属・新卒京都予定。",
+      "impact_evidence": "世界的事業を支えるが、企業ブランドの社会的規模を当該仕事の変革性と同一視しない。",
+      "maintenance_balance": "安定供給/品質維持を明記し今回の主希望と重心差。",
+      "verdict": "降下",
+      "recommended_band": 3,
+      "reason": "前回のIT技術経験との適合は正しいが、追加された全社変革・大きく変える志向では上位に置けない。",
+      "caveats": "保守だけではない。開発/改善も存在するが経営・事業方向の改革への接続が未確認。",
+      "new_facts": [
+        {
+          "text": "公式は多岐システムの安定提供と品質維持に横断で取り組むと明記。",
+          "source_ids": [
+            "V2I027"
+          ]
+        }
+      ],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I18",
+      "transformation_scope": "顧客サービス/データ基盤",
+      "transformation_fact": "クラウドで収集分析基盤を開発運用し、自ら分析しゲーム連携サービス開発まで行う。",
+      "fact_source_ids": [
+        "V2I028",
+        "V2I036",
+        "V2I040"
+      ],
+      "decision_connection": "サービス全体の価値は考えるが全社戦略方針の構想役割は未確認。",
+      "implementation_connection": "データ意味理解から技術選定/実装運用/顧客機能まで近い。",
+      "junior_connection": "28ネットワーク入口、小分野配属未保証。",
+      "impact_evidence": "顧客体験を変える活動だが、社会構造・全社方針変革とは異なる。",
+      "maintenance_balance": "長期的な運用と新サービス両方。",
+      "verdict": "維持",
+      "recommended_band": 3,
+      "reason": "研究のデータ理解とIT軸には合うが、今回の全社変革志向からは下位の条件付き候補。",
+      "caveats": "データ基盤を使うこと自体を大きな経営インパクトの実証としない。",
+      "new_facts": [],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I19",
+      "transformation_scope": "事業プロセスの変革主導/グローバル展開",
+      "transformation_fact": "CEO戦略を前提にITが課題をプロジェクト化し、自ら会社のビジネスプロセスを変えると公式FAQが明示。",
+      "fact_source_ids": [
+        "V2I034",
+        "V2I035"
+      ],
+      "decision_connection": "会社の戦略を理解しビジネス課題解決をIT側から主導。戦略そのものの最終決定権ではない。",
+      "implementation_connection": "PMがソリューション/業務フロー/アプリを他部門/ベンダーと統括し、成果まで責任。",
+      "junior_connection": "社員の1年目裁量証言/Day1方針あり。28職種別IT入口はあるが冬のIT有無・PM小分野は未確認。",
+      "impact_evidence": "日本発のスケールするビジネス変革をミッション化。具体的な社会効果/全社転換成果は公開本文で未定量。",
+      "maintenance_balance": "受け身管理というよりプロセス変革の主導を明示。コード実作業は主期待でない。",
+      "verdict": "大幅上昇",
+      "recommended_band": 1,
+      "reason": "今回の追加軸に対するもっとも直接的な事業会社ITの反例。前回の技術実装距離だけでtier3にした判断を見直す。",
+      "caveats": "自分でコード/AI設計実装を深めたい点とは距離。技術チームとの協働で知見を得られるか確認。",
+      "new_facts": [
+        {
+          "text": "IT部門が依頼を待つのではなく自ら会社のビジネスプロセスを変えるとFAQが明記。",
+          "source_ids": [
+            "V2I034"
+          ]
+        },
+        {
+          "text": "役割の中心はプロセス構築とリーダーシップ、コーディング実作業ではない。",
+          "source_ids": [
+            "V2I034"
+          ]
+        }
+      ],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I20",
+      "transformation_scope": "技術を使う事業イノベーション",
+      "transformation_fact": "DS/DEを別役割としML解析手法/アルゴリズムやUX技術を社内外と開発。",
+      "fact_source_ids": [
+        "V2I034",
+        "V2I035"
+      ],
+      "decision_connection": "IT部門全体の変革ミッションはあるがDS/DEの全社テーマ設定や戦略関与は具体性不足。",
+      "implementation_connection": "技術研究/実装はPMより近い可能性。ただし職務比率未確認。",
+      "junior_connection": "IT採用からDS/DE小役割専任配属未確認。",
+      "impact_evidence": "社内外イノベーションの対象、具体社会成果は未検証。",
+      "maintenance_balance": "保守職と説明されないが、変革構想への本人接続も未確認。",
+      "verdict": "保留維持",
+      "recommended_band": 0,
+      "reason": "新軸ではP&G内でPM I19を優先。AI技術専門性と事業変革の比重が判明すれば再評価。",
+      "caveats": "IT全体FAQの実作業非中心をDS/DEに機械的適用しない一方、DS求人の専任保証もない。",
+      "new_facts": [],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I21",
+      "transformation_scope": "全社E2Eのデータ/AI変革・国内ICC",
+      "transformation_fact": "日本公式はTakamiでERP刷新/E2E業務再設計・全社データ統合、DD&Tと事業がユースケース創出実装、国内TJICを明記。",
+      "fact_source_ids": [
+        "V2I031",
+        "V2I032",
+        "V2I033"
+      ],
+      "decision_connection": "データ＆AIカウンシルの方向性とDD&T/事業横断推進が接続。TJIC新人が全社戦略を定める証拠はない。",
+      "implementation_connection": "ICCが実証から実装、事業部と協働して価値モデル化。",
+      "junior_connection": "28登録あるがDD&T直結新卒入口未確認。既存他職種から異動保証はしない。",
+      "impact_evidence": "製造SCM品質財務をつなぎ患者への供給速度/確実性を高める経路。多くは進行中/目標。",
+      "maintenance_balance": "既存ERP守るだけではなくE2E再設計。規制品質/安全運用も必要。",
+      "verdict": "上昇",
+      "recommended_band": 2,
+      "reason": "今回の全社変革志向で部署活動としての価値が高まる。新卒接続不明なので上位20に無条件採用は慎重。",
+      "caveats": "世界全体Takamiと日本TJIC各個人の担当は別。2025始動・今後数年の実装と完了効果を分ける。",
+      "new_facts": [
+        {
+          "text": "Takamiは全社のE2E再設計とデータ基盤統合という仕事を変えるプログラムであり、AIツール配布だけではない。",
+          "source_ids": [
+            "V2I031",
+            "V2I032"
+          ]
+        }
+      ],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I22",
+      "transformation_scope": "経営高度化・全社/事業変革・新規事業",
+      "transformation_fact": "DX職務は情報システムと区別され、経営高度化/事業変革/新規事業を関係部門と行う。",
+      "fact_source_ids": [
+        "V2I022",
+        "V2I023",
+        "V2I025"
+      ],
+      "decision_connection": "経営KPIと同じDX目標、全社データ活用構想に接続。ただし個人の全社意思決定権ではない。",
+      "implementation_connection": "ADAMSの内製データ統合とSCM業務への展開は会社実例。DX職本人の実装担当は未確認。",
+      "junior_connection": "27DX募集なし、28登録あるが直接募集未確認。",
+      "impact_evidence": "食/健康の事業変革を経営と結ぶ。社会変革の完了や効果量は未検証。",
+      "maintenance_balance": "IT基盤運用側I13と区別した変革側。",
+      "verdict": "新規",
+      "recommended_band": 2,
+      "reason": "企業名でなく同じ採用領域内部の活動差が今回の選択に直結する。",
+      "caveats": "仕事は合うが28入口の弱さがあり条件付き。",
+      "new_facts": [
+        {
+          "text": "同一のデジタル・情報システムの中でDX=経営/事業変革、情報システム=基盤基幹企画運用を公式が区別。",
+          "source_ids": [
+            "V2I022"
+          ]
+        }
+      ],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "I23",
+      "transformation_scope": "新規事業/デジタルビジネスモデル",
+      "transformation_fact": "ICT戦略部戦略グループの社員は全社視点でヘルスケアの新事業を企画、AIサービスのデリバリー部分を立上げ。",
+      "fact_source_ids": [
+        "V2I041",
+        "V2I018",
+        "V2I020",
+        "V2I021"
+      ],
+      "decision_connection": "経営層との近さ、企業戦略に触れた課題設定を社員が証言。意思決定者であるとは言っていない。",
+      "implementation_connection": "MVPで形にしユーザー反応を検証、サービスデリバリー仕組みの設計実装。",
+      "junior_connection": "経験者の具体例。新卒直接接続は未確認。",
+      "impact_evidence": "医師のAI開発を広げる新提供価値。実際の臨床効果量は未測定。",
+      "maintenance_balance": "保守管理中心でなく新規価値/事業モデル創出。",
+      "verdict": "新規",
+      "recommended_band": 2,
+      "reason": "同じICT戦略部でもI12の基幹統合と異なる新事業側。今回の志向に応じて見るべき粒度。",
+      "caveats": "DX発信/ステークホルダー対応も担当する。新事業のみ・AI技術開発のみとしない。",
+      "new_facts": [
+        {
+          "text": "ヘルスケア新事業を企画する戦略グループの実活動と、SYNAPSE Creative Spaceのデリバリー立上げ例を追加。",
+          "source_ids": [
+            "V2I041"
+          ]
+        }
+      ],
+      "checked": "2026-12-01"
+    }
+  ],
+  "new_candidates": [
+    {
+      "id": "I22",
+      "company": "味の素",
+      "unit": "デジタル・情報システム領域／DX（DX推進部等）",
+      "role": "経営高度化・事業変革・新規事業開拓（職務として確認）",
+      "track": "IT/AI",
+      "activities": "関係部門と組み、データ・AIを事業と経営の変革や新規事業へつなぐ。情報システムの基盤運用側とは分けて比較。",
+      "facts": [
+        {
+          "claim": "公式新卒職務紹介はDXを経営高度化・事業変革・新規事業開拓と定義し、情報システムと区別する。",
+          "source_id": "V2I022"
+        },
+        {
+          "claim": "DXのゴールを経営目標と同一にし、ADAMSによるSCMデータ統合・生産計画高度化等を進める。",
+          "source_id": "V2I023"
+        },
+        {
+          "claim": "確認できた27卒募集は情報システムのみでDX募集なし。28は登録導線があるがDX募集詳細未確認。",
+          "source_id": "V2I025"
+        }
+      ],
+      "fit_ai": "強い可能性：全社AI活用とデータドリブン経営。ただしDX個人のAI実装比率未確認。",
+      "fit_it": "強い：経営/事業と技術をつなぐ構想。コード実装担当の具体性は弱い。",
+      "recommendation": "全社の経営高度化・事業モデルを変える活動は今回の志向に近い。同じデジタル情報システムでも守る側と変える側を職務で選びたい。",
+      "difference": "自社内で企業変革を構想実行する。複数顧客を支援する案件型の経験とは違い一社へ深く関与。",
+      "limitations": "27卒DX募集なし、28直接入口未確認。グループのDX施策を希望配属先の個人責任へ転写しない。AIモデル開発中心ではないが具体AI実装比率も未確認。",
+      "japan_evidence": "日本語新卒職務説明と国内食品SCMで2024からデータ実務利用の公式例。",
+      "entry": {
+        "status": "仕事内容有力／28DX入口未確認・27DX募集なし",
+        "detail": "28登録はあるが公開要項は27情報システムのみでDX募集なし。DX専用28募集と配属を別確認。",
+        "url": "https://www.ajinomoto.co.jp/company/jp/recruit/fresh/recruit/requirements-digital.html"
+      },
+      "tech": {
+        "quantity": 3,
+        "quality": 2,
+        "japanese": "あり",
+        "detail": "ADAMSのアーキテクチャ/データ連携と具体事業例。DX本人のコード実装や手法詳細は限定。"
+      },
+      "sources": [
+        {
+          "id": "V2I022",
+          "url": "https://www.ajinomoto.co.jp/company/jp/recruit/fresh/work/job-digital.html",
+          "title": "味の素 デジタル・情報システムの職務",
+          "summary": "DX=経営高度化・事業変革・新規事業開拓。情報システム=基盤基幹の企画設計運用。同じ入口名でも職務2系統。28マイページ導線あり。",
+          "published": null,
+          "accessed": "2026-12-01",
+          "type": "official",
+          "read_status": "full_text"
+        },
+        {
+          "id": "V2I023",
+          "url": "https://www.ajinomoto.co.jp/company/jp/aboutus/dx/strategy.html",
+          "title": "味の素DX戦略",
+          "summary": "DX経営KPI連動。ADAMS内製アジャイル開発保守を核に、2024から国内食品SCMデータ実務利用。流通在庫推計・生産計画/在庫削減等の取り組み。全社方針と個々の配属は別。",
+          "published": null,
+          "accessed": "2026-12-01",
+          "type": "official",
+          "read_status": "partial"
+        },
+        {
+          "id": "V2I025",
+          "url": "https://www.ajinomoto.co.jp/company/jp/recruit/fresh/recruit/requirements-digital.html",
+          "title": "味の素デジタル情報システム募集要項(2027)",
+          "summary": "27は情報システムのみ、DX募集なしと明記。締切2026/2/3正午経過。28DX専用募集・配属へ流用不可。",
+          "published": null,
+          "accessed": "2026-12-01",
+          "type": "official",
+          "read_status": "full_text"
+        }
+      ],
+      "suggested_tier": 2,
+      "rank_label": "添付66 味の素",
+      "checked": "2026-12-01",
+      "ranking": {
+        "company": "味の素",
+        "eligible": true,
+        "comparisons": [
+          {
+            "source_id": "RANK-ATTACHMENT",
+            "value": 66,
+            "reference": 65,
+            "label": "味の素",
+            "comparison": "above_or_equal"
+          },
+          {
+            "source_id": "RANK-T",
+            "value": 64,
+            "reference": 65,
+            "label": "味の素",
+            "comparison": "below"
+          },
+          {
+            "source_id": "RANK-R-overall",
+            "value": 61.9,
+            "reference": 60.9,
+            "label": "味の素",
+            "comparison": "above_or_equal"
+          }
+        ],
+        "disagreement": true,
+        "label": "資料差あり",
+        "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+      }
+    },
+    {
+      "id": "I23",
+      "company": "富士フイルム",
+      "unit": "ICT戦略部 戦略グループ（社員の活動例）",
+      "role": "ヘルスケアDX・新規ビジネスモデル企画開発",
+      "track": "IT/AI",
+      "activities": "全社の視点で自社アセットとデジタルを組み合わせ、事業部に伴走してヘルスケアの新事業・提供価値を作る。",
+      "facts": [
+        {
+          "claim": "キャリア入社社員はICT戦略部戦略グループで新規ビジネス企画とDXコミュニケーション戦略を担当する。",
+          "source_id": "V2I041"
+        },
+        {
+          "claim": "医師向けAI開発サービスSYNAPSE Creative Spaceの利用申込/サポートの仕組みをゼロから3か月弱で立ち上げた実例がある。",
+          "source_id": "V2I041"
+        },
+        {
+          "claim": "全社DXはCEO/CDOのDX戦略会議と事業チーム/ICT等横断支援で推進する。",
+          "source_id": "V2I018"
+        }
+      ],
+      "fit_ai": "中程度：医療AIを使える提供モデルを構築。AIアルゴリズム/モデル開発担当ではない。",
+      "fit_it": "強い：事業構想をデジタルサービスの仕組みへ具体化し試す。",
+      "recommendation": "社会課題と企業アセットから新しい事業を構想し、実サービスまで形にする点が、今回の大きく変える志向に合う。",
+      "difference": "自社で事業モデルを作り価値の獲得まで担う。顧客企業の全社方針を助言する役割とは異なる。",
+      "limitations": "約15年の事業開発経験を持つキャリア入社例。28新卒から戦略グループ/この役割への直接経路は未確認。AI開発基盤のコア技術ではなくデリバリー部分の事例。経営層に近い証言は最終決定権の証拠ではない。",
+      "japan_evidence": "日本のICT戦略部の公式社員記事と国内医師向けサービス実例。",
+      "entry": {
+        "status": "部門活動・経験者例／新卒直接経路未確認",
+        "detail": "会社28新卒入口はあるがICT戦略グループ・DX新事業職専用配属は未確認。経験者の役割を新卒求人にしない。",
+        "url": "https://careers.fujifilm.com/graduates/recruit/"
+      },
+      "tech": {
+        "quantity": 2,
+        "quality": 2,
+        "japanese": "あり",
+        "detail": "MVP/事業構想/サービス化の過程が具体的。AI実装の手法は別チーム。"
+      },
+      "sources": [
+        {
+          "id": "V2I041",
+          "url": "https://careers.fujifilm.com/experienced/person/okubo.html",
+          "title": "富士フイルムICT戦略部 戦略グループ 大久保インタビュー",
+          "summary": "2021キャリア入社、全社視点でヘルスケアDX新事業/ビジネスモデル開発。SYNAPSE Creative Spaceの利用申込/サポートというデリバリー部分を3か月弱でゼロから立上げ。AIアルゴリズム開発担当と混同しない。経営層との近さも証言。",
+          "published": null,
+          "accessed": "2026-12-01",
+          "type": "official",
+          "read_status": "partial"
+        },
+        {
+          "id": "V2I018",
+          "url": "https://holdings.fujifilm.com/ja/about/dx/structure",
+          "title": "富士フイルムDX推進体制",
+          "summary": "CEO議長/CDO副議長DX戦略会議。各事業DXチームとICT・経営企画・人事の横断支援。意思決定機関と各個人の権限は別。",
+          "published": null,
+          "accessed": "2026-12-01",
+          "type": "official",
+          "read_status": "full_text"
+        },
+        {
+          "id": "V2I020",
+          "url": "https://reili.fujifilm.com/development/index.html",
+          "title": "REiLI AI Development Platform",
+          "summary": "SYNAPSE Creative Spaceは画像診断AI開発の管理・アノテーション・学習・実行を提供する日本語サービス。顧客医療業務への価値と全社方針関与は別。",
+          "published": null,
+          "accessed": "2026-12-01",
+          "type": "official",
+          "read_status": "full_text"
+        },
+        {
+          "id": "V2I021",
+          "url": "https://careers.fujifilm.com/graduates/recruit/",
+          "title": "富士フイルム新卒技術系採用",
+          "summary": "28登録あり。ICT戦略専用の28配属コースは公開本文で未確認。",
+          "published": null,
+          "accessed": "2026-12-01",
+          "type": "official",
+          "read_status": "partial"
+        }
+      ],
+      "suggested_tier": 2,
+      "rank_label": "添付65 富士フイルム",
+      "checked": "2026-12-01",
+      "ranking": {
+        "company": "富士フイルム",
+        "eligible": true,
+        "comparisons": [
+          {
+            "source_id": "RANK-ATTACHMENT",
+            "value": 65,
+            "reference": 65,
+            "label": "富士フイルム",
+            "comparison": "above_or_equal"
+          },
+          {
+            "source_id": "RANK-T",
+            "value": 65,
+            "reference": 65,
+            "label": "富士フイルム",
+            "comparison": "above_or_equal"
+          },
+          {
+            "source_id": "RANK-R-overall",
+            "value": 62.6,
+            "reference": 60.9,
+            "label": "富士フィルム",
+            "comparison": "above_or_equal"
+          }
+        ],
+        "disagreement": false,
+        "label": "同等以上を確認",
+        "scope_note": "掲載企業・表記を探索する根拠。対象職種の難易度の保証ではない。"
+      }
+    }
+  ],
+  "summary": {
+    "coverage": "I01-I21全21活動を新軸で再評価、I22/I23を追加。元の出典を再取得し、全社変革との接続を追加探索。",
+    "highest_recommendations": [
+      "I06",
+      "I19",
+      "I01",
+      "I07",
+      "I09",
+      "I03"
+    ],
+    "material_corrections": [
+      "P&G I19はコード実作業を主期待にしない点だけで下位に置かず、CEO戦略に基づくプロセス変革主導を今回重く評価。",
+      "I13情報システムとI22DXを区別。27DX募集なしを保持。",
+      "I09はCoEと事業部プロダクト開発の差を明示。CoEを新卒確約としない。",
+      "I12現正式職名/HD出向/経験者要件を更新。",
+      "INPEX I16の新卒社員在籍は確認したが28直接募集保証なし。",
+      "Suntory I05新人例は2024/2025旧組織。2026本部統合と混同しない。"
+    ],
+    "counterevidence": "事業会社ITにも変革を主導する組織がある一方、任天堂や味の素社員の初期キャリアには安定運用/維持管理の明示があり、企業名で一括評価しない。"
+  }
+}
