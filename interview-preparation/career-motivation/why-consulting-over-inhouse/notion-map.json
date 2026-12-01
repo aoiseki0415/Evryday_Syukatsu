@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-01",
+  "parent": {
+    "id": "429161f28097807d8167f551e63b6391",
+    "url": "https://app.notion.com/p/429161f28097807d8167f551e63b6391",
+    "title": "なぜ事業会社ではなくてコンサルに？"
+  },
+  "children": [
+    {
+      "id": "429161f28097812f8907f3c36e0661d8",
+      "title": "00｜今回の問いと、自己分析とのつながり",
+      "url": "https://app.notion.com/p/429161f28097812f8907f3c36e0661d8",
+      "section": "前提"
+    },
+    {
+      "id": "429161f28097818b9acef623adb6c338",
+      "title": "01｜日々の仕事の重心を比べる",
+      "url": "https://app.notion.com/p/429161f28097818b9acef623adb6c338",
+      "section": "1"
+    },
+    {
+      "id": "429161f28097811b9c6de12c8bfae2a6",
+      "title": "02｜導入・変革の構想と具体化を担う",
+      "url": "https://app.notion.com/p/429161f28097811b9c6de12c8bfae2a6",
+      "section": "2"
+    },
+    {
+      "id": "429161f2809781ac9623e4429bc72af1",
+      "title": "03｜比較と志向を重ねた、現時点の結論",
+      "url": "https://app.notion.com/p/429161f2809781ac9623e4429bc72af1",
+      "section": "3"
+    }
+  ],
+  "diagrams": [
+    {
+      "asset": "assets/career-focus.html",
+      "upload_id": "429161f2-8097-8142-94ca-00b2c4c2eaca",
+      "block_source": "notion-file-block://429161f2-8097-8123-9885-ca0839c59daa/690a9cee-bb51-4f0d-9dfe-343dedce0bb5?space_id=940161f2-8097-8172-9cae-0003eed707a4&name=career-focus.html"
+    },
+    {
+      "asset": "assets/transformation-role.html",
+      "upload_id": "429161f2-8097-81fb-a072-00b20698c597",
+      "block_source": "notion-file-block://429161f2-8097-817d-afd7-f30b9f1f2bf2/f1dc8df4-1d31-449d-9d8c-b728336bf7ce?space_id=940161f2-8097-8172-9cae-0003eed707a4&name=transformation-role.html"
+    }
+  ]
+}
