@@ -1,5 +1,9 @@
 # 就活戦略プロジェクト：引き継ぎ
 
+## 最新の本人の反応（2026-12-01、V2調査後）
+
+本人は今回の事業会社側候補には全然惹かれないと説明。特定の一社でIT/AIを扱うことより、**いろいろな企業で変革・導入を実現したい**ことが、コンサル/SIerを見てきた動機。「コンサル志向」を所属企業の種類だけとして外さず、この働き方の希望を維持する。社会へのインパクト、全社変革、構想/実践接続は継続。外部側の周辺知識・他社経験・主導への期待は本人の仮説と職務事実を区別。事業会社の一律永久除外・個別応募判断ではない。「なぜ事業会社でなくコンサルか」は本人が別途考えたい論点として保持する。[説明・反応・Codex解釈](logs/2026-12-01-multiple-company-transformation-motivation.md)。Notionと企業DBは変更なし。以下のV2推薦はCodexの調査結果で、本人の志望先決定としない。
+
 ## 補助調査の再開点（2026-12-01 V2、本線は維持）
 
 本人の「社会への大インパクト、保守管理より変革、将来は全社方針・事業を変えたい」を加えて再調査。[現行結果](research/supplementary/2026-11-30-beyond-consulting/README.md)→[50活動](research/supplementary/2026-11-30-beyond-consulting/RESULTS.md)→[前回からの再評価](research/supplementary/2026-11-30-beyond-consulting/CHANGES.md)。42企業80活動を再評価し、29企業50活動を20／15／15で推薦。今回公式133 URLを取得・再確認（新規35、前回98）、累計公式189 URL。主表外30活動。指定[Notion](https://app.notion.com/p/428161f2809780329986ea75dff96c82)の一覧・詳細をV2へ上書き。読み戻しは同フォルダverification.json。[作業ログ](logs/2026-12-01-beyond-consulting-transformation-update.md)。
