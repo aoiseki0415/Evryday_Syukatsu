@@ -1,0 +1,542 @@
+{
+  "date": "2026-12-02",
+  "root": {
+    "id": "428161f2809780329986ea75dff96c82",
+    "url": "https://app.notion.com/p/428161f2809780329986ea75dff96c82"
+  },
+  "groups": {
+    "cloud": {
+      "id": "42a161f28097819eb643e2e04f00dbc3",
+      "url": "https://app.notion.com/p/42a161f28097819eb643e2e04f00dbc3",
+      "title": "クラウド・データ・AI基盤"
+    },
+    "apps": {
+      "id": "42a161f2809781a5a426eb485dd01630",
+      "url": "https://app.notion.com/p/42a161f2809781a5a426eb485dd01630",
+      "title": "業務ソフトウェア・ワークフロー"
+    },
+    "infra": {
+      "id": "42a161f2809781c3ba80ce2a7e28b12d",
+      "url": "https://app.notion.com/p/42a161f2809781c3ba80ce2a7e28b12d",
+      "title": "計算・エッジ・セキュリティ基盤"
+    },
+    "models": {
+      "id": "42a161f2809781188512f7142f579b0c",
+      "url": "https://app.notion.com/p/42a161f2809781188512f7142f579b0c",
+      "title": "基盤モデル・AI製品"
+    },
+    "screen": {
+      "id": "42a161f2809781ecba8dcb6f50fae361",
+      "url": "https://app.notion.com/p/42a161f2809781ecba8dcb6f50fae361",
+      "title": "探索台帳｜保留と対象外の理由"
+    },
+    "method": {
+      "id": "42a161f2809781fc9f47fcb1d906082a",
+      "url": "https://app.notion.com/p/42a161f2809781fc9f47fcb1d906082a",
+      "title": "調査方法｜製品・職務・採用・偏差値"
+    }
+  },
+  "archive": {
+    "id": "42a161f2809781ac8ebcf66619c9bc69",
+    "url": "https://app.notion.com/p/42a161f2809781ac8ebcf66619c9bc69",
+    "title": "補足｜過去の調査・2026年12月1日版",
+    "prior_version": "2026-12-01",
+    "moved_page_ids": [
+      "428161f2809781c6a690ed73ef701a83",
+      "428161f2809781b7bd56f35ba38a7ac2",
+      "428161f28097817f8a43cad153730ddc",
+      "428161f2809781af8d32f71bfa9170ae",
+      "428161f28097811d95f4cf4c639709a8"
+    ],
+    "legacy_detail_pages": 62
+  },
+  "companies": {
+    "openai": {
+      "id": "42a161f28097816b85c2ee716b70f13a",
+      "url": "https://app.notion.com/p/42a161f28097816b85c2ee716b70f13a",
+      "title": "OpenAI（日本）｜基盤モデル・エージェント",
+      "group": "models",
+      "tier": "primary",
+      "roles": [
+        {
+          "id": "42a161f28097816ba8eccd4bd7e0de87",
+          "url": "https://app.notion.com/p/42a161f28097816ba8eccd4bd7e0de87",
+          "title": "Forward Deployed Engineer（東京）"
+        }
+      ]
+    },
+    "anthropic": {
+      "id": "42a161f28097815a945ceb19aeeb9635",
+      "url": "https://app.notion.com/p/42a161f28097815a945ceb19aeeb9635",
+      "title": "Anthropic Japan｜基盤モデル・エージェント",
+      "group": "models",
+      "tier": "primary",
+      "roles": [
+        {
+          "id": "42a161f2809781cf94ccd22866f415ec",
+          "url": "https://app.notion.com/p/42a161f2809781cf94ccd22866f415ec",
+          "title": "Applied AI Architect（東京）"
+        }
+      ]
+    },
+    "cloudflare": {
+      "id": "42a161f2809781349a0acb2ae4913373",
+      "url": "https://app.notion.com/p/42a161f2809781349a0acb2ae4913373",
+      "title": "Cloudflare（日本）｜ネットワーク・エッジ基盤",
+      "group": "infra",
+      "tier": "adjacent",
+      "roles": [
+        {
+          "id": "42a161f280978105a3ecf8c193407c52",
+          "url": "https://app.notion.com/p/42a161f280978105a3ecf8c193407c52",
+          "title": "Senior Customer Engineer（東京）"
+        }
+      ]
+    },
+    "crowdstrike": {
+      "id": "42a161f280978106b1f2f4d7e427d3fc",
+      "url": "https://app.notion.com/p/42a161f280978106b1f2f4d7e427d3fc",
+      "title": "CrowdStrike（日本）｜セキュリティ基盤",
+      "group": "infra",
+      "tier": "adjacent",
+      "roles": [
+        {
+          "id": "42a161f28097812197f8da355e3fc4e1",
+          "url": "https://app.notion.com/p/42a161f28097812197f8da355e3fc4e1",
+          "title": "Regional Sales Engineer（東京）"
+        }
+      ]
+    },
+    "pfn": {
+      "id": "42a161f2809781f395a0d7ade9e7d019",
+      "url": "https://app.notion.com/p/42a161f2809781f395a0d7ade9e7d019",
+      "title": "Preferred Networks｜AI製品・ソリューション",
+      "group": "models",
+      "tier": "primary",
+      "roles": [
+        {
+          "id": "42a161f2809781d8a39bfa49c3378d2b",
+          "url": "https://app.notion.com/p/42a161f2809781d8a39bfa49c3378d2b",
+          "title": "AIプロダクツ＆ソリューションズ｜ソリューションアーキテクト"
+        }
+      ]
+    },
+    "trendmicro": {
+      "id": "42a161f28097811888ace9438af41e48",
+      "url": "https://app.notion.com/p/42a161f28097811888ace9438af41e48",
+      "title": "トレンドマイクロ｜セキュリティ基盤",
+      "group": "infra",
+      "tier": "adjacent",
+      "roles": [
+        {
+          "id": "42a161f28097810689ebe9fed2854090",
+          "url": "https://app.notion.com/p/42a161f28097810689ebe9fed2854090",
+          "title": "TrendAI｜FDEの国内活動（計画）"
+        }
+      ]
+    },
+    "apple": {
+      "id": "42a161f2809781e39613fd298579e3d6",
+      "url": "https://app.notion.com/p/42a161f2809781e39613fd298579e3d6",
+      "title": "Apple Japan｜端末・業務環境",
+      "group": "apps",
+      "tier": "adjacent",
+      "roles": [
+        {
+          "id": "42a161f2809781d7b08ffc48bab16697",
+          "url": "https://app.notion.com/p/42a161f2809781d7b08ffc48bab16697",
+          "title": "Enterprise/Education System Engineer（東京の過去例）"
+        }
+      ]
+    },
+    "aws": {
+      "id": "42a161f28097817b8b5cd98aa16a6a53",
+      "url": "https://app.notion.com/p/42a161f28097817b8b5cd98aa16a6a53",
+      "title": "アマゾン ウェブ サービス ジャパン（AWS）｜クラウド・AI基盤",
+      "group": "cloud",
+      "tier": "primary",
+      "roles": [
+        {
+          "id": "42a161f2809781c9b912d702c6437eea",
+          "url": "https://app.notion.com/p/42a161f2809781c9b912d702c6437eea",
+          "title": "AWS Professional Services｜Associate ML Engineer"
+        },
+        {
+          "id": "42a161f280978136bfaefc15ece82fa2",
+          "url": "https://app.notion.com/p/42a161f280978136bfaefc15ece82fa2",
+          "title": "AWS Professional Services｜Professional Services Business／Cloud Strategy & Operations Advisory"
+        },
+        {
+          "id": "42a161f28097816daf3edffc05bd4a27",
+          "url": "https://app.notion.com/p/42a161f28097816daf3edffc05bd4a27",
+          "title": "Solutions Architect"
+        }
+      ]
+    },
+    "microsoft": {
+      "id": "42a161f2809781088946f61d4d624fc4",
+      "url": "https://app.notion.com/p/42a161f2809781088946f61d4d624fc4",
+      "title": "日本マイクロソフト｜クラウド・業務ソフトウェア",
+      "group": "cloud",
+      "tier": "primary",
+      "roles": [
+        {
+          "id": "42a161f280978128a367c5f011e3f87c",
+          "url": "https://app.notion.com/p/42a161f280978128a367c5f011e3f87c",
+          "title": "Customer Success｜Cloud Solution Architect"
+        },
+        {
+          "id": "42a161f2809781529f21f98e90f4cd2e",
+          "url": "https://app.notion.com/p/42a161f2809781529f21f98e90f4cd2e",
+          "title": "技術営業｜Solution Engineer"
+        }
+      ]
+    },
+    "google-cloud": {
+      "id": "42a161f2809781738de7dbfc67103754",
+      "url": "https://app.notion.com/p/42a161f2809781738de7dbfc67103754",
+      "title": "Google（Google Cloud 日本）｜クラウド・AI基盤",
+      "group": "cloud",
+      "tier": "primary",
+      "roles": [
+        {
+          "id": "42a161f2809781a0a1a9cced0d6313cc",
+          "url": "https://app.notion.com/p/42a161f2809781a0a1a9cced0d6313cc",
+          "title": "Forward Deployed Engineer, Generative AI"
+        },
+        {
+          "id": "42a161f280978180a8f8c18a3aed3343",
+          "url": "https://app.notion.com/p/42a161f280978180a8f8c18a3aed3343",
+          "title": "AI Customer Engineer, AI Platform"
+        },
+        {
+          "id": "42a161f28097816699f3e8c9816ce551",
+          "url": "https://app.notion.com/p/42a161f28097816699f3e8c9816ce551",
+          "title": "Technical Account Manager, Google Cloud Consulting"
+        }
+      ]
+    },
+    "cisco": {
+      "id": "42a161f28097814e8f56de9773749be7",
+      "url": "https://app.notion.com/p/42a161f28097814e8f56de9773749be7",
+      "title": "シスコシステムズ｜ネットワーク・AIインフラ",
+      "group": "infra",
+      "tier": "primary",
+      "roles": [
+        {
+          "id": "42a161f2809781f5ae39dd9323ae4e30",
+          "url": "https://app.notion.com/p/42a161f2809781f5ae39dd9323ae4e30",
+          "title": "Customer Experience｜Consulting Engineer"
+        }
+      ]
+    },
+    "nvidia": {
+      "id": "42a161f280978152b865e0ffaa10fac3",
+      "url": "https://app.notion.com/p/42a161f280978152b865e0ffaa10fac3",
+      "title": "日本NVIDIA｜AI計算基盤・ソフトウェア",
+      "group": "infra",
+      "tier": "primary",
+      "roles": [
+        {
+          "id": "42a161f28097817ab95dc2079be4312d",
+          "url": "https://app.notion.com/p/42a161f28097817ab95dc2079be4312d",
+          "title": "Solutions Architect, Generative AI / Manufacturing"
+        }
+      ]
+    },
+    "hpe": {
+      "id": "42a161f280978190bd7dee74bf6e0557",
+      "url": "https://app.notion.com/p/42a161f280978190bd7dee74bf6e0557",
+      "title": "日本ヒューレット・パッカード（HPE）｜ハイブリッドクラウド・AIインフラ",
+      "group": "infra",
+      "tier": "primary",
+      "roles": [
+        {
+          "id": "42a161f2809781e891ceee8197f299de",
+          "url": "https://app.notion.com/p/42a161f2809781e891ceee8197f299de",
+          "title": "プリセールスアーキテクト"
+        },
+        {
+          "id": "42a161f2809781ae96a8ffd2eafd6ba2",
+          "url": "https://app.notion.com/p/42a161f2809781ae96a8ffd2eafd6ba2",
+          "title": "システムエンジニア"
+        }
+      ]
+    },
+    "ibm-technology": {
+      "id": "42a161f280978196af49fd20a20c6c00",
+      "url": "https://app.notion.com/p/42a161f280978196af49fd20a20c6c00",
+      "title": "日本IBM（テクノロジー事業本部に限定）｜企業ソフトウェア・ハイブリッドクラウド",
+      "group": "screen",
+      "tier": "screen",
+      "roles": [
+        {
+          "id": "42a161f28097819fa50df9956aabdfb1",
+          "url": "https://app.notion.com/p/42a161f28097819fa50df9956aabdfb1",
+          "title": "IBM Expert Labs｜ITスペシャリスト（テクノロジー事業本部）"
+        },
+        {
+          "id": "42a161f2809781e8bed3d58ca5d152b5",
+          "url": "https://app.notion.com/p/42a161f2809781e8bed3d58ca5d152b5",
+          "title": "ソリューションエンジニア（テクニカルセールス）｜テクノロジー事業本部"
+        }
+      ]
+    },
+    "vmware-broadcom": {
+      "id": "42a161f280978199a542c3d35eb30c7a",
+      "url": "https://app.notion.com/p/42a161f280978199a542c3d35eb30c7a",
+      "title": "Broadcom Japan（VMware by Broadcom）｜プライベートクラウド・仮想化",
+      "group": "screen",
+      "tier": "screen",
+      "roles": [
+        {
+          "id": "42a161f280978165b1e2f7909f6cbde6",
+          "url": "https://app.notion.com/p/42a161f280978165b1e2f7909f6cbde6",
+          "title": "VMware Cloud Foundation Technical Account Manager"
+        }
+      ]
+    },
+    "sap": {
+      "id": "42a161f28097815eabf3e8e924b21816",
+      "url": "https://app.notion.com/p/42a161f28097815eabf3e8e924b21816",
+      "title": "SAPジャパン｜基幹業務・ERP",
+      "group": "apps",
+      "tier": "primary",
+      "roles": [
+        {
+          "id": "42a161f280978166bbf9e188662f7acb",
+          "url": "https://app.notion.com/p/42a161f280978166bbf9e188662f7acb",
+          "title": "SAP BDC Data Architect"
+        },
+        {
+          "id": "42a161f2809781ff9f70fc148d790866",
+          "url": "https://app.notion.com/p/42a161f2809781ff9f70fc148d790866",
+          "title": "STAR Digital Customer Engagement Manager"
+        }
+      ]
+    },
+    "salesforce": {
+      "id": "42a161f2809781778010d4ecb1817de5",
+      "url": "https://app.notion.com/p/42a161f2809781778010d4ecb1817de5",
+      "title": "セールスフォース・ジャパン｜顧客業務・CRM",
+      "group": "apps",
+      "tier": "primary",
+      "roles": [
+        {
+          "id": "42a161f28097817a84c0e8601de284bd",
+          "url": "https://app.notion.com/p/42a161f28097817a84c0e8601de284bd",
+          "title": "Salesforce Architect（Customer Success、JR292917）"
+        },
+        {
+          "id": "42a161f2809781b892cdc0a9b618d7bd",
+          "url": "https://app.notion.com/p/42a161f2809781b892cdc0a9b618d7bd",
+          "title": "Solution Engineer（Futureforce掲載）"
+        },
+        {
+          "id": "42a161f28097817ebd85d499d63f0a0a",
+          "url": "https://app.notion.com/p/42a161f28097817ebd85d499d63f0a0a",
+          "title": "Senior Success Architect（Agentforce/Data360）"
+        }
+      ]
+    },
+    "oracle": {
+      "id": "42a161f280978163bc6af9500c9e729b",
+      "url": "https://app.notion.com/p/42a161f280978163bc6af9500c9e729b",
+      "title": "日本オラクル｜データ基盤・クラウド・ERP",
+      "group": "apps",
+      "tier": "primary",
+      "roles": [
+        {
+          "id": "42a161f280978133b331c7d28d264fd4",
+          "url": "https://app.notion.com/p/42a161f280978133b331c7d28d264fd4",
+          "title": "クラウド・テクノロジーコンサルティング／Oracle Consulting"
+        },
+        {
+          "id": "42a161f2809781bfbdafd50dfdf58850",
+          "url": "https://app.notion.com/p/42a161f2809781bfbdafd50dfdf58850",
+          "title": "ERP Cloud導入リード（コンサルタント職務）"
+        }
+      ]
+    },
+    "servicenow": {
+      "id": "42a161f2809781379610e7472af255a3",
+      "url": "https://app.notion.com/p/42a161f2809781379610e7472af255a3",
+      "title": "ServiceNow Japan｜業務ワークフロー・ITSM",
+      "group": "apps",
+      "tier": "primary",
+      "roles": [
+        {
+          "id": "42a161f2809781ecae4be14473c1c2b0",
+          "url": "https://app.notion.com/p/42a161f2809781ecae4be14473c1c2b0",
+          "title": "Customer Outcomes Platform Architect（東京、JB0076287）"
+        },
+        {
+          "id": "42a161f280978196bf88f9c7a8c809df",
+          "url": "https://app.notion.com/p/42a161f280978196bf88f9c7a8c809df",
+          "title": "Advisory Solution Consultant - Core Business Workflow"
+        }
+      ]
+    },
+    "adobe": {
+      "id": "42a161f28097819eb946feae26c7aeae",
+      "url": "https://app.notion.com/p/42a161f28097819eb946feae26c7aeae",
+      "title": "アドビ｜マーケティング・コンテンツ",
+      "group": "apps",
+      "tier": "adjacent",
+      "roles": [
+        {
+          "id": "42a161f28097818580e9ee3a234b661d",
+          "url": "https://app.notion.com/p/42a161f28097818580e9ee3a234b661d",
+          "title": "Adobe Consulting ビジネス／テクニカルコンサルタント"
+        },
+        {
+          "id": "42a161f280978189b605e533e1658723",
+          "url": "https://app.notion.com/p/42a161f280978189b605e533e1658723",
+          "title": "Adobe Professional Services（GenStudio）"
+        }
+      ]
+    },
+    "workday": {
+      "id": "42a161f28097816982e2ff3470e80cfb",
+      "url": "https://app.notion.com/p/42a161f28097816982e2ff3470e80cfb",
+      "title": "ワークデイ｜HCM・財務",
+      "group": "screen",
+      "tier": "screen",
+      "roles": [
+        {
+          "id": "42a161f2809781d7a754ca20d9440647",
+          "url": "https://app.notion.com/p/42a161f2809781d7a754ca20d9440647",
+          "title": "顧客導入支援（調査メモ）"
+        }
+      ]
+    },
+    "autodesk": {
+      "id": "42a161f2809781d3b53dc487e81c6956",
+      "url": "https://app.notion.com/p/42a161f2809781d3b53dc487e81c6956",
+      "title": "オートデスク｜設計・製造・建設",
+      "group": "screen",
+      "tier": "screen",
+      "roles": [
+        {
+          "id": "42a161f28097812fb33ff5e0902e47e8",
+          "url": "https://app.notion.com/p/42a161f28097812fb33ff5e0902e47e8",
+          "title": "顧客導入支援（調査メモ）"
+        }
+      ]
+    },
+    "atlassian": {
+      "id": "42a161f28097816caa3ed36c883b9edc",
+      "url": "https://app.notion.com/p/42a161f28097816caa3ed36c883b9edc",
+      "title": "アトラシアン｜業務協働・ITSM",
+      "group": "screen",
+      "tier": "screen",
+      "roles": [
+        {
+          "id": "42a161f28097819e86a2d86be9097125",
+          "url": "https://app.notion.com/p/42a161f28097819e86a2d86be9097125",
+          "title": "顧客導入支援（調査メモ）"
+        }
+      ]
+    },
+    "databricks": {
+      "id": "42a161f28097815e9337c8cf7020622e",
+      "url": "https://app.notion.com/p/42a161f28097815e9337c8cf7020622e",
+      "title": "データブリックス・ジャパン｜データ・AI基盤",
+      "group": "cloud",
+      "tier": "primary",
+      "roles": [
+        {
+          "id": "42a161f280978139962ae77b4988f673",
+          "url": "https://app.notion.com/p/42a161f280978139962ae77b4988f673",
+          "title": "Deployment Strategist, FDE"
+        },
+        {
+          "id": "42a161f2809781a4a5cfdb143fcfe01c",
+          "url": "https://app.notion.com/p/42a161f2809781a4a5cfdb143fcfe01c",
+          "title": "Sr. Forward Deployed Engineer (Full-stack)"
+        },
+        {
+          "id": "42a161f280978142857ee3492980775d",
+          "url": "https://app.notion.com/p/42a161f280978142857ee3492980775d",
+          "title": "Delivery Solutions Architect"
+        },
+        {
+          "id": "42a161f28097814f8c97d4c09c022176",
+          "url": "https://app.notion.com/p/42a161f28097814f8c97d4c09c022176",
+          "title": "Senior AI Engineer – FDE"
+        }
+      ]
+    },
+    "snowflake": {
+      "id": "42a161f280978188b230fac89d72f7a3",
+      "url": "https://app.notion.com/p/42a161f280978188b230fac89d72f7a3",
+      "title": "Snowflake合同会社｜データ・AI基盤",
+      "group": "cloud",
+      "tier": "primary",
+      "roles": [
+        {
+          "id": "42a161f28097819e8fdcee3a3b4f1ddf",
+          "url": "https://app.notion.com/p/42a161f28097819e8fdcee3a3b4f1ddf",
+          "title": "Technical Architect（Services Delivery）"
+        },
+        {
+          "id": "42a161f280978189bb77d009a9fd37e3",
+          "url": "https://app.notion.com/p/42a161f280978189bb77d009a9fd37e3",
+          "title": "AI Deployment Strategist（FDE）"
+        },
+        {
+          "id": "42a161f28097816ebdd6ce8acb5a9799",
+          "url": "https://app.notion.com/p/42a161f28097816ebdd6ce8acb5a9799",
+          "title": "Solutions Architect（Frontier Engineering）"
+        }
+      ]
+    },
+    "red-hat": {
+      "id": "42a161f28097816297c4f99b8a5df5a1",
+      "url": "https://app.notion.com/p/42a161f28097816297c4f99b8a5df5a1",
+      "title": "レッドハット｜ハイブリッドクラウド・AI基盤",
+      "group": "cloud",
+      "tier": "primary",
+      "roles": [
+        {
+          "id": "42a161f2809781e9b605c1cb16a7a9e7",
+          "url": "https://app.notion.com/p/42a161f2809781e9b605c1cb16a7a9e7",
+          "title": "Consulting Services（Junior Consultant／Consultant）"
+        },
+        {
+          "id": "42a161f2809781e3b6c4e2078d447ec2",
+          "url": "https://app.notion.com/p/42a161f2809781e3b6c4e2078d447ec2",
+          "title": "ITストラテジー コンサルタント（Advisory Services）"
+        }
+      ]
+    },
+    "zscaler": {
+      "id": "42a161f2809781adad18ce74f51fcad6",
+      "url": "https://app.notion.com/p/42a161f2809781adad18ce74f51fcad6",
+      "title": "ゼットスケーラー｜クラウド・ゼロトラスト",
+      "group": "infra",
+      "tier": "adjacent",
+      "roles": [
+        {
+          "id": "42a161f2809781b089e7ceeef8738154",
+          "url": "https://app.notion.com/p/42a161f2809781b089e7ceeef8738154",
+          "title": "Professional Services Consultant"
+        }
+      ]
+    },
+    "palantir": {
+      "id": "42a161f280978113a1cefaff8f795619",
+      "url": "https://app.notion.com/p/42a161f280978113a1cefaff8f795619",
+      "title": "Palantir Technologies Japan｜データ・AI基盤",
+      "group": "screen",
+      "tier": "screen",
+      "roles": [
+        {
+          "id": "42a161f2809781acb355ece43c1e3eec",
+          "url": "https://app.notion.com/p/42a161f2809781acb355ece43c1e3eec",
+          "title": "Deployment Strategist／Forward Deployed Software Engineer（東京）"
+        }
+      ]
+    }
+  }
+}

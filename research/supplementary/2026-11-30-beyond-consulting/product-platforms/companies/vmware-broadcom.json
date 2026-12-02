@@ -1,0 +1,95 @@
+{
+  "id": "vmware-broadcom",
+  "company": "Broadcom Japan（VMware by Broadcom）",
+  "category": "プライベートクラウド・仮想化",
+  "product": "VMware vSphere／VMware Cloud Foundation（VCF）／Private AI Foundation with NVIDIA",
+  "adoption": "Broadcomが2025年VMware Explore発表でFortune 500上位10社のうち9社がVCFにコミット、全世界で1億超のVCFコアをライセンス済みと説明。導入済台数・AI稼働社数ではない。",
+  "case": "TKCがVCFで仮想化基盤を再構築。TAM主導勉強会・設計相談を継続。2026/10にBroadcom JapanがNTTドコモの新プライベートクラウド向け10年契約を発表。後者は合意段階で全機能稼働実績とは別。",
+  "ai_fact": "VCF上のAI処理について2026年8月にNVIDIA認証取得を記載。VMware Private AI FoundationはNVIDIA NIM／GPUを既存の仮想化基盤へ接続可能。",
+  "ai_inference": "企業オンプレのVM・KubernetesとAI計算をまとめられるため、既存の基幹インフラを活かした刷新で候補。契約の製品依存、事業統合後の直販・パートナー境界が強い。",
+  "role": "VCF Technical Account Manager（TAM：活用計画、学習・設計支援）。国内事例での関与は直接確認、国内デリバリーを一貫して担う新卒専門職は未確認。",
+  "fit": "IT基盤の刷新は関連。TAMは採用後支援・障壁解消が中心で実装担当未確認。AI専任／顧客業務の戦略や具体化の強さは保留。",
+  "recruitment": "国内28卒のBroadcom Japan/VCF TAM職種募集・締切・配属未確認。旧VMware採用情報やパートナーの求人は転用しない。",
+  "ranking": "添付VMware68 ≥ Accentureビジネス／デジタル65、CでVMware69 ≥ Accenture IT67。ただし掲載はVMware名義、現応募先Broadcom Japanと同一の採用母集団を確認できないため厳格比較は保留。",
+  "rank_status": "hold",
+  "roles": [
+    {
+      "name": "VMware Cloud Foundation Technical Account Manager",
+      "track": "IT",
+      "scope": "日本でのVCF採用・活用と設計助言、顧客チームの自立化支援。パートナーが提供するデリバリーとは区別。",
+      "entry": "日本28独立入口未確認"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-makes-vmware-cloud-foundation-ai-native-platform-and",
+      "title": "Broadcom VCF AI Native発表",
+      "kind": "adoption",
+      "evidence": "Fortune500上位のコミットとライセンス済みコア数。",
+      "checked": "2026-12-02",
+      "date": "2025"
+    },
+    {
+      "url": "https://blogs.vmware.com/vmware-japan/2026/08/customercase-tkc.html",
+      "title": "Broadcom／VMware 国内TKC事例",
+      "kind": "case",
+      "evidence": "仮想化基盤をVCFで再構築、TAMと顧客の役割。",
+      "checked": "2026-12-02",
+      "date": "2026-08"
+    },
+    {
+      "url": "https://www.broadcom.com/company/news/product-releases/64771",
+      "title": "BroadcomとNTTドコモのプライベートクラウド契約",
+      "kind": "case",
+      "evidence": "2026-10-20時点で10年の包括契約、経営の狙い。",
+      "checked": "2026-12-02",
+      "date": "2026-10"
+    },
+    {
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/08/27/vcf-achieves-nvidia-hypervisor_certification/",
+      "title": "VCF NVIDIA AI認証の発表",
+      "kind": "technology",
+      "evidence": "AIワークロードのハイパーバイザー構成検証。",
+      "checked": "2026-12-02",
+      "date": "2026-08-27"
+    },
+    {
+      "url": "https://www.broadcom.com/how-to-buy/software-partners",
+      "title": "Broadcom公式パートナー制度",
+      "kind": "role",
+      "evidence": "VMware統合後、パートナーがコンサル・構築等を提供する体制。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://www.broadcom.com/company/careers",
+      "title": "Broadcom Careers",
+      "kind": "recruitment",
+      "evidence": "企業採用入口。国内28 VCF個別課程未確認。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://corp-ratings.com/it%E6%A5%AD%E7%95%8C%E5%B0%B1%E8%81%B7%E5%81%8F%E5%B7%AE%E5%80%A4%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0/",
+      "title": "Corp Ratings 2027 IT業界ランキング",
+      "kind": "rank_secondary",
+      "evidence": "旧表記VMware69、同じ表のアクセンチュア（ITコンサル）67との比較。編集上の目安。",
+      "checked": "2026-12-02"
+    }
+  ],
+  "tier": "screen",
+  "ranking_short": "添付VMware68 ≥ Accentureビジネス／デジタル65、CでVMware69 ≥ Accenture IT67。ただし掲載はVMware名義、現応募先Broadcom Japanと同一の採用母集団を確認できないため厳格比較は保留。",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f280978199a542c3d35eb30c7a",
+    "url": "https://app.notion.com/p/42a161f280978199a542c3d35eb30c7a",
+    "title": "Broadcom Japan（VMware by Broadcom）｜プライベートクラウド・仮想化",
+    "group": "screen",
+    "tier": "screen",
+    "roles": [
+      {
+        "id": "42a161f280978165b1e2f7909f6cbde6",
+        "url": "https://app.notion.com/p/42a161f280978165b1e2f7909f6cbde6",
+        "title": "VMware Cloud Foundation Technical Account Manager"
+      }
+    ]
+  }
+}

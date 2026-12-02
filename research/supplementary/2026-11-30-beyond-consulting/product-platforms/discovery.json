@@ -1,0 +1,86 @@
+[
+  {
+    "company": "MongoDB",
+    "product": "Atlas、Atlas Vector Search、Voyage AI",
+    "disposition": "保留：同一表のアクセンチュア比較未確認",
+    "evidence": "2026-04-30にAtlas顧客66,400超。Toyota ConnectedのAtlas＋AWS移行、MercorのVector Search導入。採用・日本28卒は別確認。",
+    "urls": [
+      "https://investors.mongodb.com/node/14326/ixbrl-viewer",
+      "https://www.mongodb.com/solutions/customer-case-studies",
+      "https://www.mongodb.com/company/newsroom/mongodb-names-richard-scott-head-of-asia-pacific-and-japan-as-enterprises-move-ai-from-pilot-to-production"
+    ]
+  },
+  {
+    "company": "Datadog",
+    "product": "Datadog Observability、LLM Observability／Bits AI",
+    "disposition": "保留：同一表のアクセンチュア比較未確認、監視・運用色",
+    "evidence": "2026年11月投資家資料で世界約33,500顧客。東京Sales EngineerとCustomer Successを確認、営業・技術検証を本番実装と混同しない。Sakana AIと日本企業向け可観測性で提携。",
+    "urls": [
+      "https://investors.datadoghq.com/static-files/986ca4cd-9507-4c9d-b56f-4bae59d3dd47#page=16",
+      "https://careers.datadoghq.com/tokyo/",
+      "https://investors.datadoghq.com/news-releases/news-release-details/datadog-and-sakana-ai-announce-strategic-partnership-advance-ai"
+    ]
+  },
+  {
+    "company": "Confluent",
+    "product": "Confluent Cloud／Apache Kafka連携",
+    "disposition": "保留：同一表のアクセンチュア比較不可、IBMから移植しない",
+    "evidence": "IBMが2026-03-17買収完了。6,500超の企業・Fortune 500の40%。JR東日本がSuica等の刷新用に選定。24/7連携の実装完了範囲・28卒専門入口は別確認。",
+    "urls": [
+      "https://www.confluent.io/press-release/ibm-completes-acquisition-of-confluent/",
+      "https://www.confluent.io/press-release/east-japan-railway-company-adopts-data-streaming-platform-confluent/"
+    ]
+  },
+  {
+    "company": "Elastic",
+    "product": "Elasticsearch／Elastic Cloud",
+    "disposition": "保留：同一表比較未確認、国内の実行役割を追加確認"
+  },
+  {
+    "company": "GitHub",
+    "product": "GitHub Enterprise／GitHub Copilot",
+    "disposition": "保留：同一表比較未確認、Microsoft親会社値を移植しない"
+  },
+  {
+    "company": "Hugging Face",
+    "product": "Hugging Face Hub／Inference Endpoints",
+    "disposition": "保留：同一表比較・日本の職務／28卒の根拠不足"
+  },
+  {
+    "company": "Meta Japan",
+    "product": "Llama",
+    "disposition": "対象像の比較では保留。国内での普及・開発者支援を確認。日本の社員が顧客の導入実行を継続して担う職務の根拠が不足。",
+    "evidence": "2025-03に世界で10億ダウンロード、日本でLlama Academy。ダウンロードは採用企業数とは異なる。T総合65＝AC65、C69≥AC(IT)67。",
+    "urls": [
+      "https://about.fb.com/ja/news/2025/03/celebrating-1-billion-downloads-llama/",
+      "https://about.fb.com/ja/news/2025/12/meta-llama-academy-in-japan-2025/"
+    ]
+  },
+  {
+    "company": "Intel Japan",
+    "product": "Intel Xeon／Core Ultra・vPro",
+    "disposition": "周辺、顧客に直接入る日本採用職務の根拠が不足。",
+    "evidence": "2026-05公表、エッジ用シリーズ3採用130社超。トヨタコニック・プロのAI PC導入は確認したが、メーカー社員の担当とレンタル会社・顧客の担当は別。ランキングの半導体単独表はAC同一表資料の代用にしない。 C総合表ではIntelジャパン75 ≥ AC72。保留理由は日本の当該職務の確認不足。",
+    "urls": [
+      "https://www.intel.co.jp/content/www/jp/ja/newsroom/news/client-computing/130-customers-choose-intel-series-3-processors-for-edge-devices.html",
+      "https://www.intel.co.jp/content/dam/www/central-libraries/jp/ja/documents/2026-01/vpro-platform-toyotaconiq-pro-case-study.pdf",
+      "https://corp-ratings.com/"
+    ]
+  },
+  {
+    "company": "AMD Japan・Arm Japan・Qualcomm Japan",
+    "product": "Instinct/ROCm・Arm CPU/IP・Snapdragon",
+    "disposition": "追加の名称照合。採用法人の同一表比較と日本の顧客導入職の組み合わせが未確認。",
+    "evidence": "半導体単独表は候補発見に使用。アクセンチュアを併載した同一表で比較を取れていない。",
+    "urls": [
+      "https://shukatsu-ichiba.com/article/15511"
+    ]
+  },
+  {
+    "company": "富士通・NEC・日立製作所・NTTデータ",
+    "product": "自社製品や技術基盤も保有",
+    "disposition": "今回の主表の外。国内SI・受託サービス主体または混在し、対象を固有製品の企業へ絞るため。",
+    "evidence": "SIerと製品企業の境界を製品の有無だけで決めない。個社の能力や今後の志望先からの永久除外ではない。",
+    "urls": []
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "id": "pfn",
+  "company": "Preferred Networks",
+  "category": "AI製品・ソリューション",
+  "product": "PVI（AI外観検査）・PLaMo・MN-Core／PFCP",
+  "adoption": "2026-11-19の公式イベント告知でPVI導入300社以上。海外市場は開拓方針で、世界の採用分布やPLaMo採用数は未公表。",
+  "case": "PLaMo等を使う文章指導システム「ろんじろう」はやる気スイッチグループを中心に全国の教室へ導入。国交省とデロイトの発注・審査支援は2026-09に共同開発・検証開始と発表し、稼働実績とは分ける。",
+  "ai_fact": "半導体・計算環境・モデル・アプリを自社で開発。AIプロダクツ＆ソリューションズ事業本部長の公式記事に顧客の要件定義・提案・PMと、実装の専門エンジニアの分担がある。",
+  "ai_inference": "顧客とカスタム導入を進めながら、自社モデルやAI計算環境を組み合わせられる。世界ですでに広く必須になったプラットフォームとは普及の証拠に差がある。",
+  "role": "ソリューションアーキテクト（職務例）は事業本部で顧客と技術チームの橋渡し、要件・設計・推進に関与。新卒はエンジニア・リサーチャー内にソリューションエンジニアリングがある。",
+  "fit": "AI＝ユースケースを作り技術実装に接続しやすい国内例。IT＝AI製品の統合・設計を含む。新卒が顧客アーキテクトを直接担う配属は未確約。",
+  "recruitment": "🟢28卒第2期の募集要項・受付を確認。2026-12-20（日）23:59。2028年4月または10月入社可能な学生。職種応募はエンジニア・リサーチャー、技術領域でソリューションエンジニアリングを選べるが配属確約なし。第3期2027-01-31 23:59は予定。",
+  "ranking": "T総合76 ≥ AC65、C67＝AC(IT)67。添付外。",
+  "rank_status": "pass",
+  "tier": "primary",
+  "sources": [
+    {
+      "url": "https://www.preferred.jp/ja/news/category/event",
+      "title": "PVIの300社採用と海外開拓",
+      "kind": "adoption",
+      "evidence": "2026-11-19、イベント一覧中のCES 2027告知。"
+    },
+    {
+      "url": "https://www.preferred.jp/ja/news/pr20261109_2",
+      "title": "ろんじろうの教室導入",
+      "kind": "case",
+      "evidence": "国内教室への導入と利用技術。"
+    },
+    {
+      "url": "https://www.preferred.jp/ja/news/pr20260908",
+      "title": "国交省での実証・デロイトとの協働",
+      "kind": "case",
+      "evidence": "2026-09-08、開発・検証の開始。"
+    },
+    {
+      "url": "https://www.preferred.jp/ja/business",
+      "title": "垂直統合の事業説明",
+      "kind": "ai",
+      "evidence": "製品・計算資源・モデルの4レイヤー。"
+    },
+    {
+      "url": "https://www.preferred.jp/ja/careers/interviews/641",
+      "title": "AI事業本部長インタビュー",
+      "kind": "strategy",
+      "evidence": "要件定義、提案、契約、PMの役割。"
+    },
+    {
+      "url": "https://www.preferred.jp/ja/careers/interviews/954",
+      "title": "ソリューションアーキテクトの職務",
+      "kind": "role",
+      "evidence": "顧客折衝と技術チームの協業。"
+    },
+    {
+      "url": "https://www.preferred.jp/ja/news/pr20261201",
+      "title": "28卒第2期の公式要項",
+      "kind": "hire",
+      "evidence": "第2期受付、2026-12-20 23:59、技術領域。"
+    },
+    {
+      "url": "https://www.preferred.jp/careers/faq",
+      "title": "採用FAQ",
+      "kind": "hire",
+      "evidence": "応募コースによる業務・ポジション確約はない。"
+    }
+  ],
+  "group": "models",
+  "entry_summary": "🟢 28卒第2期受付、12/20 23:59。技術領域を選択",
+  "role_summary": "AIソリューション：顧客要件と技術実装の接続。海外は開拓段階。",
+  "ranking_short": "T76／65、C67／67（添付外）",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f2809781f395a0d7ade9e7d019",
+    "url": "https://app.notion.com/p/42a161f2809781f395a0d7ade9e7d019",
+    "title": "Preferred Networks｜AI製品・ソリューション",
+    "group": "models",
+    "tier": "primary",
+    "roles": [
+      {
+        "id": "42a161f2809781d8a39bfa49c3378d2b",
+        "url": "https://app.notion.com/p/42a161f2809781d8a39bfa49c3378d2b",
+        "title": "AIプロダクツ＆ソリューションズ｜ソリューションアーキテクト"
+      }
+    ]
+  }
+}

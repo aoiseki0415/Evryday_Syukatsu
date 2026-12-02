@@ -1,0 +1,152 @@
+{
+  "id": "databricks",
+  "company": "データブリックス・ジャパン",
+  "category": "データ・AI基盤",
+  "product": "Databricks Data Intelligence Platform（Lakehouse／Unity Catalog／Genie／Agent Bricks）",
+  "adoption": "世界20,000超の組織、米Fortune 500の70%（2026年8月会社発表）。",
+  "case": "NTTドコモのLLM利用状況分析でデータ取り込み・加工・分析を簡素化し、90%効率化と公表。三菱UFJ銀行はAI開発基盤統合に向け採用。後者は目的を含む採用発表。",
+  "ai_fact": "企業データ・分析・AIを統合。Unity AI Gatewayで複数モデルの統制、Genieで業務データとの接続。Stephen Orban公式ブログでは外部モデル・ツール・データ・エージェントをエコシステムで提供する構想を説明。",
+  "ai_inference": "データ統合と管理されたコンテキスト、AI実装が同じ環境にあるため、顧客の既存情報を使う本番導入に関わりやすい。マルチクラウドや外部モデルの余地はあるがDatabricks利用を前提にし、採用範囲全体に裁量があるとはいえない。",
+  "role": "東京FDE Deployment Strategistは顧客課題、成果指標、スコープ、実行・定着を担う。FDEは実装をリード。Delivery Solutions Architectは技術戦略・設計、技術成果物から本番・活用まで推進し、顧客とパートナーも実行を担当。",
+  "fit": "高（仕事内容の到達先）。FDEは構想から継続関与が具体的で、DSAは設計・試作・本番接続の強い技術役割。顧客側の投資意思決定と実装責任は分業。",
+  "recruitment": "東京の職種別求人あり、本文でFDE Strategistは通常7年以上または同等、Sr. FDE 10年以上、DSA 5年以上。日本28卒専門枠・一括新卒入口・受付・期限は未確認。海外の2027 Start枠は日本28卒根拠にしない。",
+  "ranking": "添付表に明示なし。日本企業格付センター2027年IT業界表で69 ＞ アクセンチュア(IT)67。IT職相当の比較で、戦略やビジネスコンサル職基準は未照合。個別職種の難易度を示さない。",
+  "rank_status": "pass",
+  "access_tier": "経験者の到達先・28卒未確認",
+  "roles": [
+    {
+      "name": "Deployment Strategist, FDE",
+      "track": "AI",
+      "evidence_url": "https://www.databricks.com/company/careers/professional-services-operations/deployment-strategist-fde-8922947002",
+      "scope": "課題特定・成果設定・全体推進、FDEが開発を主導",
+      "entry": "通常7年以上または同等"
+    },
+    {
+      "name": "Sr. Forward Deployed Engineer (Full-stack)",
+      "track": "AI",
+      "evidence_url": "https://www.databricks.com/company/careers/professional-services-operations/sr-forward-deployed-engineer-full-stack-8741925002",
+      "scope": "パイプライン・モデル・顧客画面の設計と本番導入",
+      "entry": "10年以上"
+    },
+    {
+      "name": "Delivery Solutions Architect",
+      "track": "IT／AI",
+      "evidence_url": "https://www.databricks.com/company/careers/delivery-solutions-architects/delivery-solutions-architect-8813844002",
+      "scope": "技術戦略・実装支援・本番／定着への移行",
+      "entry": "5年以上"
+    },
+    {
+      "name": "Senior AI Engineer – FDE",
+      "track": "AI",
+      "scope": "顧客アプリの開発・評価・本番展開の責任",
+      "entry": "産業でのデータサイエンス経験・大学院または同等等",
+      "evidence_url": "https://www.databricks.com/company/careers/-field-engineering---indirect/senior-ai-engineer---fde-forward-deployed-engineer-8569392002"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales",
+      "title": "Databricks FY2026 Q2相当の事業・製品発表",
+      "kind": "adoption",
+      "evidence": "世界の20,000超組織・Fortune 500の70%。Lakehouse、Lakeflow、Lakebase、Genie、Agent Bricks、Unity Catalog。売上ランレート70億米ドル超は期間年換算の指標。",
+      "date": "2026-08-13"
+    },
+    {
+      "url": "https://www.databricks.com/blog/becoming-most-comprehensive-data-ai-ecosystem-earth",
+      "title": "Stephen Orban 公式ブログ｜データとAIのパートナーエコシステム",
+      "kind": "executive",
+      "evidence": "Marketplace・Apps・OpenSharing・Genie Agentをパートナーへ開放する方針。外部製品・データとの連携を事業の成長経路に位置付ける。",
+      "date": "2026-06-17"
+    },
+    {
+      "url": "https://www.databricks.com/jp/customers/ntt-docomo",
+      "title": "NTTドコモのLLM基盤活用分析",
+      "kind": "case",
+      "evidence": "データ取り込み・加工、ノートブックでの開発でユーザーのLLM利用状況の分析を90%効率化と発表。LLM基盤自体はNTTドコモが開発。"
+    },
+    {
+      "url": "https://www.databricks.com/company/newsroom/press-releases/mufg-bank-adopts-databricks-its-next-generation-data-and-ai",
+      "title": "三菱UFJ銀行 次世代データ・AI基盤の採用",
+      "kind": "case",
+      "evidence": "分散するAIモデル開発基盤の統合と新AIアプリ基盤活用を目指す採用発表。対象社員3万人の生産性向上は目的で全員展開完了ではない。",
+      "date": "2025-04-25"
+    },
+    {
+      "url": "https://www.databricks.com/company/careers/professional-services-operations/deployment-strategist-fde-8922947002",
+      "title": "東京 Deployment Strategist, FDE",
+      "kind": "role",
+      "evidence": "顧客成果の責任、成功指標・要件・ロードマップ・MVP・リリース／定着を進める。実装はFDEがリード。通常経験7年以上または同等、ビジネス日本語・英語。"
+    },
+    {
+      "url": "https://www.databricks.com/company/careers/professional-services-operations/sr-forward-deployed-engineer-full-stack-8741925002",
+      "title": "東京 Sr. Forward Deployed Engineer (Full-stack)",
+      "kind": "role",
+      "evidence": "データパイプライン、AI/MLモデル、ユーザー画面の設計・本番展開。ソフトウェア等の経験10年以上、主要クラウド2種以上の業務知識。"
+    },
+    {
+      "url": "https://www.databricks.com/company/careers/delivery-solutions-architects/delivery-solutions-architect-8813844002",
+      "title": "東京 Delivery Solutions Architect",
+      "kind": "role",
+      "evidence": "技術戦略と設計、作動するプロトタイプ、実行上の障害解消。製品会社・顧客・パートナーで本番・定着まで連携。5年以上の関連経験。"
+    },
+    {
+      "url": "https://www.databricks.com/jp/company/careers/open-positions?department=all&location=Japan",
+      "title": "Databricks日本向け公式求人一覧",
+      "kind": "recruit",
+      "evidence": "東京のFDE・Delivery Solutions Architect等を掲載。国内28卒枠、条件、締切の掲載は確認できず。"
+    },
+    {
+      "url": "https://www.databricks.com/company/careers/open-positions",
+      "title": "Databricks公式グローバル求人一覧",
+      "kind": "recruit",
+      "evidence": "北米・欧州の2027 StartのNew Grad職を確認。日本28卒入口を示さない。"
+    },
+    {
+      "url": "https://corp-ratings.com/it%E6%A5%AD%E7%95%8C%E5%B0%B1%E8%81%B7%E5%81%8F%E5%B7%AE%E5%80%A4%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0/",
+      "title": "日本企業格付センター 2027年IT業界・就職偏差値ランキング",
+      "kind": "rank",
+      "evidence": "同一表で対象69、アクセンチュア(IT)67。選考期間は2026-09-01〜30。同センター独自の参考指標。"
+    },
+    {
+      "url": "https://www.databricks.com/company/careers/-field-engineering---indirect/senior-ai-engineer---fde-forward-deployed-engineer-8569392002",
+      "title": "東京 Senior AI Engineer – FDE",
+      "kind": "role",
+      "evidence": "顧客生成AIアプリを開発し本番展開の責任を持つ。RAG等の開発経験、本番評価・最適化、業界DSの経験、量的分野大学院または同等。ネイティブ級日本語・業務英語。"
+    }
+  ],
+  "group": "cloud",
+  "tier": "primary",
+  "entry_summary": "⚪ 東京個別経験者求人。28卒未確認",
+  "role_summary": "Delivery Solutions Architect／AI FDE：データ・AI設計から本番へ。",
+  "ranking_short": "C69／67（添付外・IT職比較）",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f28097815e9337c8cf7020622e",
+    "url": "https://app.notion.com/p/42a161f28097815e9337c8cf7020622e",
+    "title": "データブリックス・ジャパン｜データ・AI基盤",
+    "group": "cloud",
+    "tier": "primary",
+    "roles": [
+      {
+        "id": "42a161f280978139962ae77b4988f673",
+        "url": "https://app.notion.com/p/42a161f280978139962ae77b4988f673",
+        "title": "Deployment Strategist, FDE"
+      },
+      {
+        "id": "42a161f2809781a4a5cfdb143fcfe01c",
+        "url": "https://app.notion.com/p/42a161f2809781a4a5cfdb143fcfe01c",
+        "title": "Sr. Forward Deployed Engineer (Full-stack)"
+      },
+      {
+        "id": "42a161f280978142857ee3492980775d",
+        "url": "https://app.notion.com/p/42a161f280978142857ee3492980775d",
+        "title": "Delivery Solutions Architect"
+      },
+      {
+        "id": "42a161f28097814f8c97d4c09c022176",
+        "url": "https://app.notion.com/p/42a161f28097814f8c97d4c09c022176",
+        "title": "Senior AI Engineer – FDE"
+      }
+    ]
+  }
+}

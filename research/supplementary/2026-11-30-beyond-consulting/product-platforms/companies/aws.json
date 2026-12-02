@@ -1,0 +1,160 @@
+{
+  "id": "aws",
+  "company": "アマゾン ウェブ サービス ジャパン（AWS）",
+  "category": "クラウド・AI基盤",
+  "product": "AWS（EC2・S3・ネットワークから Bedrock／AgentCore／SageMaker AI まで）",
+  "adoption": "Amazon公式によると、Amazon Bedrockは2026年10月時点で世界30万超のアクティブ顧客。Bedrockの値でありAWS全体の契約社数とは別。",
+  "case": "アテナがClaude Code＋Amazon Bedrockで非エンジニアも対象の全社利用基盤を構築し、同社とAWS担当者が構成を公開。WHIは既存SaaS基盤にBedrockを接続、AWS Prototyping Programを活用。採用／試作支援から本番の主体までは案件ごとに異なる。",
+  "ai_fact": "Andy Jassyは2026 Q2でAI事業の年換算売上ランレートが250億ドル超と説明。12/1のAmazon発表ではモデルルーティングと予算管理を追加。日本向け公式技術文書にモデル／RAG／ガードレール／AgentCore。",
+  "ai_inference": "既存クラウドの計算・データ・統制に異なるモデルやエージェントを足せる。自社プラットフォーム採用前提でもモデル・構成に判断の幅。価格・移行依存と、顧客データの所有を区別。",
+  "role": "ProServe ML Engineer／Professional Services Business／Cloud Strategy & Operations Advisory、別系統のSolutions Architect。",
+  "fit": "AI：ProServe MLの顧客課題→業務への生成AI実装に適合。IT：ProServeの移行・モダナイズ／SAは構成と導入伴走。個別提案の後に実際の構築をどちらが担うかは異なる。",
+  "recruitment": "28卒SA個別求人10503564は公式検索本文に掲載されたが、直接求人は取得不可。SAの新卒職種ページは取得、28の応募受付は未確認。ProServeは新卒ML・Businessの実例と職種ページあり。28卒専用受付・締切未確認。",
+  "ranking": "添付AWS70 ≥ Accentureビジネス／デジタル65。C: AWS69 ≥ Accenture IT67。Amazon Consumer/物流の値は転用しない。",
+  "rank_status": "pass",
+  "roles": [
+    {
+      "name": "AWS Professional Services｜Associate ML Engineer",
+      "track": "AI",
+      "scope": "業務プロセスへの生成AI適用、インフラ・ML・アプリの各層で直接実装を支援。国内の新卒社員記事。",
+      "entry": "新卒職種事例あり／28受付未確認"
+    },
+    {
+      "name": "AWS Professional Services｜Professional Services Business／Cloud Strategy & Operations Advisory",
+      "track": "AI・IT（別々に選べる案件テーマ）",
+      "scope": "新卒Business社員は事業計画・戦略支援を説明。経験者Advisoryは全社IT・クラウド・AIのロードマップ、CoE・人材設計。AI開発個人担当は明示なし。",
+      "entry": "新卒Business事例あり。Advisoryは経験者像。28受付未確認"
+    },
+    {
+      "name": "Solutions Architect",
+      "track": "IT・AIの基盤",
+      "scope": "国内チーム説明にCxOとの議論、構成設計、移行伴走。個別新卒求人の検索本文に導入完了まで伴走、設計の役割。自ら全実装とは異なる。",
+      "entry": "28卒求人の公式検索は残るが直リンク取得不可、締切・受付未確認"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+      "title": "Amazon Bedrock の利用と本番向け新機能",
+      "kind": "adoption",
+      "evidence": "2026年10月の世界アクティブ顧客30万超、Gatewayの予算管理とSmart Routing。",
+      "checked": "2026-12-02",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Second-Quarter-Results/default.aspx",
+      "title": "Amazon Q2 2026 決算・CEOコメント",
+      "kind": "executive",
+      "evidence": "AWS AI事業の年換算売上ランレート250億ドル超。通常の年間売上・Bedrock単体の値ではない。",
+      "checked": "2026-12-02",
+      "date": "2026 Q2"
+    },
+    {
+      "url": "https://aws.amazon.com/jp/blogs/news/claude-code-case-study-atena/",
+      "title": "アテナ Claude Code on Bedrock 全社展開",
+      "kind": "case",
+      "evidence": "顧客とAWSの共同執筆、非エンジニアまで展開した基盤。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://aws.amazon.com/jp/solutions/case-studies/works-human-intelligence-bizmatch/",
+      "title": "WHI顧客事例",
+      "kind": "case",
+      "evidence": "AWS Prototyping ProgramとBedrockを既存AWS SaaS基盤と組み合わせ。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/ja_jp/decision-guides/latest/decision-guides/bedrock-or-sagemaker.html",
+      "title": "Bedrock/SageMaker AI決定ガイド",
+      "kind": "technology",
+      "evidence": "日本語、モデル・RAG・ガードレール・AgentCoreと選択境界。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://aws.amazon.com/jp/careers/teams/professionalservices/employee2/",
+      "title": "ProServe ML Engineer 国内新卒社員",
+      "kind": "role",
+      "evidence": "研究出身の新卒入社者が生成AI、インフラ、ML、アプリを担当。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://aws.amazon.com/jp/careers/teams/professionalservices/employee10/",
+      "title": "ProServe Business 国内新卒社員",
+      "kind": "role",
+      "evidence": "Businessが事業計画・戦略を支援するとのOJT証言。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://aws.amazon.com/jp/careers/teams/professionalservices/employee7/",
+      "title": "AWS Advisory 国内社員",
+      "kind": "role",
+      "evidence": "AI/クラウド戦略やCCoE/AICoEの立ち上げ。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://aws.amazon.com/jp/careers/teams/solutionsarchitect/",
+      "title": "AWS Japan Solutions Architects",
+      "kind": "role",
+      "evidence": "日本のSA職務。経営層・開発者と実現可能性や移行を議論。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://amazon.jobs/en-gb/jobs/10503564/2028-aws-solution-architect-field-ags-apj-tech-cs",
+      "title": "AWS 28卒SA求人 (10503564)",
+      "kind": "recruitment_search_only",
+      "evidence": "検索本文に28と枠が埋まり次第終了。英・日直リンク取得不可。応募受付未確認。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://aws.amazon.com/jp/careers/newgraduate/solutionsarchitect/",
+      "title": "AWS SA新卒ページ",
+      "kind": "recruitment",
+      "evidence": "職種ページは存在するが今回取得した本文で28専用受付を確認できず。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://aws.amazon.com/jp/careers/newgraduate/Proserve/",
+      "title": "AWS ProServe新卒ページ",
+      "kind": "recruitment",
+      "evidence": "国内新卒職務と社員記事。28専用受付・締切未確認。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://corp-ratings.com/it%E6%A5%AD%E7%95%8C%E5%B0%B1%E8%81%B7%E5%81%8F%E5%B7%AE%E5%80%A4%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0/",
+      "title": "Corp Ratings 2027 IT業界ランキング",
+      "kind": "rank_secondary",
+      "evidence": "AWS69、同じ表のアクセンチュア（ITコンサル）67との比較。編集上の目安。",
+      "checked": "2026-12-02"
+    }
+  ],
+  "group": "cloud",
+  "tier": "primary",
+  "entry_summary": "🟡 新卒実例あり。28卒ProServe／SA受付未確認",
+  "role_summary": "ProServe：顧客の構想・移行・AI実装。SAは設計・技術提案も比較。",
+  "ranking_short": "添付70／AC65、C69／AC IT67",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f28097817b8b5cd98aa16a6a53",
+    "url": "https://app.notion.com/p/42a161f28097817b8b5cd98aa16a6a53",
+    "title": "アマゾン ウェブ サービス ジャパン（AWS）｜クラウド・AI基盤",
+    "group": "cloud",
+    "tier": "primary",
+    "roles": [
+      {
+        "id": "42a161f2809781c9b912d702c6437eea",
+        "url": "https://app.notion.com/p/42a161f2809781c9b912d702c6437eea",
+        "title": "AWS Professional Services｜Associate ML Engineer"
+      },
+      {
+        "id": "42a161f280978136bfaefc15ece82fa2",
+        "url": "https://app.notion.com/p/42a161f280978136bfaefc15ece82fa2",
+        "title": "AWS Professional Services｜Professional Services Business／Cloud Strategy & Operations Advisory"
+      },
+      {
+        "id": "42a161f28097816daf3edffc05bd4a27",
+        "url": "https://app.notion.com/p/42a161f28097816daf3edffc05bd4a27",
+        "title": "Solutions Architect"
+      }
+    ]
+  }
+}

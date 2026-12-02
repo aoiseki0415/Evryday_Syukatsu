@@ -1,0 +1,104 @@
+{
+  "id": "cisco",
+  "company": "シスコシステムズ",
+  "category": "ネットワーク・AIインフラ",
+  "product": "Cisco Networking（Meraki・Catalyst含む）／UCS／Silicon One",
+  "adoption": "Cisco Networkingのプラットフォームは管理対象デバイス3800万超、接続クライアント10億超と担当VPが2025-12に公表。Cisco全社顧客数、UCS台数、AI利用者を示すものではない。",
+  "case": "春日井市民病院がCisco UCS C240 M7＋NVIDIA L40S＋Ubuntu＋複数のOSS LLMでオンプレAIを本番運用。シスコは事前検証と技術課題解消、病院職員がアプリ内製。退院サマリ月1000件超を自動生成と顧客事例。",
+  "ai_fact": "FY26年次資料はSilicon One／光接続を含むAIインフラがネットワーク製品増収の主因と説明。日本の病院案件で機微データに配慮したオンプレ構成・実機検証。",
+  "ai_inference": "AI推論の配置、ネットワーク性能・可用性・セキュリティを、既存ネットワークや他社GPU・OSSと一体で設計できる。業務AIユースケース自体の構想・アプリ開発を本人が持つとは限らない。",
+  "role": "Customer Experience（CX）のConsulting Engineer。別のSolutions Engineerは技術提案、Technical Consulting Engineerは技術支援・障害対応側。",
+  "fit": "IT高：上流で課題を言語化し要件・設計・導入検証、運用改善へ。AIはAI基盤・接続に強み、秋のCE採用がAI案件を保証しない。",
+  "recruitment": "28年度本選考は公式ページ・Workday本選考求人2030945を確認。共通エントリー、ESは登録後2週間、書類通過後に職種希望、部門面接。全学部、2028年3月までに卒業・修了、就業0–3年未満・日本語条件。固定最終締切記載なし、定員で終了の可能性。",
+  "ranking": "添付Cisco69 ≥ Accentureビジネス／デジタル65。C: Cisco69 ≥ Accenture IT67。",
+  "rank_status": "pass",
+  "roles": [
+    {
+      "name": "Customer Experience｜Consulting Engineer",
+      "track": "IT（AIインフラ接点）",
+      "scope": "顧客の課題言語化、要件・設計、構築・検証支援、自動化と運用改善。",
+      "entry": "28本選考の共通入口から書類通過後にCE希望。ES登録後2週間"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://blogs.cisco.com/networking/scaling-the-worlds-most-sophisticated-networks-qa-with-cisco-vp-austin-lin",
+      "title": "Cisco VP Austin LinのネットワークQ&A",
+      "kind": "adoption_executive",
+      "evidence": "3800万超の管理デバイスと10億超の接続クライアント。",
+      "checked": "2026-12-02",
+      "date": "2025-12-18"
+    },
+    {
+      "url": "https://www.cisco.com/site/jp/ja/about/case-studies-customer-stories/kasugai-municipal-hospital.html",
+      "title": "春日井市民病院 Cisco UCS事例",
+      "kind": "case",
+      "evidence": "オンプレ生成AI稼働、NVIDIA／Ubuntu／OSSとの組み合わせ、シスコと現場の分担。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://www.cisco.com/c/dam/en_us/about/annual-report/2026-cisco-full-annual-report.pdf#page=57",
+      "title": "Cisco FY2026 Annual Report",
+      "kind": "technology",
+      "evidence": "Networking製品増収と、Silicon One・光接続を含むAIインフラの関係。",
+      "checked": "2026-12-02",
+      "date": "FY2026"
+    },
+    {
+      "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/consulting-engineer.html",
+      "title": "Cisco コンサルティングエンジニア職",
+      "kind": "role",
+      "evidence": "国内の要件・設計・運用にわたる職務、スキル。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://gblogs.cisco.com/jp/2024/02/interview-with-employees-why-i-chose-cisco/",
+      "title": "日本CX新卒社員インタビュー",
+      "kind": "role",
+      "evidence": "実機検証、AI研究出身者の導入・運用支援。",
+      "checked": "2026-12-02",
+      "date": "2024-02-08"
+    },
+    {
+      "url": "https://www.cisco.com/c/ja_jp/about/careers/new-graduate/cisco-new-graduate-recruitment.html",
+      "title": "Cisco 2028年度本選考",
+      "kind": "recruitment",
+      "evidence": "対象学歴と職種、書類・応募順、ESは登録後2週間。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/-2028-_2030945",
+      "title": "Cisco 28卒本選考求人2030945",
+      "kind": "recruitment",
+      "evidence": "港区、共通求人、各職種が応募対象。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://corp-ratings.com/it%E6%A5%AD%E7%95%8C%E5%B0%B1%E8%81%B7%E5%81%8F%E5%B7%AE%E5%80%A4%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0/",
+      "title": "Corp Ratings 2027 IT業界ランキング",
+      "kind": "rank_secondary",
+      "evidence": "Cisco69、同じ表のアクセンチュア（ITコンサル）67との比較。編集上の目安。",
+      "checked": "2026-12-02"
+    }
+  ],
+  "group": "infra",
+  "tier": "primary",
+  "entry_summary": "🟢 28卒本選考。共通ES→職種希望、登録後2週間",
+  "role_summary": "CX Consulting Engineer：ネットワーク基盤の設計・導入・改善。",
+  "ranking_short": "添付69／65、C69／67",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f28097814e8f56de9773749be7",
+    "url": "https://app.notion.com/p/42a161f28097814e8f56de9773749be7",
+    "title": "シスコシステムズ｜ネットワーク・AIインフラ",
+    "group": "infra",
+    "tier": "primary",
+    "roles": [
+      {
+        "id": "42a161f2809781f5ae39dd9323ae4e30",
+        "url": "https://app.notion.com/p/42a161f2809781f5ae39dd9323ae4e30",
+        "title": "Customer Experience｜Consulting Engineer"
+      }
+    ]
+  }
+}

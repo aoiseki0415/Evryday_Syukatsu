@@ -1,41 +1,12 @@
-# コンサル前提を外したIT／AI探索｜現行V2
+# 補助調査｜自社製品を持つIT企業で顧客の導入・変革を担う
 
-**調査後の本人の反応（12/1）**：今回の事業会社側を多く含む候補には惹かれず、特定の一社でIT/AIを扱うより、複数企業の変革・導入に継続して関わりたいと説明した。[後続議論](../../../logs/2026-12-01-multiple-company-transformation-motivation.md)。以下はCodexの調査上の適合判断で、本人の志望候補として採用された結果ではない。事業会社の一律永久除外・個別応募の決定はしていない。
+2026-12-02改訂。本人が希望するITシステムまたはAIの導入・変革に、顧客向けの仕事として継続して携わる環境を探す。対象は自社製品を持つIT企業の部門・職種。企業としてのコンサル・SIerは今回の探索対象から外す。コンサルを中心に見る本線は継続。
 
-更新：2026-12-01 JST。11/30の初版を上書きした現行結果。**コンサル中心の本線を維持する補助調査**であり、本人の志望順位・応募決定は変えていない。
+- [現行V3の比較と判断方法](product-platforms/README.md) ／ [現行の一覧](product-platforms/RESULTS.md)
+- [企業別の出典と職務・採用の根拠](product-platforms/companies/) ／ [探索台帳](product-platforms/discovery.json)
+- [Notion現行](https://app.notion.com/p/428161f2809780329986ea75dff96c82) ／ [Notion配置](product-platforms/notion-map.json) ／ [読み戻し](product-platforms/verification.json)
+- [12/2の議論と変更](../../../logs/2026-12-02-product-platform-research.md)
 
-本人が今回補足した「社会に大きなインパクト」「保守・管理より変革」「いずれ全社の方針・事業を変えたい」を、推薦の優先軸へ明示的に加えた。ITとAIは独立、AIへの関心をより重視。コンサル企業・外部顧客支援を必須にしない範囲は継続する。
+## 12月1日までの過去資料
 
-**人向けの現行結果：[Notion「志向性にあったJTC」](https://app.notion.com/p/428161f2809780329986ea75dff96c82)**。
-
-## 今回の結論
-
-42企業80活動を再評価し、29企業50活動を20／15／15で推薦。今回公式133 URLを取得・再確認（新規35、前回98）、累計公式189 URL。主表外30活動。
-
-Codexの判断では、**全社・事業の変革を構想し、技術を使って実現する事業会社側のDX／AI中核組織**が最も自然な広がり。サントリーDX戦略、丸紅VCO、三井物産のDX／事業側AI、P&G IT等を引き上げ・強調した。一方、ソニーD05、トヨタ社内DX、銀行AI推進、LINEヤフーAI開発などは従来の推薦を再確認。全社の経営方針への関与、プロダクトの判断、基盤の利用範囲は分けて比較した。
-
-事業会社ITを一律に保守・管理中心とせず、コンサルを一律に変革専業ともしない。変革部門にも運用・調整はあり、本人の権限や社会的成果は会社規模だけでは決まらない。公式の組織・職務・案件・若手活動から、目的との対応を読む。
-
-## 最初に読む順番
-
-| 知りたいこと | 現行ファイル |
-| --- | --- |
-| 50活動の比較と推薦理由 | [RESULTS.md](RESULTS.md)、[candidates/](candidates/) |
-| 今回の判断方法 | [METHOD.md](METHOD.md) |
-| 前回の維持・上昇・下降・訂正 | [CHANGES.md](CHANGES.md)、[revision-changes.json](revision-changes.json) |
-| 全80活動の構造化した再評価 | [assessments.json](assessments.json) |
-| 偏差値条件と探索範囲 | [SCREENING.md](SCREENING.md)、[screening.json](screening.json)、[rank-comparisons.json](rank-comparisons.json) |
-| 事実と出典・確認日 | [SOURCES.md](SOURCES.md)、[sources.json](sources.json)、候補のfacts/revision_facts |
-| 主表外30活動と理由 | [reserve.json](reserve.json)、[additional/](additional/) |
-| 調査・補正の経緯 | [PROCESS.md](PROCESS.md)、[12/1作業ログ](../../../logs/2026-12-01-beyond-consulting-transformation-update.md) |
-| Notion配置と読み戻し | [notion-map.json](notion-map.json)、[verification.json](verification.json) |
-
-`working/`は途中資料。初版の生成コードを現行データへ実行しない。V2生成は`working/revision-2026-12-01/compile_current.py`→`render_current.py`。初版の全データはGitコミット`c206d92`に保持し、現在の候補ファイルは安定IDへ統一した。古い表示順位を含むファイルを現行へ併存させない。
-
-## 根拠と限界
-
-- 唯一の一括探索制約は同一資料内Accenture以上。Tは編集部の非統計的目安、R総合表は採用大学に基づく指標であり実測難易度ではない。資料差を明示し、職種・法人の値を勝手に移植しない。
-- 全80活動を新軸で再評価したが、全149ランキング表記の職務や全ネット・全サイトを悉皆調査したとは扱わない。今回133 URL中、本文全体35・公開HTML本文4・該当本文88・検索本文のみ5・未取得1。原文全文は保存せず要約と出典対応を記録。
-- 11/30の基礎資料と12/1の再確認・追加資料は出典ごとの確認日で分離。旧部名の残る採用資料、デモ・試作、本番、将来計画、経営幹部の方針と個人の担当を混ぜない。
-- 技術の量・具体性・日本語は公開情報の間接評価。仕事内容、国内新卒制度、28資格、現行受付、専門配属、本人の要件充足はそれぞれ別。
-- 既存自己分析・AI企業分析・企業DB・応募・Sheets・メール・予定は変更していない。今回の現行結果だけを指定Notion配下で更新。
+[旧V2の入口](V2-README.md) ／ [Notion過去版](https://app.notion.com/p/42a161f2809781ac8ebcf66619c9bc69)。事業会社の社内IT・AIを含む42企業80活動の旧比較、推薦50活動、出典、採用時点はその版の資料として残す。直下のRESULTS・METHOD・SCREENING・SOURCES・candidates・reserve・Notionマップと検証JSONはV2時点。V3は上の専用フォルダを参照する。初版は c206d92、V2の調査更新は 008cabc。

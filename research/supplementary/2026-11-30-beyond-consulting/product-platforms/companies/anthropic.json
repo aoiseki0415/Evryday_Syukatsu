@@ -1,0 +1,67 @@
+{
+  "id": "anthropic",
+  "company": "Anthropic Japan",
+  "category": "基盤モデル・エージェント",
+  "product": "Claude API・Claude Enterprise・Claude Code",
+  "adoption": "2026-09-30時点で過去12カ月の売上が10万米ドル以上の顧客11,900超、100万以上1,900超（会社の目論見書）。全顧客数との比較には使わない。",
+  "case": "NECは国内発のグローバルパートナーとして、NECグループ世界約3万人へClaudeを利用可能にする計画を公表。計画人数は実利用者数ではない。LillyはBedrock経由で社内基盤に組み込み、約1万人へClaude Enterpriseを展開（2025-07）。",
+  "ai_fact": "ClaudeをAPI、企業アプリ、外部クラウド経由でも提供。日本Applied AIの公式求人では評価・統合の設計、本社とのフィードバックを明記。NECとの協働は提供経路を示す。",
+  "ai_inference": "開発・知識業務に入り込む製品設計と、外部クラウドを含む提供経路が継続利用につながり得る。モデルの代替、価格競争、顧客やSIerが本番を運営する分担は確認が要る。",
+  "role": "Applied AI Architect（東京）はプリセールスの技術主担当。発見・評価設計・既存システムへの統合設計から導入助言まで。自ら本番コードを所有することは確認できない。",
+  "fit": "AI＝設計・評価が強いが構築主担当は要確認。IT＝顧客基盤との統合が中心。NECとの提携は本人のデリバリー範囲に直結しない。",
+  "recruitment": "東京Applied AI Architectは5年以上の経験者枠で公式東京一覧に掲載。過去掲載のApplied AI Engineerは公式東京一覧で今回確認できず。28卒の当該専門入口・締切は未確認。",
+  "ranking": "C: Anthropic日本70 ≥ Accenture(IT)67。添付には無し、BC/DCとの直接比較なし。",
+  "tier": "primary",
+  "sources": [
+    {
+      "url": "https://ipo.anthropic.com/documents/us/prospectus.pdf#page=23",
+      "title": "Anthropic目論見書",
+      "kind": "adoption",
+      "evidence": "2026-09-30時点、収益帯別の世界顧客数。"
+    },
+    {
+      "url": "https://www.anthropic.com/news/anthropic-nec",
+      "title": "NECとの協働",
+      "kind": "case",
+      "evidence": "NECのClaude利用可能化計画とパートナー関係。"
+    },
+    {
+      "url": "https://ipo.anthropic.com/documents/us/case-study-lilly.pdf",
+      "title": "Lillyケース",
+      "kind": "case",
+      "evidence": "Bedrockからの組込みと2025-07のClaude Enterprise展開。"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5076109008",
+      "title": "Applied AI Architect東京",
+      "kind": "role",
+      "evidence": "プリセールス、設計・評価・統合助言、5年以上。"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/anthropic?offices%5B%5D=4035213008",
+      "title": "採用公式ATS 東京",
+      "kind": "hire",
+      "evidence": "東京一覧とApplied AI Architect掲載。Applied AI Engineerの現行掲載は同一覧で確認できず。"
+    }
+  ],
+  "rank_status": "pass",
+  "group": "models",
+  "entry_summary": "⚪ 東京Applied AI Architect経験5年以上。28卒未確認",
+  "role_summary": "Applied AI Architect：Claudeの評価・設計・導入助言。プリセールス。",
+  "ranking_short": "C70／67（添付外）、C総合78／72",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f28097815a945ceb19aeeb9635",
+    "url": "https://app.notion.com/p/42a161f28097815a945ceb19aeeb9635",
+    "title": "Anthropic Japan｜基盤モデル・エージェント",
+    "group": "models",
+    "tier": "primary",
+    "roles": [
+      {
+        "id": "42a161f2809781cf94ccd22866f415ec",
+        "url": "https://app.notion.com/p/42a161f2809781cf94ccd22866f415ec",
+        "title": "Applied AI Architect（東京）"
+      }
+    ]
+  }
+}

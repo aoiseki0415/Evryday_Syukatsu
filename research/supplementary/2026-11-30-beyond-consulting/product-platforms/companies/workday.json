@@ -1,0 +1,73 @@
+{
+  "id": "workday",
+  "company": "ワークデイ",
+  "category": "HCM・財務",
+  "product": "Workday HCM／Financial Management／Illuminate",
+  "adoption": "Workday FY26 Q3資料（2025-10-31終了四半期）は11,000超のグローバル顧客、175超の国で利用と記載。Workday全体の数字でIlluminateの本番件数ではない。",
+  "case": "リガクはWorkday HCMのグローバル人事システムを2025年12月に本番稼働。導入を支援した組織は日本IBMと共同発表に明示（2026-05-13）。東京エレクトロンは2016年導入後、各国人事データ・権限を共通化。",
+  "ai_fact": "Workday発表でIlluminateの給与、契約、内部監査等のエージェントおよびAgent System of Recordを開発。人事・財務プロセスへの組み込みが焦点。",
+  "ai_inference": "人員・スキル・財務判断の基幹データに近い。業務ルール・アクセス管理を伴うAI活用に強み。日本案件でパートナー主導の例があり、自社側の職務を分けて評価。",
+  "role": "東京Principal Consultant - HCM（JR-0110970）の公式検索保存本文ではWorkday HCMと周辺連携の業務・機能全体設計をリードする上級職。公式ページ本文再取得不可、受付や締切の根拠にしない。",
+  "recruitment": "Workday国内採用案内あり。日本28卒の当該コンサル職・専門経路の公開要項、受付、締切未確認。",
+  "fit": "IT◎候補（グローバル人事の基幹刷新）。AI○候補（HR・財務への組み込み、国内実装担当は未確認）。偏差値根拠により保留。",
+  "ranking": "添付に掲載を確認できず。Corpの2027 IT版およびT総合の探索で同一表における企業該当値を確認できず。条件未確認。",
+  "rank_status": "hold",
+  "sources": [
+    {
+      "url": "https://www.workday.com/content/dam/web/en-us/documents/investor/workday-fiscal-2026-third-quarter-investor-presentation.pdf#page=5",
+      "title": "Workday FY26 Q3投資家資料",
+      "kind": "product",
+      "evidence": "11,000顧客・175か国超。",
+      "date": "2025-10-31"
+    },
+    {
+      "url": "https://ja-jp.newsroom.workday.com/2026-05-13-rigaku-holdings-launches-workday-to-strengthen-global-talent-strategy",
+      "title": "リガクHCM共同発表",
+      "kind": "case",
+      "evidence": "本番稼働と日本IBMの担当範囲。",
+      "date": "2026-05-13"
+    },
+    {
+      "url": "https://www.workday.com/ja-jp/customer-stories/q-z/tokyo-electron-ensures-global-consistency-global-hr-system.html",
+      "title": "東京エレクトロンの導入事例",
+      "kind": "case",
+      "evidence": "人事・権限の統一。"
+    },
+    {
+      "url": "https://newsroom.workday.com/2025-05-19-Workday-Unveils-Next-Generation-of-Illuminate-Agents-to-Transform-HR-and-Finance-Operations",
+      "title": "Illuminate Agents発表",
+      "kind": "strategy",
+      "evidence": "人事・財務の埋め込みエージェント、Gerrit Kazmaier発言。",
+      "date": "2025-05-19"
+    },
+    {
+      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/Japan-Tokyo/Principal-Consultant---HCM_JR-0110970",
+      "title": "Workday Principal Consultant - HCM",
+      "kind": "role",
+      "evidence": "検索取得で東京のシニア機能設計。公式再読本文不可。"
+    },
+    {
+      "url": "https://www.workday.com/ja-jp/company/careers/hiring-programs.html",
+      "title": "Workday国内採用プログラム",
+      "kind": "recruitment",
+      "evidence": "28卒専門入口未確認。"
+    }
+  ],
+  "tier": "screen",
+  "ranking_short": "添付に掲載を確認できず。Corpの2027 IT版およびT総合の探索で同一表における企業該当値を確認できず。条件未確認。",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f28097816982e2ff3470e80cfb",
+    "url": "https://app.notion.com/p/42a161f28097816982e2ff3470e80cfb",
+    "title": "ワークデイ｜HCM・財務",
+    "group": "screen",
+    "tier": "screen",
+    "roles": [
+      {
+        "id": "42a161f2809781d7a754ca20d9440647",
+        "url": "https://app.notion.com/p/42a161f2809781d7a754ca20d9440647",
+        "title": "顧客導入支援（調査メモ）"
+      }
+    ]
+  }
+}

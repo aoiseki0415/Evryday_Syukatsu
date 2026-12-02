@@ -6,11 +6,11 @@
 
 [指定Notion](https://app.notion.com/p/429161f28097807d8167f551e63b6391)の主ページ・4子ページの本文と、1に置いた比較図2点の参照を読み戻し済み。[12/2ログ](logs/2026-12-02-consulting-career-comparison-reorganization.md)。回答の長さ・最終表現、個別応募判断は未確定。
 
-## 補助調査の再開点（2026-12-01 V2、本線は維持）
+## 補助調査の再開点（2026-12-02 V3）
 
-本人の「社会への大インパクト、保守管理より変革、将来は全社方針・事業を変えたい」を加えて再調査。[現行結果](research/supplementary/2026-11-30-beyond-consulting/README.md)→[50活動](research/supplementary/2026-11-30-beyond-consulting/RESULTS.md)→[前回からの再評価](research/supplementary/2026-11-30-beyond-consulting/CHANGES.md)。42企業80活動を再評価し、29企業50活動を20／15／15で推薦。今回公式133 URLを取得・再確認（新規35、前回98）、累計公式189 URL。主表外30活動。指定[Notion](https://app.notion.com/p/428161f2809780329986ea75dff96c82)の一覧・詳細をV2へ上書き。読み戻しは同フォルダverification.json。[作業ログ](logs/2026-12-01-beyond-consulting-transformation-update.md)。
+本人のコンサル志向を保ち、探索対象の企業からコンサル専業・SIerを除外。世界で使われる製品を持つIT企業で、複数顧客の導入・変革を継続し、設計・本番や実行推進に直接寄与する部門・職種を比較した。主表22社（重点16・周辺6）、同一表の比較条件や法人が未確認の候補は別枠。ITとAIは独立。現行28卒はCisco・HPE・Preferred Networksの公開入口を確認したが、応募段階と配属は別。選考進捗や本人の応募決定は変更なし。 [現行比較](research/supplementary/2026-11-30-beyond-consulting/product-platforms/README.md) ／ [Notion](https://app.notion.com/p/428161f2809780329986ea75dff96c82) ／ [作業ログ](logs/2026-12-02-product-platform-research.md)。
 
-コンサル中心の本線・既存企業の志望度/応募順位は維持。IT/AI独立でAI強め。全社利用の基盤と全社事業方針変革、社会へ届く規模と本人権限を分ける。丸紅は現VCO、旧DI採用要項を28へ転用しない。JPX27資格/28登録、AWS SA現在受付未確認、経験者の到達像を入口と別記。初版はGit c206d92、working担当案は履歴。次は本人が何を変えるどの立場に惹かれるか議論する。
+V2の42企業80活動は [V2の記録](research/supplementary/2026-11-30-beyond-consulting/V2-README.md) と [Notion過去版](https://app.notion.com/p/42a161f2809781ac8ebcf66619c9bc69)。以前の募集・順位はその時点の履歴。新しい応募判断では公式の現行受付、部門別応募可否、配属を確認する。
 
 ## ケース面接・フェルミ推定支援の再開点（11/25）
 

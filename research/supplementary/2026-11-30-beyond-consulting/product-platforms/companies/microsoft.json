@@ -1,0 +1,108 @@
+{
+  "id": "microsoft",
+  "company": "日本マイクロソフト",
+  "category": "クラウド・業務ソフトウェア",
+  "product": "Microsoft Azure／Microsoft 365 Copilot／Microsoft Foundry・Fabric",
+  "adoption": "FY2026年次報告（2026年6月期）：Azure売上1000億ドル超で前年比41%増、Microsoft 365 Copilot有償席数3000万超。売上と製品別有償席数であり企業数・利用者実数ではない。",
+  "case": "大和証券は2024年10月にAIオペレーターを提供し、2025年6月に日本マイクロソフトと戦略的枠組み契約。日本マイクロソフトは技術支援とベンダー紹介、開発には紹介先ITベンダーも貢献。マネーフォワードはFoundryで10超のエージェントを開発提供。",
+  "ai_fact": "公式ブログで2026/7/2に25億ドル投資・6000人規模の顧客組織に入る業界／技術専門家構想を公表。日本の新卒CSA参加や実員数を示すものではない。",
+  "ai_inference": "企業の生産性アプリ、認証・権限、基盤を起点にAIを業務へ埋められる。顧客固有の業務・データ統制を含む設計の余地とMicrosoft採用拡大の目的を両方見る。",
+  "role": "Customer SuccessのCloud Solution Architect（CSA）と、技術営業Solution Engineerを区別。CSAはビジネス／IT意思決定者への技術提言、展開・障壁解消。",
+  "fit": "AI：Copilot／Foundryの定着やアクセス統制、実装課題の解消と相性。IT：Azure設計・既存系接続。大和証券事例のようにMicrosoft技術支援と外部の本開発が分かれるため直接デリバリーの範囲を確認。",
+  "recruitment": "28卒夏インターン（Customer Success内にCSA・CSAM、職種応募）は公式で終了。2027/4/1–2028/6/30卒業・入社可能者等が対象だった。28本選考の受付・締切は公開公式未確認。職種単位の過年度入口と特定製品CSA配属を区別。",
+  "ranking": "添付Microsoft71 ≥ Accentureビジネス／デジタル65。C: Microsoft70 ≥ Accenture IT67。",
+  "rank_status": "pass",
+  "roles": [
+    {
+      "name": "Customer Success｜Cloud Solution Architect",
+      "track": "AI・IT",
+      "scope": "技術環境を理解しビジネス／IT意思決定者へアドバイス。設計・展開・技術障害解決、定着に接続。個人の本番実装担当は案件による。",
+      "entry": "28卒夏Customer Success募集は終了。28本選考未確認"
+    },
+    {
+      "name": "技術営業｜Solution Engineer",
+      "track": "IT／AI提案",
+      "scope": "顧客のニーズを技術へ落とし、検証・提案。実装責任はCSA／顧客／パートナーと区別。",
+      "entry": "28卒夏技術営業募集は終了。28本選考未確認"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.microsoft.com/investor/reports/ar26/",
+      "title": "Microsoft FY2026 Annual Report",
+      "kind": "adoption",
+      "evidence": "年度のAzure売上とCopilot有償席数。",
+      "checked": "2026-12-02",
+      "date": "FY2026"
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/2026/07/02/microsoft-frontier-company-ai-engineering-that-amplifies-and-protects-your-intelligence/",
+      "title": "Microsoft Frontier Company（Commercial Business CEO Judson Althoff）",
+      "kind": "executive",
+      "evidence": "投資・埋め込み専門家の計画と顧客と共に設計・展開・改善する方針。",
+      "checked": "2026-12-02",
+      "date": "2026-07-02"
+    },
+    {
+      "url": "https://www.microsoft.com/ja-jp/microsoft-cloud/blog/financial-services/2025/08/21/industry-blog-daiwa-securities-group/",
+      "title": "大和証券と日本マイクロソフトのAI戦略枠組み",
+      "kind": "case",
+      "evidence": "稼働済みAIオペレーターと日本マイクロソフトの技術支援・ベンダー紹介。",
+      "checked": "2026-12-02",
+      "date": "2025-08-21"
+    },
+    {
+      "url": "https://www.microsoft.com/ja-jp/customers/story/26971-money-forward-inc-microsoft-foundry",
+      "title": "マネーフォワード Foundry事例",
+      "kind": "case",
+      "evidence": "開発提供した10超のAIエージェントとモデル切替。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://www.microsoft.com/ja-jp/mscorp/college/mskk-recruit-tech",
+      "title": "28卒サマーインターン募集要項／職種内容",
+      "kind": "role_recruitment",
+      "evidence": "CSAとCSAMの違い、技術営業、職種別応募と併願不可、応募条件、受付終了。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://www.microsoft.com/ja-jp/mscorp/college/mskk-entry",
+      "title": "日本マイクロソフト 新卒エントリー",
+      "kind": "recruitment",
+      "evidence": "27年卒本選考と28卒夏インターンの終了を明記。28本選考の案内はこの取得本文にない。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://corp-ratings.com/it%E6%A5%AD%E7%95%8C%E5%B0%B1%E8%81%B7%E5%81%8F%E5%B7%AE%E5%80%A4%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0/",
+      "title": "Corp Ratings 2027 IT業界ランキング",
+      "kind": "rank_secondary",
+      "evidence": "Microsoft70、同じ表のアクセンチュア（ITコンサル）67との比較。編集上の目安。",
+      "checked": "2026-12-02"
+    }
+  ],
+  "group": "cloud",
+  "tier": "primary",
+  "entry_summary": "🟡 28卒CSA系夏インターン終了。本選考未確認",
+  "role_summary": "CSA：Azure／データ・AIの設計、導入・定着。SEは技術提案。",
+  "ranking_short": "添付71／65、C70／67",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f2809781088946f61d4d624fc4",
+    "url": "https://app.notion.com/p/42a161f2809781088946f61d4d624fc4",
+    "title": "日本マイクロソフト｜クラウド・業務ソフトウェア",
+    "group": "cloud",
+    "tier": "primary",
+    "roles": [
+      {
+        "id": "42a161f280978128a367c5f011e3f87c",
+        "url": "https://app.notion.com/p/42a161f280978128a367c5f011e3f87c",
+        "title": "Customer Success｜Cloud Solution Architect"
+      },
+      {
+        "id": "42a161f2809781529f21f98e90f4cd2e",
+        "url": "https://app.notion.com/p/42a161f2809781529f21f98e90f4cd2e",
+        "title": "技術営業｜Solution Engineer"
+      }
+    ]
+  }
+}

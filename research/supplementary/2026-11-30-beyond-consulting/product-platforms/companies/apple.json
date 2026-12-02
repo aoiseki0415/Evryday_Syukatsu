@@ -1,0 +1,73 @@
+{
+  "id": "apple",
+  "company": "Apple Japan",
+  "category": "端末・業務環境",
+  "product": "iPhone・iPad・Mac／Apple Business Manager",
+  "adoption": "2026-01の決算発表で世界のApple稼働デバイス25億台超。全製品・利用者層であり法人端末の数ではない。2026-11決算は主要分類で過去最高と表明、数量なし。",
+  "case": "栃木銀行は営業・融資等で600台のiPad Proを導入。Apple Business ManagerとMDMで端末やアプリを展開。Appleの事例における値。",
+  "ai_fact": "Apple IntelligenceとFoundation Models frameworkで端末内とPrivate Cloud Compute等のモデル利用を提供・案内。2026年6月に次世代AIを発表。",
+  "ai_inference": "端末の普及により企業の現場や端末内AIへの展開余地がある。個人向けの普及が顧客企業のAI本番案件や国内ポストの多さを示すわけではない。",
+  "role": "過去の東京Enterprise/Education System Engineer公式求人にはApple製品のプリセールス技術コンサル、顧客・販売代理店との協働の記載。個別ページは取得時掲載終了表示。",
+  "fit": "IT＝端末・現場ワークフロー刷新に適合余地。AI＝日本の当該職でAI導入を継続し本番まで担う職務証拠は未確認。",
+  "recruitment": "上記の個別求人本文は検索索引時点のもの。現行リンクはPage not found。日本28卒の該当職種・応募期限未確認。",
+  "ranking": "T総合66 ≥ AC65、C69 ≥ AC(IT)67。添付外。",
+  "rank_status": "pass",
+  "tier": "adjacent",
+  "sources": [
+    {
+      "url": "https://www.apple.com/newsroom/2026/01/apple-reports-first-quarter-results/",
+      "title": "FY26 Q1・拠点製品の利用規模",
+      "kind": "adoption",
+      "evidence": "2026-01-29、全世界25億稼働台数。"
+    },
+    {
+      "url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/",
+      "title": "FY26 Q4の経営コメント",
+      "kind": "strategy",
+      "evidence": "2026-11-02、全製品カテゴリと地理区分で稼働台数最高と説明。"
+    },
+    {
+      "url": "https://images.apple.com/jp/business/enterprise/success-stories/financial-services/tochigi-bank/",
+      "title": "栃木銀行のiPad導入",
+      "kind": "case",
+      "evidence": "600台とMDMによる端末・アプリ管理。"
+    },
+    {
+      "url": "https://developer.apple.com/apple-intelligence/",
+      "title": "Apple Developer AI技術",
+      "kind": "ai",
+      "evidence": "Foundation Models、端末とクラウド、外部モデル利用。"
+    },
+    {
+      "url": "https://jobs.apple.com/it-it/details/200679390/enterprise-education-system-engineer",
+      "title": "東京Enterprise/Education System Engineer",
+      "kind": "role",
+      "evidence": "2026-08掲載の公式検索索引。直リンクは掲載なしを表示し現行受付の根拠から除外。"
+    },
+    {
+      "url": "https://jobs.apple.com/ja-jp/search?location=japan-JPNC",
+      "title": "Apple日本公式求人検索",
+      "kind": "hire",
+      "evidence": "日本の現行公開一覧。該当28専門職は未確認。"
+    }
+  ],
+  "group": "apps",
+  "entry_summary": "🟠 旧日本職務例。現行28卒の専門枠未確認",
+  "role_summary": "Enterprise/Education SE：端末と業務環境のプリセールス。",
+  "ranking_short": "T66／65、C69／67（添付外）",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f2809781e39613fd298579e3d6",
+    "url": "https://app.notion.com/p/42a161f2809781e39613fd298579e3d6",
+    "title": "Apple Japan｜端末・業務環境",
+    "group": "apps",
+    "tier": "adjacent",
+    "roles": [
+      {
+        "id": "42a161f2809781d7b08ffc48bab16697",
+        "url": "https://app.notion.com/p/42a161f2809781d7b08ffc48bab16697",
+        "title": "Enterprise/Education System Engineer（東京の過去例）"
+      }
+    ]
+  }
+}

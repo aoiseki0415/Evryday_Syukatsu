@@ -1,0 +1,103 @@
+{
+  "id": "nvidia",
+  "company": "日本NVIDIA",
+  "category": "AI計算基盤・ソフトウェア",
+  "product": "NVIDIA GPU（Blackwell等）／CUDA-X／NVIDIA AI Enterprise",
+  "adoption": "Jensen HuangのGTC Berlin 2026講演の公式記録で、NVIDIAアクセラレーテッドコンピューティング基盤上の開発者が1100万人超。GPU出荷台数・ユニーク企業数・市場シェアではない。",
+  "case": "春日井市民病院のオンプレミス生成AIはCisco UCSとNVIDIA L40Sにより稼働。NVIDIA個人職の関与を示す事例ではない。国内HPE/Sky Private Cloud AI事例はNVIDIAと共同開発した製品の国内実装例。",
+  "ai_fact": "NVIDIA AI EnterpriseはGPUオーケストレーション／基盤管理・本番向けフレームワーク／NIMをまとめた商用スイート。日本SA求人でGPUとソフトウェアの発見・採用支援から検証・展開。",
+  "ai_inference": "GPUだけでなくライブラリ・推論ソフトと実行環境の組み合わせが製品導入の上流から実装をつなぐ。GPU構成やパフォーマンスに深く携われる反面、顧客の業務変革全体を所有しない場合が多い。",
+  "role": "日本のSolutions Architect（Generative AI／Manufacturing）。後者は日本の製造各社で工学・生産・企業運用のAI導入、発見から展開まで。",
+  "fit": "AI基盤・推論の直接実装に強い到達候補。経営・業務プロセス起点や人・組織側の変更は部門・契約次第。",
+  "recruitment": "日本語採用ページはグローバルのインターン・大学新卒の入口を案内。国内28卒SA専用募集・受付・締切未確認。東京の掲載職務を国内の新卒配属入口にしない。",
+  "ranking": "添付未掲載。T総合表 日本NVIDIA78 ≥ アクセンチュア65。編集部の目安でありSAの採用難易度ではない。",
+  "rank_status": "pass",
+  "roles": [
+    {
+      "name": "Solutions Architect, Generative AI / Manufacturing",
+      "track": "AI",
+      "scope": "日本顧客・パートナーに技術助言、デモ・検証、GPU・AIソフトウェアの採用から展開を支援。ものづくり・企業運用でAI利用を促進。",
+      "entry": "国内経験者職を到達先として把握。28日本新卒入口未確認"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://blogs.nvidia.com/blog/gtc-berlin-2026-keynote/",
+      "title": "NVIDIA GTC Berlin 2026 Jensen Huang基調講演",
+      "kind": "adoption_executive",
+      "evidence": "世界の基盤利用開発者1100万人超。開発者の集計。",
+      "checked": "2026-12-02",
+      "date": "2026-10-21"
+    },
+    {
+      "url": "https://www.nvidia.com/ja-jp/data-center/products/ai-enterprise/",
+      "title": "NVIDIA AI Enterprise 日本語製品情報",
+      "kind": "technology",
+      "evidence": "エージェント開発とGPU運用、商用ソフトウェア。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://www.cisco.com/site/jp/ja/about/case-studies-customer-stories/kasugai-municipal-hospital.html",
+      "title": "春日井市民病院のオンプレ基盤",
+      "kind": "case",
+      "evidence": "Cisco UCSにNVIDIA L40S、現場内製。NVIDIA職務参加は未確認。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://www.hpe.com/jp/ja/collaterals/collateral.a50015298jpn.html",
+      "title": "SkyのHPE Private Cloud AI導入",
+      "kind": "case",
+      "evidence": "NVIDIA協業製品の国内活用。",
+      "checked": "2026-12-02",
+      "date": "2026-06-10"
+    },
+    {
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Solution-Architect--Generative-AI_JR2017140",
+      "title": "東京 Solutions Architect, Generative AI",
+      "kind": "role_search_only",
+      "evidence": "日本企業・パートナー向け技術支援、生成AI導入。検索求人本文、公開ページの完全取得は未確認。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Japan-Tokyo/Solutions-Architect--Manufacturing_JR2008569",
+      "title": "東京 Solutions Architect, Manufacturing",
+      "kind": "role",
+      "evidence": "国内製造企業で技術探索からデプロイ。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://www.nvidia.com/ja-jp/about-nvidia/careers/",
+      "title": "NVIDIA日本採用情報",
+      "kind": "recruitment",
+      "evidence": "グローバル大学新卒・インターン入口。国内28卒SA受付はこのページから確認できず。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://techstudywork.jp/ranking",
+      "title": "TechStudyWork 2026 総合就職偏差値表",
+      "kind": "rank_secondary",
+      "evidence": "日本NVIDIA 78、同じ総合表のアクセンチュア65との比較。編集部の目安。",
+      "checked": "2026-12-02"
+    }
+  ],
+  "group": "infra",
+  "tier": "primary",
+  "entry_summary": "🟠 世界学生制度あり。日本28卒SA未確認",
+  "role_summary": "製造／生成AIのSolutions Architect：顧客の技術要件・構築・導入。",
+  "ranking_short": "T78／65（添付外）",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f280978152b865e0ffaa10fac3",
+    "url": "https://app.notion.com/p/42a161f280978152b865e0ffaa10fac3",
+    "title": "日本NVIDIA｜AI計算基盤・ソフトウェア",
+    "group": "infra",
+    "tier": "primary",
+    "roles": [
+      {
+        "id": "42a161f28097817ab95dc2079be4312d",
+        "url": "https://app.notion.com/p/42a161f28097817ab95dc2079be4312d",
+        "title": "Solutions Architect, Generative AI / Manufacturing"
+      }
+    ]
+  }
+}

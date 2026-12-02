@@ -1,0 +1,116 @@
+{
+  "id": "hpe",
+  "company": "日本ヒューレット・パッカード（HPE）",
+  "category": "ハイブリッドクラウド・AIインフラ",
+  "product": "HPE GreenLake／ProLiant／HPE Private Cloud AI（NVIDIAと共同）",
+  "adoption": "HPE FY26 Q2決算説明で、GreenLakeクラウドでITを運用する顧客約5万、管理システム670万超。IR発表のGreenLake利用の母数で、Private Cloud AI購入社数ではない。",
+  "case": "Ｓｋｙ株式会社がHPE Private Cloud AIを導入。AI開発・社内ワークフローと機微データを扱うオンプレ推論基盤を支援。GreenLake Flex Solutionsも採用。",
+  "ai_fact": "NVIDIAと共同設計し、オンプレ／ハイブリッドでAIワークロード、企業データ、モデル／推論とオーケストレーションを一つの基盤で管理。10/21リリースはエージェント機能拡充を発表。",
+  "ai_inference": "クラウドへ出せないデータや既存VMがある顧客でAI基盤を設計しやすい。業務AI開発側を担うかはプリセールスとデリバリーで見極める。",
+  "role": "プリセールスアーキテクト、システムエンジニア。前者は技術提案・構成、後者は設計・構築を含む日本の職務。",
+  "fit": "IT変革の設計・導入に合う。AI案件はPrivate Cloud AI／データ基盤の技術側の出発点で、顧客業務のAIプロセス設計やAI専任は配属確認要。",
+  "recruitment": "日本公式28卒採用ページにエントリー導線とSE／サービスエンジニア／プリセールスアーキテクトを掲載。2028年3月までの高専卒・大学卒・修士修了予定、既卒条件あり。2026/8/5受付開始発表。公開エントリーページ確認、最終締切・応募時の職種確約はマイページ未確認。HP Inc.とは別。",
+  "ranking": "C: 日本HPE67＝Accenture IT67。添付日本HP／HPE表記62＜65。媒体差あり、同一表のCを根拠とした境界候補。",
+  "rank_status": "pass",
+  "roles": [
+    {
+      "name": "プリセールスアーキテクト",
+      "track": "IT・AI基盤",
+      "scope": "技術面の課題把握、顧客構成の企画・提案。実装主担当とは別。",
+      "entry": "国内28卒募集職種。公開登録入口、職種・配属確約未確認"
+    },
+    {
+      "name": "システムエンジニア",
+      "track": "IT",
+      "scope": "設計と構築、導入の技術側を担う、製品領域の配属次第。",
+      "entry": "国内28卒募集職種。公開登録入口あり"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q2-2026/q2-2026-transcript.pdf#page=5",
+      "title": "HPE FY26 Q2 決算説明",
+      "kind": "adoption_executive",
+      "evidence": "GreenLake 約5万顧客、670万超管理対象システム。",
+      "checked": "2026-12-02",
+      "date": "FY2026 Q2"
+    },
+    {
+      "url": "https://www.hpe.com/jp/ja/collaterals/collateral.a50015298jpn.html",
+      "title": "Ｓｋｙ株式会社 HPE Private Cloud AI導入",
+      "kind": "case",
+      "evidence": "日本でのセキュアなAI開発・社内ワークフロー、自社側の活用。",
+      "checked": "2026-12-02",
+      "date": "2026-06-10"
+    },
+    {
+      "url": "https://www.hpe.com/jp/ja/collaterals/collateral.a50016403jpn.html",
+      "title": "HPEとNVIDIA エージェント型AI拡充",
+      "kind": "technology",
+      "evidence": "共同開発基盤の構成と2026発表。",
+      "checked": "2026-12-02",
+      "date": "2026-10-21"
+    },
+    {
+      "url": "https://community.hpe.com/t5/hpe-blog-japan/%E6%96%B0%E5%8D%92%E6%8E%A1%E7%94%A8-%E8%81%B7%E7%A8%AE%E7%B4%B9%E4%BB%8B/ba-p/7272465?profile.language=ja",
+      "title": "HPE新卒職種紹介",
+      "kind": "role",
+      "evidence": "プリセールスアーキテクトとSE等の職務。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://careers.hpe.com/us/en/students-graduates-japan",
+      "title": "HPE Japan 28年度新卒採用",
+      "kind": "recruitment",
+      "evidence": "公式日本語本文の職種・卒業条件・エントリー。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://hpe-recruit.snar.jp/jobboard/detail.aspx?id=qkKjYEKh1zg",
+      "title": "HPE Japan公式からの28卒エントリー",
+      "kind": "recruitment",
+      "evidence": "公式から遷移する28卒登録フォーム。固定締切の公開確認なし。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://www.talent-book.jp/hpe/knowhows/63639",
+      "title": "日本HPEの28卒受付開始発信",
+      "kind": "recruitment",
+      "evidence": "企業自身の掲載、受付開始日と職種。一部募集職種の記載差は公式採用HPを優先。",
+      "checked": "2026-12-02",
+      "date": "2026-08-05"
+    },
+    {
+      "url": "https://corp-ratings.com/it%E6%A5%AD%E7%95%8C%E5%B0%B1%E8%81%B7%E5%81%8F%E5%B7%AE%E5%80%A4%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0/",
+      "title": "Corp Ratings 2027 IT業界ランキング",
+      "kind": "rank_secondary",
+      "evidence": "日本HPE67、同じ表のアクセンチュア（ITコンサル）67との比較。編集上の目安。",
+      "checked": "2026-12-02"
+    }
+  ],
+  "group": "infra",
+  "tier": "primary",
+  "entry_summary": "🟢 28卒公開エントリー導線。固定締切・職種確約未確認",
+  "role_summary": "プリセールスアーキテクト／SE：提案と設計・構築を分けて比較。",
+  "ranking_short": "C67／67、添付62／65（資料差）",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f280978190bd7dee74bf6e0557",
+    "url": "https://app.notion.com/p/42a161f280978190bd7dee74bf6e0557",
+    "title": "日本ヒューレット・パッカード（HPE）｜ハイブリッドクラウド・AIインフラ",
+    "group": "infra",
+    "tier": "primary",
+    "roles": [
+      {
+        "id": "42a161f2809781e891ceee8197f299de",
+        "url": "https://app.notion.com/p/42a161f2809781e891ceee8197f299de",
+        "title": "プリセールスアーキテクト"
+      },
+      {
+        "id": "42a161f2809781ae96a8ffd2eafd6ba2",
+        "url": "https://app.notion.com/p/42a161f2809781ae96a8ffd2eafd6ba2",
+        "title": "システムエンジニア"
+      }
+    ]
+  }
+}

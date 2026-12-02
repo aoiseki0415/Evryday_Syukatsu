@@ -1,0 +1,61 @@
+{
+  "id": "trendmicro",
+  "company": "トレンドマイクロ",
+  "category": "セキュリティ基盤",
+  "product": "TrendAI Vision One・ウイルスバスター",
+  "adoption": "公式法人サイトは185カ国・28,000超のエンタープライズ組織を表示。グループ採用サイトの50万超世界企業顧客とは範囲が違う。いずれもページ内に基準日明記なし。",
+  "case": "全日警では既存EDRに加えTrendAI Vision OneのCREMを採用し、社内外の安全性スコアで継続把握。MDRやCREMはパートナーも支援。",
+  "ai_fact": "2026-10、国内重要インフラ等にFDEを動員する計画を発表。リスク特定・ギャップ分析・導入を既存パートナーとも協働。AIを用いるセキュリティとAIの保護を分ける。",
+  "ai_inference": "既存防御基盤を通じてAI利用の統制やセキュリティ運用の変革まで近づける。汎用AIのワークフロー導入とは課題が異なる。",
+  "role": "TrendAIのFDEは日本向け施策で明示された機能。現場への直接支援を計画しているが個別求人、通常の分担や募集は未確認。",
+  "fit": "IT＝セキュリティ刷新が比較対象。AI＝AI利用の防御・AIセキュリティに限定。発表されたFDE活動をすべての職務・実施済みに読み替えない。",
+  "recruitment": "日本採用ページで新卒制度の言及はある。28卒の企業本選考、FDEの新卒専門応募・対象年度・期限は未確認。",
+  "ranking": "T総合66 ≥ AC65、C65 < AC(IT)67、添付60 < AC BC/DC65。資料差あり。",
+  "rank_status": "pass",
+  "tier": "adjacent",
+  "sources": [
+    {
+      "url": "https://www.trendmicro.com/ja_jp/business.html",
+      "title": "法人向け事業の規模",
+      "kind": "adoption",
+      "evidence": "185カ国・28,000超の組織。"
+    },
+    {
+      "url": "https://www.trendmicro.com/ja_jp/about/customer-stories/2026/zennikkei-202602-01.html",
+      "title": "全日警事例",
+      "kind": "case",
+      "evidence": "CREMとパートナー支援。"
+    },
+    {
+      "url": "https://www.trendmicro.com/ja_jp/about/newsroom/press-releases/2026/pr-20261019-01.html",
+      "title": "国内サイバーレジリエンス施策",
+      "kind": "strategy",
+      "evidence": "2026-10-19、FDEの動員・直接支援計画。"
+    },
+    {
+      "url": "https://www.trendmicro.com/ja_jp/about/careers.html",
+      "title": "日本採用情報",
+      "kind": "hire",
+      "evidence": "制度一般への言及、FDE新卒募集の根拠なし。"
+    }
+  ],
+  "group": "infra",
+  "entry_summary": "🟠 国内新卒制度への言及。28卒FDE枠未確認",
+  "role_summary": "TrendAI FDE：国内向け防御・導入の直接支援計画。個別求人未確認。",
+  "ranking_short": "T66／65、C65／67、添付60／65（資料差）",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f28097811888ace9438af41e48",
+    "url": "https://app.notion.com/p/42a161f28097811888ace9438af41e48",
+    "title": "トレンドマイクロ｜セキュリティ基盤",
+    "group": "infra",
+    "tier": "adjacent",
+    "roles": [
+      {
+        "id": "42a161f28097810689ebe9fed2854090",
+        "url": "https://app.notion.com/p/42a161f28097810689ebe9fed2854090",
+        "title": "TrendAI｜FDEの国内活動（計画）"
+      }
+    ]
+  }
+}

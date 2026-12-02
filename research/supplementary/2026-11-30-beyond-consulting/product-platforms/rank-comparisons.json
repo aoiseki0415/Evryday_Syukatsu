@@ -1,0 +1,510 @@
+{
+  "checked": "2026-12-02",
+  "sources": {
+    "attachment": {
+      "url": null,
+      "comparator": 65,
+      "note": "ユーザー添付の文系表。BC/DCを分母にし、戦略70・SE64とは混ぜない。"
+    },
+    "T-overall": {
+      "url": "https://techstudywork.jp/ranking",
+      "comparator": 65,
+      "note": "編集部の総合目安。旧確認と新確認を併記する候補スクリーニング用。"
+    },
+    "C-IT": {
+      "url": "https://corp-ratings.com/it%E6%A5%AD%E7%95%8C%E5%B0%B1%E8%81%B7%E5%81%8F%E5%B7%AE%E5%80%A4%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0/",
+      "comparator": 67,
+      "note": "2027年IT表。アクセンチュア(IT)との比較。財務・待遇等含む評価。"
+    },
+    "C-overall": {
+      "url": "https://corp-ratings.com/",
+      "comparator": 72,
+      "note": "同運営元の2027年総合表。アクセンチュア72。アクセンチュア(戦略)79とは別。"
+    }
+  },
+  "companies": {
+    "aws": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "attachment",
+          "value": 70,
+          "comparator": 65,
+          "result": "above"
+        },
+        {
+          "source": "C-IT",
+          "value": 69,
+          "comparator": 67,
+          "result": "above"
+        },
+        {
+          "source": "C-overall",
+          "value": 75,
+          "comparator": 72,
+          "result": "above"
+        }
+      ]
+    },
+    "microsoft": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "attachment",
+          "value": 71,
+          "comparator": 65,
+          "result": "above"
+        },
+        {
+          "source": "T-overall",
+          "value": 66,
+          "comparator": 65,
+          "result": "above"
+        },
+        {
+          "source": "C-IT",
+          "value": 70,
+          "comparator": 67,
+          "result": "above"
+        },
+        {
+          "source": "C-overall",
+          "value": 78,
+          "comparator": 72,
+          "result": "above"
+        }
+      ]
+    },
+    "google-cloud": {
+      "warning": "Google日本の値。Cloud職の独立値ではない。",
+      "evaluations": [
+        {
+          "source": "attachment",
+          "value": 73,
+          "comparator": 65,
+          "result": "above"
+        },
+        {
+          "source": "T-overall",
+          "value": 72,
+          "comparator": 65,
+          "result": "above"
+        },
+        {
+          "source": "C-IT",
+          "value": 70,
+          "comparator": 67,
+          "result": "above"
+        },
+        {
+          "source": "C-overall",
+          "value": 79,
+          "comparator": 72,
+          "result": "above"
+        }
+      ]
+    },
+    "cisco": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "attachment",
+          "value": 69,
+          "comparator": 65,
+          "result": "above"
+        },
+        {
+          "source": "C-IT",
+          "value": 69,
+          "comparator": 67,
+          "result": "above"
+        },
+        {
+          "source": "C-overall",
+          "value": 77,
+          "comparator": 72,
+          "result": "above"
+        }
+      ]
+    },
+    "sap": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "attachment",
+          "value": 67,
+          "comparator": 65,
+          "result": "above"
+        },
+        {
+          "source": "T-overall",
+          "value": 61,
+          "comparator": 65,
+          "result": "below"
+        },
+        {
+          "source": "C-IT",
+          "value": 69,
+          "comparator": 67,
+          "result": "above"
+        },
+        {
+          "source": "C-overall",
+          "value": 75,
+          "comparator": 72,
+          "result": "above"
+        }
+      ]
+    },
+    "salesforce": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "attachment",
+          "value": 66,
+          "comparator": 65,
+          "result": "above"
+        },
+        {
+          "source": "T-overall",
+          "value": 63,
+          "comparator": 65,
+          "result": "below"
+        },
+        {
+          "source": "C-IT",
+          "value": 69,
+          "comparator": 67,
+          "result": "above"
+        },
+        {
+          "source": "C-overall",
+          "value": 77,
+          "comparator": 72,
+          "result": "above"
+        }
+      ]
+    },
+    "oracle": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "attachment",
+          "value": 65,
+          "comparator": 65,
+          "result": "equal"
+        },
+        {
+          "source": "T-overall",
+          "value": 61,
+          "comparator": 65,
+          "result": "below"
+        },
+        {
+          "source": "C-IT",
+          "value": 69,
+          "comparator": 67,
+          "result": "above"
+        },
+        {
+          "source": "C-overall",
+          "value": 75,
+          "comparator": 72,
+          "result": "above"
+        }
+      ]
+    },
+    "hpe": {
+      "warning": "添付側はヒューレット・パッカード表記、HP Inc.と混同しない。",
+      "evaluations": [
+        {
+          "source": "attachment",
+          "value": 62,
+          "comparator": 65,
+          "result": "below"
+        },
+        {
+          "source": "C-IT",
+          "value": 67,
+          "comparator": 67,
+          "result": "equal"
+        }
+      ]
+    },
+    "trendmicro": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "attachment",
+          "value": 60,
+          "comparator": 65,
+          "result": "below"
+        },
+        {
+          "source": "T-overall",
+          "value": 66,
+          "comparator": 65,
+          "result": "above"
+        },
+        {
+          "source": "C-IT",
+          "value": 65,
+          "comparator": 67,
+          "result": "below"
+        }
+      ]
+    },
+    "vmware-broadcom": {
+      "warning": "VMwareの旧ブランド順位。Broadcom Japanへの適用は保留。",
+      "evaluations": [
+        {
+          "source": "attachment",
+          "value": 68,
+          "comparator": 65,
+          "result": "above"
+        },
+        {
+          "source": "C-IT",
+          "value": 69,
+          "comparator": 67,
+          "result": "above"
+        }
+      ]
+    },
+    "nvidia": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "T-overall",
+          "value": 78,
+          "comparator": 65,
+          "result": "above"
+        }
+      ]
+    },
+    "apple": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "T-overall",
+          "value": 66,
+          "comparator": 65,
+          "result": "above"
+        },
+        {
+          "source": "C-IT",
+          "value": 69,
+          "comparator": 67,
+          "result": "above"
+        },
+        {
+          "source": "C-overall",
+          "value": 77,
+          "comparator": 72,
+          "result": "above"
+        }
+      ]
+    },
+    "pfn": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "T-overall",
+          "value": 76,
+          "comparator": 65,
+          "result": "above"
+        },
+        {
+          "source": "C-IT",
+          "value": 67,
+          "comparator": 67,
+          "result": "equal"
+        },
+        {
+          "source": "C-overall",
+          "value": 74,
+          "comparator": 72,
+          "result": "above"
+        }
+      ]
+    },
+    "adobe": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "T-overall",
+          "value": 63,
+          "comparator": 65,
+          "result": "below"
+        },
+        {
+          "source": "C-IT",
+          "value": 69,
+          "comparator": 67,
+          "result": "above"
+        }
+      ]
+    },
+    "ibm-technology": {
+      "warning": "日本IBM全社の値。部門別の値に転用しない。今回の主表は企業分類で見送り。",
+      "evaluations": [
+        {
+          "source": "T-overall",
+          "value": 60,
+          "comparator": 65,
+          "result": "below"
+        },
+        {
+          "source": "C-IT",
+          "value": 67,
+          "comparator": 67,
+          "result": "equal"
+        },
+        {
+          "source": "C-overall",
+          "value": 71,
+          "comparator": 72,
+          "result": "below"
+        }
+      ]
+    },
+    "servicenow": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "C-IT",
+          "value": 69,
+          "comparator": 67,
+          "result": "above"
+        }
+      ]
+    },
+    "databricks": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "C-IT",
+          "value": 69,
+          "comparator": 67,
+          "result": "above"
+        }
+      ]
+    },
+    "snowflake": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "C-IT",
+          "value": 69,
+          "comparator": 67,
+          "result": "above"
+        }
+      ]
+    },
+    "red-hat": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "C-IT",
+          "value": 67,
+          "comparator": 67,
+          "result": "equal"
+        }
+      ]
+    },
+    "zscaler": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "C-IT",
+          "value": 67,
+          "comparator": 67,
+          "result": "equal"
+        }
+      ]
+    },
+    "openai": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "C-IT",
+          "value": 70,
+          "comparator": 67,
+          "result": "above"
+        },
+        {
+          "source": "C-overall",
+          "value": 78,
+          "comparator": 72,
+          "result": "above"
+        }
+      ]
+    },
+    "anthropic": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "C-IT",
+          "value": 70,
+          "comparator": 67,
+          "result": "above"
+        },
+        {
+          "source": "C-overall",
+          "value": 78,
+          "comparator": 72,
+          "result": "above"
+        }
+      ]
+    },
+    "cloudflare": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "C-IT",
+          "value": 68,
+          "comparator": 67,
+          "result": "above"
+        }
+      ]
+    },
+    "crowdstrike": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "C-IT",
+          "value": 68,
+          "comparator": 67,
+          "result": "above"
+        }
+      ]
+    },
+    "meta": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "C-IT",
+          "value": 69,
+          "comparator": 67,
+          "result": "above"
+        }
+      ]
+    },
+    "intel": {
+      "warning": null,
+      "evaluations": [
+        {
+          "source": "C-overall",
+          "value": 75,
+          "comparator": 72,
+          "result": "above"
+        }
+      ]
+    }
+  },
+  "R-overall_v2_context": {
+    "url": "https://reashu.com/shukatsuhensachi/",
+    "comparator": 60.9,
+    "note": "前回補助比較の指標。本ファイルのV3照合値には混ぜない。"
+  }
+}

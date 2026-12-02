@@ -1,0 +1,73 @@
+{
+  "id": "cloudflare",
+  "company": "Cloudflare（日本）",
+  "category": "ネットワーク・エッジ基盤",
+  "product": "Connectivity Cloud・Cloudflare One・Workers／Workers AI・AI Gateway",
+  "adoption": "2026-10-20公式発表でCloudflare上で開発する開発者1,000万超、340都市超・130カ国超。開発者数は有償企業数、Workers AI利用者数とは異なる。",
+  "case": "フジテックはCloudflare OneのAccessで既存VPNを置換。公式事例では国内対象3,300人超を約45日で移行。AIの本番事例としては扱わない。",
+  "ai_fact": "Workers AIの推論、AI Gatewayによる外部モデル接続・可観測性、Workersによるアプリ実行を文書化。Matthew Prince CEOは2026年Q3決算でAI向け開発基盤を戦略に掲げた。",
+  "ai_inference": "既存のネットワーク・セキュリティ接点からAI推論／ガバナンスに仕事を広げられる可能性。大規模開発者普及を日本のAI案件の割合として読まない。",
+  "role": "東京Senior Customer EngineerはSalesの顧客技術職。技術相談・製品の適合から顧客導入支援へ接点。公式一覧と個別求人でSales所属、プリセールス側の求人で本番構築の主担当は未確認。",
+  "fit": "IT＝ネットワークの移行・設計に近い。AI＝商品としての接点は濃いが東京求人のAI本番実装比率は未確認。",
+  "recruitment": "公式求人（東京Senior）掲載確認。28卒向け当該ポジションや国内締切は未確認。",
+  "ranking": "C: Cloudflare日本68 ≥ Accenture(IT)67。添付には無し。",
+  "tier": "adjacent",
+  "sources": [
+    {
+      "url": "https://www.cloudflare.com/en-gb/press/press-releases/2026/more-than-10-million-developers-are-building-on-cloudflare/",
+      "title": "世界の開発者・網の規模",
+      "kind": "adoption",
+      "evidence": "2026-10-20、開発者1,000万超、340都市超、130カ国超。"
+    },
+    {
+      "url": "https://www.cloudflare.com/case-studies/fujitec/",
+      "title": "フジテック事例",
+      "kind": "case",
+      "evidence": "AccessでVPN置換、国内対象の移行。"
+    },
+    {
+      "url": "https://developers.cloudflare.com/use-cases/ai/build-and-run/",
+      "title": "AIの提供構成",
+      "kind": "ai",
+      "evidence": "Workers AIの推論、Gatewayの外部モデルと可観測性。"
+    },
+    {
+      "url": "https://www.cloudflare.com/ja-jp/press/press-releases/2026/cloudflare-announces-third-quarter-2026-financial-results/",
+      "title": "2026年Q3決算 CEOコメント",
+      "kind": "strategy",
+      "evidence": "2026-11-05、AI開発基盤の方針と決算。"
+    },
+    {
+      "url": "https://www.cloudflare.com/careers/",
+      "title": "公式採用情報",
+      "kind": "hire",
+      "evidence": "東京Senior Customer EngineerのSales所属表示。"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/cloudflare/jobs/8146536",
+      "title": "東京Senior Customer Engineer",
+      "kind": "role",
+      "evidence": "東京顧客技術職の職務例。"
+    }
+  ],
+  "rank_status": "pass",
+  "group": "infra",
+  "entry_summary": "⚪ 東京Senior経験者。28卒未確認",
+  "role_summary": "Customer Engineer：ネットワーク・エッジ・SASE提案／導入接点。",
+  "ranking_short": "C68／67（添付外・IT職比較）",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f2809781349a0acb2ae4913373",
+    "url": "https://app.notion.com/p/42a161f2809781349a0acb2ae4913373",
+    "title": "Cloudflare（日本）｜ネットワーク・エッジ基盤",
+    "group": "infra",
+    "tier": "adjacent",
+    "roles": [
+      {
+        "id": "42a161f280978105a3ecf8c193407c52",
+        "url": "https://app.notion.com/p/42a161f280978105a3ecf8c193407c52",
+        "title": "Senior Customer Engineer（東京）"
+      }
+    ]
+  }
+}

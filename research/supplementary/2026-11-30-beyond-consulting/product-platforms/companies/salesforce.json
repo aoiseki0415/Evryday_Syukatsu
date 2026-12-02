@@ -1,0 +1,151 @@
+{
+  "id": "salesforce",
+  "company": "セールスフォース・ジャパン",
+  "category": "顧客業務・CRM",
+  "product": "Salesforce Customer 360／Sales Cloud・Service Cloud、Data 360、MuleSoft、Agentforce",
+  "adoption": "同社2026-06-04発表によるIDC Worldwide Semiannual Software Tracker（2026年4月版）では2025年の世界CRM売上市場シェア20.0%・13年連続首位。製品群市場の売上構成比で利用者比率・Agentforce稼働顧客数ではない。",
+  "case": "国内のギブリーはAgentforce Marketingなどを採用し、来訪者との対話からページを個別化するAdaptive Websitesを本番稼働と同社公表（2026-08-27）。IDOMは既存CRM再構築に加えてAgentforceを商談基盤に全面採用、新しい追客エージェントで60億円売上創出を目指す（2026-10-26、目標・パイロットを実績にしない）。",
+  "ai_fact": "David Schmaier（President & CSO）はAgentforceを経営戦略の中心と位置付ける。日本のProfessional ServiceはAgentic Enterprise Serviceで稼働・価値実現・顧客育成を支援。2026年6月に国内9社でFDE Partner Networkを開始。顧客の試行→本番を支援する役割は自社PSとパートナー双方にあり、11月に約80人のパートナーFDE認定を公表。",
+  "ai_inference": "営業・サービスなど顧客接点と業務データに近く、MuleSoftやData 360によって既存システムと顧客情報を接続し、エージェントを実際の業務で動かす設計機会がある。営業提案のSE、直接納品を担うPS、導入後助言のSuccess Architect、外部FDEを別の仕事として見る。",
+  "role": "東京Customer SuccessのSalesforce Architect（JR292917）はシステム構想→導入・運用をリードし、アドバイザーまたはプライムとしてサービスインに責任を持つ職務例（旧公式本文の検索取得、現在URLは読めず受付未確認）。Success Architect Agentforce/Data360はSignature顧客への戦略・技術助言。Futureforce SEはAEに同行し、顧客業務に合わせたデモ／プレゼンまでが明示。SE・活用支援・Architectで実行責任が異なる。",
+  "recruitment": "国内Futureforce公式にSE・Customer Success Groupなど職種説明あり。地域別一般案内にはSales & Techの総合入口から研修後配属する方式も記載。2028年度の日本SE／PS／Architect個別募集、一般入口の当該年度受付・締切を公開公式で確認できず。2026年5月のグローバル1,000人採用方針は国内28受付と扱わない。 補助情報として、アカリクは2026-10-14実施の28卒理系（大学・修士・博士）向け技術系イベントを公開。本人の卒業時期に接点があるが、終了済みイベントで自社公式の本選考・専門直結要項には使わない。",
+  "fit": "AI◎（Professional Service到達像）／IT◎（CRM変革・データ統合）。新卒SEは顧客課題から設計や技術検証に関われても、本番担当は要確認。社内異動や職種別採用の実態を確認。",
+  "ranking": "添付Salesforce66 ≥ AC BC/DC65、Corp69 ≥ Accenture（IT）67、T63 < AC65。資料差あり。",
+  "rank_status": "pass",
+  "roles": [
+    {
+      "title": "Salesforce Architect（Customer Success、JR292917）",
+      "scope": "構想から導入・運用、アドバイザーまたはプライムとしてサービスイン。旧公式求人の説明、現在受付未確認。",
+      "link": "https://careers.salesforce.com/en/jobs/jr292917/salesforce-architect-multiple-levels/"
+    },
+    {
+      "title": "Solution Engineer（Futureforce掲載）",
+      "scope": "技術営業・プリセールス。顧客課題・デモ・提案、結果の本番実装は別。",
+      "link": "https://www.salesforce.com/jp/company/careers/university-homepage/"
+    },
+    {
+      "title": "Senior Success Architect（Agentforce/Data360）",
+      "scope": "導入後の高度助言／Signature Success Plan。実装責任の証拠にはしない。",
+      "link": "https://careers.salesforce.com/en/jobs/jr337672/senior-success-architect-agentforcedata360/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.salesforce.com/news/stories/idc-crm-market-share-ranking-2026/",
+      "title": "SalesforceのIDC CRM市場紹介",
+      "kind": "product",
+      "evidence": "2025年CRM売上市場シェア、CSOがAgentforceを中心と説明。",
+      "date": "2026-06-04"
+    },
+    {
+      "url": "https://www.salesforce.com/jp/news/press-releases/2026/08/27/givery-customer-news/",
+      "title": "ギブリーのAdaptive Websites本番稼働",
+      "kind": "case",
+      "evidence": "Agentforce Marketing等を顧客サイトの動的個別化に利用。",
+      "date": "2026-08-27"
+    },
+    {
+      "url": "https://www.salesforce.com/jp/news/press-releases/2026/10/26/idom-customer-news-2/",
+      "title": "IDOMのAgentforce採用",
+      "kind": "case",
+      "evidence": "商談領域の開発基盤。効果は計画。",
+      "date": "2026-10-26"
+    },
+    {
+      "url": "https://www.salesforce.com/jp/news/press-releases/2026/06/09/agentforce-world-tour-tokyo2026/",
+      "title": "Agentforce World Tour Tokyo 2026",
+      "kind": "role",
+      "evidence": "Professional Service公式のAgentic Enterprise Service提供開始。",
+      "date": "2026-06-09"
+    },
+    {
+      "url": "https://www.salesforce.com/jp/news/press-releases/2026/06/08/japan-forward-deployed-engineer-partner-network/",
+      "title": "FDE Partner Network 国内展開",
+      "kind": "partner",
+      "evidence": "9社、既存システム・データ・ガバナンスを含む本番化支援。外部認定を自社職としない。",
+      "date": "2026-06-08"
+    },
+    {
+      "url": "https://www.salesforce.com/jp/news/press-releases/2026/11/18/salesforce-world-tour-tokyo-2026/",
+      "title": "Salesforce World Tour Tokyo 2026 秋",
+      "kind": "strategy",
+      "evidence": "パートナーFDE認定約80人、AIとCRM戦略。",
+      "date": "2026-11-18"
+    },
+    {
+      "url": "https://careers.salesforce.com/en/jobs/jr292917/salesforce-architect-multiple-levels/",
+      "title": "Salesforce Architect 東京（JR292917）",
+      "kind": "role",
+      "evidence": "旧公式の検索保存本文から職務範囲。読み直しURLで本文が取得できず現行受付不明。",
+      "date": "2026-02-18"
+    },
+    {
+      "url": "https://careers.salesforce.com/en/jobs/jr337672/senior-success-architect-agentforcedata360/",
+      "title": "Success Architect 東京（JR337672）",
+      "kind": "role",
+      "evidence": "Signature顧客への高度助言、Agentforce/Data360領域。",
+      "date": "2026-08-20"
+    },
+    {
+      "url": "https://www.salesforce.com/jp/company/careers/university-homepage/",
+      "title": "日本Futureforce",
+      "kind": "recruitment",
+      "evidence": "SE、技術サポート・活用支援などの職種紹介。年度別採用口ではない。"
+    },
+    {
+      "url": "https://www.salesforce.com/company/careers/university-recruiting/japan/",
+      "title": "Japan Interview Process",
+      "kind": "recruitment",
+      "evidence": "年度指定のないSales & Tech総合型・研修後配属のガイド。"
+    },
+    {
+      "url": "https://corp-ratings.com/it%E6%A5%AD%E7%95%8C%E5%B0%B1%E8%81%B7%E5%81%8F%E5%B7%AE%E5%80%A4%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0/",
+      "title": "就職偏差値.com 2027年 IT業界比較",
+      "kind": "ranking",
+      "evidence": "Salesforce日本69／アクセンチュア（IT）67。同一表で上下を比較。選考期間2026-09-01〜30。一般・BC/DCを同じ数字としない。"
+    },
+    {
+      "url": "https://techstudywork.jp/ranking",
+      "title": "TechStudyWork 全511社総合表",
+      "kind": "ranking",
+      "evidence": "セールスフォース・ジャパン63／アクセンチュア65。編集部の目安で統計的偏差値ではない。"
+    },
+    {
+      "url": "https://acaric.jp/event/detail/981",
+      "title": "アカリク Salesforce Tech Career Talk",
+      "kind": "recruitment_supplementary",
+      "evidence": "外部イベントの28卒理系対象・大学院も可・10月14日開催。公式本選考の確認には使わない。",
+      "date": "2026-10-14"
+    }
+  ],
+  "group": "apps",
+  "tier": "primary",
+  "entry_summary": "🟡 国内Futureforce職種説明。28卒現行枠未確認",
+  "role_summary": "Customer Success Architect：提案・構想からサービスインまでの役割例。",
+  "ranking_short": "添付66／65、C69／67、T63／65（資料差）",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f2809781778010d4ecb1817de5",
+    "url": "https://app.notion.com/p/42a161f2809781778010d4ecb1817de5",
+    "title": "セールスフォース・ジャパン｜顧客業務・CRM",
+    "group": "apps",
+    "tier": "primary",
+    "roles": [
+      {
+        "id": "42a161f28097817a84c0e8601de284bd",
+        "url": "https://app.notion.com/p/42a161f28097817a84c0e8601de284bd",
+        "title": "Salesforce Architect（Customer Success、JR292917）"
+      },
+      {
+        "id": "42a161f2809781b892cdc0a9b618d7bd",
+        "url": "https://app.notion.com/p/42a161f2809781b892cdc0a9b618d7bd",
+        "title": "Solution Engineer（Futureforce掲載）"
+      },
+      {
+        "id": "42a161f28097817ebd85d499d63f0a0a",
+        "url": "https://app.notion.com/p/42a161f28097817ebd85d499d63f0a0a",
+        "title": "Senior Success Architect（Agentforce/Data360）"
+      }
+    ]
+  }
+}

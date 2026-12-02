@@ -1,0 +1,111 @@
+{
+  "id": "servicenow",
+  "company": "ServiceNow Japan",
+  "category": "業務ワークフロー・ITSM",
+  "product": "ServiceNow AI Platform／IT Service Management／Now Assist／AI Control Tower",
+  "adoption": "東京の公式求人会社紹介ではFortune 500の85%の企業に接点。2026年Q3決算発表では年間1,000億件超のワークフローがプラットフォーム上で稼働。またACV 500万ドル超の顧客680社（2026-09-30）。ワークフロー実行件数とAIのみのユーザー数は別。",
+  "case": "JTBは部門・地域で別々だった稟議をITSMベースで統一し、JTB-CWTは問い合わせナレッジ基盤にNow Assist搭載CRMを導入（公式事例）。また26年5月公式発表ではNow Assistを含む機能がISMAP登録。個別導入の作業分担・政府実績は別。",
+  "ai_fact": "CEO Bill McDermottは2026年Q3決算で、異なるクラウド、モデル、データソースを横断するAI管理レイヤーを戦略に置く。Oct 2026のControl Tower AllianceにAnthropic、AWS、Cisco、NVIDIA、OpenAI等が参加。AI ACV17億ドルは年の目標で実績と分ける。",
+  "ai_inference": "ITSM・人事・CRMの承認フロー、権限、記録に近い。AIエージェントをワークフローに組み込み、運用を設計する機会がある。基盤採用が前提で、プラットフォーム設計・管理と実装チームの責任分担を見る。",
+  "role": "東京のCustomer Outcomes Platform Architect（JB0076287）は設計・経営者の狙いのロードマップ化・既存基幹アプリ統合・ガバナンスを主導し、商談〜構成〜実装で顧客・パートナー・開発チームをガイド。直接開発専業ではなく技術助言。日本語流暢・プロサービス経験12年以上または同等などが条件。Advisory Solution Consultant は技術質問・提案／デモ側。",
+  "recruitment": "調査時点で公開した東京Platform Architectのページは応募リンク表示あり、経験者枠、公開締切は未確認。グローバルEarly CareersはAPACにも触れるが、日本の28卒枠・受付・締切・専門配属は公式確認できず。",
+  "fit": "AI○〜◎：業務文脈とAIガバナンスをつなぐ設計。IT◎：既存アプリ統合・ワークフロー変革を複数顧客で担う上級職の証拠が具体的。国内28直行は未確認。",
+  "ranking": "添付外。Corp 同一IT表69 ≥ Accenture（IT）67。一般BC/DCとの同一表比較は確認できず、IT基準で条件付き。T総合で企業該当値未確認。",
+  "rank_status": "pass",
+  "roles": [
+    {
+      "title": "Customer Outcomes Platform Architect（東京、JB0076287）",
+      "scope": "顧客ロードマップ・技術設計・ガバナンスと実装チーム助言。12年超または同等。",
+      "link": "https://careers.servicenow.com/jobs/744000155643596/platform-architect/"
+    },
+    {
+      "title": "Advisory Solution Consultant - Core Business Workflow",
+      "scope": "技術的な顧客提案、製品デモと案件創出の側。運用・本番責任は別。",
+      "link": "https://careers.servicenow.com/jobs/744000162189139/advisory-solution-consultant-core-business-workflow/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-Reports-Third-Quarter-2026-Financial-Results/default.aspx",
+      "title": "ServiceNow 2026年Q3決算発表",
+      "kind": "strategy",
+      "evidence": "CEO見解、年間1000億ワークフロー、ACV>500万ドル顧客680社、AI ACVは目標。",
+      "date": "2026-10-28"
+    },
+    {
+      "url": "https://www.servicenow.com/jp/customers/jtb.html",
+      "title": "JTB事例",
+      "kind": "case",
+      "evidence": "ITSM稟議、JTB-CWTがNow Assist for CSM利用。"
+    },
+    {
+      "url": "https://www.servicenow.com/jp/company/media/press-room/snj-ismap-2026.html",
+      "title": "ServiceNow JapanのISMAP発表",
+      "kind": "product",
+      "evidence": "Now Assist等のAI機能の登録。"
+    },
+    {
+      "url": "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-launches-Control-Tower-Alliance-to-help-enterprises-adopt-AI-safely-at-scale/default.aspx",
+      "title": "Control Tower Alliance",
+      "kind": "partner",
+      "evidence": "顧客のAI監視・安全利用、多数のベンダーが参加。",
+      "date": "2026-10-28"
+    },
+    {
+      "url": "https://careers.servicenow.com/jobs/744000155643596/platform-architect/",
+      "title": "Platform Architect 東京 JB0076287",
+      "kind": "role",
+      "evidence": "日本の設計〜実装推進の職責、応募リンク、12年以上等。",
+      "date": "2026-10-15"
+    },
+    {
+      "url": "https://careers.servicenow.com/jobs/744000162189139/advisory-solution-consultant-core-business-workflow/",
+      "title": "Advisory Solution Consultant 東京",
+      "kind": "role",
+      "evidence": "顧客向け製品仕様・技術提案。"
+    },
+    {
+      "url": "https://careers.servicenow.com/locations/apj/japan/",
+      "title": "ServiceNow Japan求人入口",
+      "kind": "recruitment",
+      "evidence": "国内地域サイト。"
+    },
+    {
+      "url": "https://careers.servicenow.com/early-careers/",
+      "title": "ServiceNow Early Careers",
+      "kind": "recruitment",
+      "evidence": "全世界の制度、日本28枠は未確認。"
+    },
+    {
+      "url": "https://corp-ratings.com/it%E6%A5%AD%E7%95%8C%E5%B0%B1%E8%81%B7%E5%81%8F%E5%B7%AE%E5%80%A4%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0/",
+      "title": "就職偏差値.com 2027年 IT業界比較",
+      "kind": "ranking",
+      "evidence": "ServiceNow日本69／アクセンチュア（IT）67。同一表で上下を比較。選考期間2026-09-01〜30。一般・BC/DCを同じ数字としない。"
+    }
+  ],
+  "group": "apps",
+  "tier": "primary",
+  "entry_summary": "⚪ 東京Platform Architectは経験者。28卒未確認",
+  "role_summary": "Customer Outcomes：ロードマップ、既存基幹との統合・実装の監督。",
+  "ranking_short": "C69／67（添付外・IT職比較）",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f2809781379610e7472af255a3",
+    "url": "https://app.notion.com/p/42a161f2809781379610e7472af255a3",
+    "title": "ServiceNow Japan｜業務ワークフロー・ITSM",
+    "group": "apps",
+    "tier": "primary",
+    "roles": [
+      {
+        "id": "42a161f2809781ecae4be14473c1c2b0",
+        "url": "https://app.notion.com/p/42a161f2809781ecae4be14473c1c2b0",
+        "title": "Customer Outcomes Platform Architect（東京、JB0076287）"
+      },
+      {
+        "id": "42a161f280978196bf88f9c7a8c809df",
+        "url": "https://app.notion.com/p/42a161f280978196bf88f9c7a8c809df",
+        "title": "Advisory Solution Consultant - Core Business Workflow"
+      }
+    ]
+  }
+}

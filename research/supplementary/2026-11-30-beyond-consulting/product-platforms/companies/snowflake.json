@@ -1,0 +1,149 @@
+{
+  "id": "snowflake",
+  "company": "Snowflake合同会社",
+  "category": "データ・AI基盤",
+  "product": "Snowflake AI Data Cloud（Cortex AI／Cortex Agents／Snowflake Intelligence）",
+  "adoption": "2026年7月31日時点のForbes Global 2000顧客829、過去12カ月の製品売上100万米ドル超顧客828（カテゴリが異なり足せない）。",
+  "case": "JINSは散在データ統合とCortex Agentsによる対話型売上分析を並走。短期開発はPoC、経営会議で活用した事例あり。ナウキャストはAI_EXTRACTで財務データ項目抽出60%を自動化し、Streamlitで人間の検証を残した。",
+  "ai_fact": "Snowflake Intelligenceを2025年12月に日本展開。CortexのAIを顧客データや権限に接続。CEOの決算メッセージは企業のAI利用実用化を成長の文脈に置く。",
+  "ai_inference": "既に格納・統制されている企業データの上でAIを稼働させる有利さがある。データ移行、セマンティック定義、権限、品質評価にも仕事がある。事例の内製部分とベンダー担当の実態を混同しない。",
+  "role": "Services Delivery Technical Architectは顧客・SIとデータ基盤設計と展開を実践。FDE AI Deployment Strategistは経営課題・案件範囲・契約・実行約束を持つが専門エンジニアが実装。Frontier Engineering SAは技術提案・PoC・設計が主で実装参加は選択的・限定的。",
+  "fit": "高（Technical ArchitectでIT、FDE部門でAI）。Strategist単体はビジネス側の責任が中心。役職が似ていても求人本文で本番実装への関わりが明確に異なる。",
+  "recruitment": "東京個別枠を公式ATSで掲載確認。Technical Architectは5〜8年、Frontier SAは5年以上、Associate SEもIT経験3年以上、FDE Strategistは複数の実績必須。日本28卒の受付・資格・締切・専門経路は未確認。グローバル大学採用あり。",
+  "ranking": "添付表に明示なし。日本企業格付センター2027年IT業界表で69 ＞ アクセンチュア(IT)67。IT職相当の比較で、戦略やビジネスコンサル職基準は未照合。個別職種の難易度を示さない。",
+  "rank_status": "pass",
+  "access_tier": "経験者の到達先・28卒未確認",
+  "roles": [
+    {
+      "name": "Technical Architect（Services Delivery）",
+      "track": "IT／AI",
+      "evidence_url": "https://jobs.ashbyhq.com/snowflake/ccc6c304-07da-46cf-95da-877eed922e11",
+      "scope": "ポストセールスで顧客・SIと設計／デプロイ",
+      "entry": "5〜8年"
+    },
+    {
+      "name": "AI Deployment Strategist（FDE）",
+      "track": "AI",
+      "evidence_url": "https://jobs.ashbyhq.com/snowflake/e285a14e-4c03-4899-b180-f69276b5a8c9",
+      "scope": "経営課題、案件化・約束の具体化。FDEチームが本番実装",
+      "entry": "上級顧客対応・技術案件化実績"
+    },
+    {
+      "name": "Solutions Architect（Frontier Engineering）",
+      "track": "IT／AI",
+      "evidence_url": "https://jobs.ashbyhq.com/snowflake/e76a4cac-b516-45cb-8adc-769424194a0a",
+      "scope": "プリセールスとPoC中心、選択的な実装関与",
+      "entry": "5年以上"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://investors.snowflake.com/financials/quarterly-results/default.aspx",
+      "title": "Snowflake FY2027 Q2決算",
+      "kind": "adoption",
+      "evidence": "2026-07-31時点でForbes Global 2000顧客829、過去12カ月製品売上が100万米ドル超の顧客828。Sridhar Ramaswamy CEOが企業AIの実用化に言及。",
+      "date": "2026-09-02"
+    },
+    {
+      "url": "https://www.snowflake.com/ja/news/press-releases/snowflake-intelligence-brings-agentic-AI-to-the-enterprise/",
+      "title": "Snowflake Intelligence 日本での展開",
+      "kind": "product",
+      "evidence": "顧客企業が既存データを使う企業向けデータエージェントを国内展開。ロール管理とガバナンスを説明。",
+      "date": "2025-12-09"
+    },
+    {
+      "url": "https://www.snowflake.com/ja/customers/all-customers/case-study/jins/",
+      "title": "JINS データ基盤刷新と対話型売上分析",
+      "kind": "case",
+      "evidence": "SSoT化とCortex Agentsによる売上分析の開発を並走。JINS現場が非エンジニア主体で改善。短期開発はPoC段階と公表、記事で経営会議での利用や今後の横展開に言及。"
+    },
+    {
+      "url": "https://www.snowflake.com/about/webinars/snowflake-discover-ai-japan/",
+      "title": "Snowflake Discover AI Japan",
+      "kind": "case",
+      "evidence": "JINS事例の2週間はPoC。Snowflake合同会社の国内シニアAI/MLアーキテクトがCortex AIデモに登壇。"
+    },
+    {
+      "url": "https://www.snowflake.com/ja/customers/all-customers/case-study/nowcast/",
+      "title": "ナウキャスト 非構造化データ抽出",
+      "kind": "case",
+      "evidence": "AI_EXTRACTで財務データの項目抽出を60%自動化と公表。Streamlitで人間の検証、Cortex Analystで自然言語分析。"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/snowflake/ccc6c304-07da-46cf-95da-877eed922e11",
+      "title": "東京 Services Delivery Technical Architect",
+      "kind": "role",
+      "evidence": "顧客・SIerと手を動かし、Snowflake展開と実装を支援。ポストセールス顧客対応5〜8年。",
+      "date": "2026-06-03"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/snowflake/e285a14e-4c03-4899-b180-f69276b5a8c9",
+      "title": "東京 FDE AI Deployment Strategist",
+      "kind": "role",
+      "evidence": "経営陣との課題探索、案件化、作業範囲の文書化、価格と提供約束の管理。エンジニア・研究者が設計と実装を担当。経営層対応、SOW・契約等の経験。",
+      "date": "2026-09-21"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/snowflake/e76a4cac-b516-45cb-8adc-769424194a0a",
+      "title": "東京 Frontier Engineering Solutions Architect",
+      "kind": "role",
+      "evidence": "プリセールス主体。PoC・設計・工数見積・SOWを担い、デリバリー参加は選択的・時間限定。顧客向け技術職5年以上。",
+      "date": "2026-09-18"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/snowflake/e8eb7af1-810e-422d-8fe3-69c5e32ef92c",
+      "title": "東京 Associate Solution Engineer",
+      "kind": "role",
+      "evidence": "営業・シニアSE・パートナーとデモ・技術説明・PoC。必須にIT業務経験3年以上。Associateの表記は新卒入口を意味しない。",
+      "date": "2026-07-23"
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/snowflake",
+      "title": "Snowflake公式求人の公開ATSデータ",
+      "kind": "recruit",
+      "evidence": "求人画面の本文がJS必須のため、同社の公開求人ボードAPIで日本語本文と掲載フラグを検証。上記東京案件はisListed=true。"
+    },
+    {
+      "url": "https://careers.snowflake.com/university",
+      "title": "Snowflake University Recruiting",
+      "kind": "recruit",
+      "evidence": "グローバルの大学採用制度を確認。東京の28卒専門入口、資格・締切は確認できず。"
+    },
+    {
+      "url": "https://corp-ratings.com/it%E6%A5%AD%E7%95%8C%E5%B0%B1%E8%81%B7%E5%81%8F%E5%B7%AE%E5%80%A4%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0/",
+      "title": "日本企業格付センター 2027年IT業界・就職偏差値ランキング",
+      "kind": "rank",
+      "evidence": "同一表で対象69、アクセンチュア(IT)67。選考期間は2026-09-01〜30。同センター独自の参考指標。"
+    }
+  ],
+  "group": "cloud",
+  "tier": "primary",
+  "entry_summary": "⚪ 東京個別経験者求人。Associateも経験要件あり",
+  "role_summary": "Services Delivery Technical Architect：顧客・SIerと設計・展開。",
+  "ranking_short": "C69／67（添付外・IT職比較）",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f280978188b230fac89d72f7a3",
+    "url": "https://app.notion.com/p/42a161f280978188b230fac89d72f7a3",
+    "title": "Snowflake合同会社｜データ・AI基盤",
+    "group": "cloud",
+    "tier": "primary",
+    "roles": [
+      {
+        "id": "42a161f28097819e8fdcee3a3b4f1ddf",
+        "url": "https://app.notion.com/p/42a161f28097819e8fdcee3a3b4f1ddf",
+        "title": "Technical Architect（Services Delivery）"
+      },
+      {
+        "id": "42a161f280978189bb77d009a9fd37e3",
+        "url": "https://app.notion.com/p/42a161f280978189bb77d009a9fd37e3",
+        "title": "AI Deployment Strategist（FDE）"
+      },
+      {
+        "id": "42a161f28097816ebdd6ce8acb5a9799",
+        "url": "https://app.notion.com/p/42a161f28097816ebdd6ce8acb5a9799",
+        "title": "Solutions Architect（Frontier Engineering）"
+      }
+    ]
+  }
+}

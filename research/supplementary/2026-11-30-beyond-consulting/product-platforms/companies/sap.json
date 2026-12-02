@@ -1,0 +1,140 @@
+{
+  "id": "sap",
+  "company": "SAPジャパン",
+  "category": "基幹業務・ERP",
+  "product": "SAP S/4HANA Cloud（SAP Cloud ERP）／SAP Business Data Cloud（BDC）／Joule",
+  "adoption": "SAP公式ファクトシート（2026年10月更新を含む）では世界最大企業100社のうち86社がSAP S/4HANA顧客。同じ100社のうちSAP全体の顧客は99社。S/4HANA指標をCloud契約・Joule稼働と同一視しない。財務、調達、サプライチェーンを横断する基幹ERP。",
+  "case": "パナソニックグループの国内製造部門はオンプレからSAP Cloud ERP Privateへ移行し2026年8月に稼働。キリンHDはS/4HANA Cloud Private Edition、Business AI、BDC、BTPとOpenText/Synitiの拡張を選定（2026年2月発表、選定段階）。アクセンチュアとのERP協業では業務改革、変更管理、運用設計を初期から扱う（日本、2026年4月）。",
+  "ai_fact": "CEO Christian Kleinは2026年5月SAP SapphireでAutonomous Enterpriseを提示。SAPは社内業務文脈にJouleを接続し、SAP BDCとAWS Athenaのゼロコピー、Google Cloud・Microsoftとのエージェント相互運用、Claudeなどを組み合わせる提携を発表。別途2025年Q4のクラウド受注の約3分の2にBusiness AIが含まれたとCEOが説明（本番稼働数ではない）。",
+  "ai_inference": "顧客の標準業務・権限・データモデルに深く接続しているため、ERP更新に合わせてAIを単独チャットから調達・会計など実際のプロセスへ組み込める。非SAPデータとの接続は設計機会にもなる。一方、SAP前提の製品選定、データ整備、地域・機能ごとの可用性とパートナー分担で本人の裁量は変わる。",
+  "role": "Consulting and Professional Servicesの東京SAP BDC Data Architect（450476）は、SAP BDCを軸に顧客のデータ近代化ロードマップ、旧システムからAI対応基盤への移行設計、SAP／非SAP双方の目標アーキテクチャを担う経験者向け職務例。旧求人の検索保存本文で確認、直開きは求人一覧へ転送。製品の技術設計から顧客変革へつながるが全案件の実装オーナーとは確認できない。STAR dCEMはクラウド移行・導入・運用の顧客支援、職務名を示す専門インターン枠。",
+  "recruitment": "28卒STAR Digital Customer Engagement Manager（職種明記、2028年3月／2027年8・9月卒業予定、国内勤務可等）が過去に公式掲載。ES期限2026-08-15、開始2026-10-01、通過者に2028年4月入社への選考機会。掲載日時2026-08-27と締切記載に逆転あり、現在URLは一覧へ転送。確認した回は期限経過。28新規受付およびAI/BDC専門直結は未確認。2027年3月入社Academyは別。",
+  "fit": "IT◎：顧客の基幹業務、データ、移行を軸にした変革。AI○〜◎：SAP／非SAPをつなぐ顧客データ設計やJouleの業務化。職種がSolution Advisory・dCEM・デリバリーのどれかで、実行への直接関与が異なる。",
+  "ranking": "本人の添付 SAP67 ≥ AC BC/DC65。Corp 69 ≥ Accenture（IT）67。TはSAP61 < AC65。資料差あり。",
+  "rank_status": "pass",
+  "roles": [
+    {
+      "title": "SAP BDC Data Architect",
+      "scope": "顧客のデータ戦略・近代化、SAP／非SAP目標設計。経験者到達像、旧求人は現在転送。",
+      "link": "https://jobs.sap.com/job/Tokyo-SAP-BDC-Data-Architect-Toky-100-0004/1407387733/"
+    },
+    {
+      "title": "STAR Digital Customer Engagement Manager",
+      "scope": "クラウド移行に伴走する職種別長期インターン。28入社選考への接点、当該応募期限済。",
+      "link": "https://jobs.sap.com/job/Tokyo-SAP-Student-Training-and-Rotation-%28STAR%29-Program-Digital-Customer-Engagement-Manager%282028Grads%29-Toky-100-0004/1430643433/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.sap.com/about/company/corporate-factsheet.html",
+      "title": "SAP公式ファクトシート",
+      "kind": "product",
+      "evidence": "世界最大100企業中86社がS/4HANA顧客。Cloud ERP・BTP・BDC・Transformation Managementの製品区分。"
+    },
+    {
+      "url": "https://news.sap.com/sea/2026/10/sap-showcases-q3-customers-as-organizations-across-asia-pacific-embrace-the-autonomous-enterprise/",
+      "title": "SAP Q3 APJ顧客事例",
+      "kind": "case",
+      "evidence": "Panasonic国内製造部門は2026年8月Cloud ERP Privateに移行し本稼働。",
+      "date": "2026-10"
+    },
+    {
+      "url": "https://news.sap.com/sea/2026/02/sap-asia-pacific-announces-new-business-ai-and-cloud-customers-in-q4/",
+      "title": "SAP APJ Business AI・クラウド採用",
+      "kind": "case",
+      "evidence": "キリンHD選定、パートナー拡張まで明記。",
+      "date": "2026-02"
+    },
+    {
+      "url": "https://news.sap.com/japan/2026/04/0424_accenture-sap-japan-erp-transformation/",
+      "title": "SAPジャパン・アクセンチュア共同発表",
+      "kind": "partner",
+      "evidence": "国内ERP変革プログラム。業務改革、変更管理、運用設計。",
+      "date": "2026-04-24"
+    },
+    {
+      "url": "https://news.sap.com/2026/05/sap-sapphire-keynote-business-ai-platform-power-autonomous-enterprise/",
+      "title": "SAP Sapphire CEO基調講演",
+      "kind": "strategy",
+      "evidence": "Christian Kleinによる業務AIのビジョン。経営方針。",
+      "date": "2026-05-13"
+    },
+    {
+      "url": "https://news.sap.com/2026/05/sap-sapphire-sap-unveils-autonomous-enterprise/",
+      "title": "SAP Autonomous Enterprise発表",
+      "kind": "product",
+      "evidence": "AWS Athena／Google Cloud／Microsoft／Anthropicとの共同発表。",
+      "date": "2026-05"
+    },
+    {
+      "url": "https://news.sap.com/2026/01/sap-announces-q4-and-fy-2025-results/",
+      "title": "SAP FY2025 決算発表",
+      "kind": "strategy",
+      "evidence": "CEOがQ4受注の約3分の2にBusiness AIを含むと発表。",
+      "date": "2026-01-29"
+    },
+    {
+      "url": "https://jobs.sap.com/job/Tokyo-SAP-BDC-Data-Architect-Toky-100-0004/1407387733/",
+      "title": "SAP BDC Data Architect 東京",
+      "kind": "role",
+      "evidence": "公式検索保存本文（2026-09-18掲載）。現在求人一覧へ転送。非SAP統合・目標構造。",
+      "date": "2026-09-18"
+    },
+    {
+      "url": "https://jobs.sap.com/job/Tokyo-SAP-Student-Training-and-Rotation-%28STAR%29-Program-Digital-Customer-Engagement-Manager%282028Grads%29-Toky-100-0004/1430643433/",
+      "title": "SAP STAR dCEM 2028Grads",
+      "kind": "recruitment",
+      "evidence": "公式検索保存本文で期限・専用職種確認。現在一覧転送。"
+    },
+    {
+      "url": "https://jobs.sap.com/en/jobs/?location=Tokyo",
+      "title": "SAP Careers 東京の検索",
+      "kind": "recruitment",
+      "evidence": "現行求人入口。"
+    },
+    {
+      "url": "https://corp-ratings.com/it%E6%A5%AD%E7%95%8C%E5%B0%B1%E8%81%B7%E5%81%8F%E5%B7%AE%E5%80%A4%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0/",
+      "title": "就職偏差値.com 2027年 IT業界比較",
+      "kind": "ranking",
+      "evidence": "SAP日本69／アクセンチュア（IT）67。同一表で上下を比較。選考期間2026-09-01〜30。一般・BC/DCを同じ数字としない。"
+    },
+    {
+      "url": "https://techstudywork.jp/ranking",
+      "title": "TechStudyWork 全511社総合表",
+      "kind": "ranking",
+      "evidence": "SAPジャパン61／アクセンチュア65。編集部の目安で統計的偏差値ではない。"
+    },
+    {
+      "url": "https://jobs.sap.com/job/Tokyo-All-programs-Academy-for-Customer-Success-JAPAN-%28Hybrid%29-Toky-100-0004/1426534433/",
+      "title": "SAP Academy for Customer Success 東京 458863（2027年3月入社）",
+      "kind": "recruitment",
+      "evidence": "公式検索保存本文。2027年3月開始、2〜3年の職務経験がある若手向け。28卒の入口とはしない。",
+      "date": "2026-09-12"
+    }
+  ],
+  "group": "apps",
+  "tier": "primary",
+  "entry_summary": "🟡 28卒STAR過去回は期限経過。新規受付未確認",
+  "role_summary": "BDC Data Architect／STAR dCEM：データ設計・移行・導入の役割。",
+  "ranking_short": "添付67／65、C69／67、T61／65（資料差）",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f28097815eabf3e8e924b21816",
+    "url": "https://app.notion.com/p/42a161f28097815eabf3e8e924b21816",
+    "title": "SAPジャパン｜基幹業務・ERP",
+    "group": "apps",
+    "tier": "primary",
+    "roles": [
+      {
+        "id": "42a161f280978166bbf9e188662f7acb",
+        "url": "https://app.notion.com/p/42a161f280978166bbf9e188662f7acb",
+        "title": "SAP BDC Data Architect"
+      },
+      {
+        "id": "42a161f2809781ff9f70fc148d790866",
+        "url": "https://app.notion.com/p/42a161f2809781ff9f70fc148d790866",
+        "title": "STAR Digital Customer Engagement Manager"
+      }
+    ]
+  }
+}

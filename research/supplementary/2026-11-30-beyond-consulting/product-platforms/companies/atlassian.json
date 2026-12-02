@@ -1,0 +1,53 @@
+{
+  "id": "atlassian",
+  "company": "アトラシアン",
+  "category": "業務協働・ITSM",
+  "product": "Jira／Confluence／Jira Service Management／Rovo",
+  "adoption": "FY27 Q1株主書簡は35万超の全顧客、Fortune 500の85%を公表。Jira単体の件数ではない。",
+  "case": "Atlassian公式Partner Directoryで日立ソリューションズにJira関連の日本導入・ITSM活動と事例名。実装担当は外部パートナーであり本体の日本社員に移さない。",
+  "ai_fact": "Rovoの検索・チャット・エージェント機能はJira、Confluence等のCloudプランに組み込み。FY27 Q1株主書簡で人とエージェントの協働が月1,000万回超と公表。",
+  "ai_inference": "開発タスクとナレッジに近いためAIをチームの日常処理・検索に入れやすい。国内で自社が構想から実装まで担う証拠は不足。",
+  "role": "日本での代理店/ソリューションパートナーによる導入の証拠を確認。自社日本の直接実装職の根拠が不足。",
+  "recruitment": "当該国内28職種・受付・締切とも未確認。",
+  "fit": "IT/AI○候補（開発・ITサービスの業務変革）。本体の職務・難易度とも確認不足で保留。",
+  "ranking": "添付に掲載を確認できず。Corpの2027 IT版およびT総合の探索で同一表における企業該当値を確認できず。条件未確認。",
+  "rank_status": "hold",
+  "sources": [
+    {
+      "url": "https://www.atlassian.com/blog/announcements/shareholder-letter-q1fy27",
+      "title": "Atlassian FY27 Q1株主書簡",
+      "kind": "strategy",
+      "evidence": "世界35万顧客・Fortune 500の85%、人とエージェント月の協働件数。",
+      "date": "2026-11"
+    },
+    {
+      "url": "https://www.atlassian.com/ja/licensing/rovo",
+      "title": "Rovo公式プラン案内",
+      "kind": "product",
+      "evidence": "Jira・Confluence等へのAI内蔵。"
+    },
+    {
+      "url": "https://partnerdirectory.atlassian.com/partner/hitachi-solutions-ltd",
+      "title": "Partner Directory 日立ソリューションズ",
+      "kind": "case",
+      "evidence": "日本での外部パートナーの導入支援。"
+    }
+  ],
+  "tier": "screen",
+  "ranking_short": "添付に掲載を確認できず。Corpの2027 IT版およびT総合の探索で同一表における企業該当値を確認できず。条件未確認。",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f28097816caa3ed36c883b9edc",
+    "url": "https://app.notion.com/p/42a161f28097816caa3ed36c883b9edc",
+    "title": "アトラシアン｜業務協働・ITSM",
+    "group": "screen",
+    "tier": "screen",
+    "roles": [
+      {
+        "id": "42a161f28097819e86a2d86be9097125",
+        "url": "https://app.notion.com/p/42a161f28097819e86a2d86be9097125",
+        "title": "顧客導入支援（調査メモ）"
+      }
+    ]
+  }
+}

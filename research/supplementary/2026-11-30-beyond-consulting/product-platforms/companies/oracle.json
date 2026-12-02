@@ -1,0 +1,148 @@
+{
+  "id": "oracle",
+  "company": "日本オラクル",
+  "category": "データ基盤・クラウド・ERP",
+  "product": "Oracle AI Database（Autonomous／Exadata）／OCI／Fusion Cloud Applications／NetSuite",
+  "adoption": "Oracle公式会社概要では顧客・開発者コミュニティ登録500万人、97か国に独立した469ユーザーコミュニティ。OCI／Databaseの契約企業数ではない。日本法人2026年5月期決算はDatabaseが高可用性・性能を要する業務で広く採用と説明。Oracle自社資料のNetSuite顧客44,000社超は製品別（200超の国・地域、資料日不詳）。",
+  "case": "NTTドコモビジネスが12系統・約400台に接続する数十TBの基盤をOCI上のAutonomous AI Databaseへ移行・本番と公式発表（2026-09-30）。DBライセンス関連コスト43%減というケース値。これはDB移行であり、生成AI利用実績とはしない。2026年2月Oracle Database@AWSを東京で供用、OCI上のDBをAWSサービスと接続できる。",
+  "ai_fact": "日本法人2026年5月期決算はOracle AI Database／OCIを基盤に、Fusion・NetSuite・業界アプリにAIを統合する方針。Oracle AI FactoryはAIユースケースと導入を専門家が個別支援。Oracle Consultingは成熟度評価・ロードマップから既存ソリューション接続、独自AI構築を掲げる。",
+  "ai_inference": "業務DBを持つ顧客の既存データ・権限・可用性を活かし、移行とAI本番化を接続する機会がある。マルチクラウドは既存顧客のAWS等を残しやすい一方、Oracle DB・OCI・Fusionという中核を前提とする自社製品制約は残る。",
+  "role": "Cloud・Technology Consultingはクラウド移行、設計、AI/ML実装を支援。ERP Cloud導入の職務説明は実装アプローチの提案と導入リードを明記。Oracle社内コンサルと外部デリバリーパートナーは別ルート。国内新卒でDatabase設計／移行に入った過去の社員事例あり。",
+  "recruitment": "日本向け学生・新卒ページにITコンサルタントの職種説明。日本法人のガバナンス報告も新卒の継続採用に言及。2028卒のコンサルまたはAI Factory/OCI専門直結の具体的公開求人、応募資格・締切・現行受付を確認できず。新卒一般紹介と個別募集の区分は未確定。",
+  "fit": "IT◎（データ移行・ERPの直実装）。AI◎候補（成熟度評価からオラクル製品への組み込み）。部署によって提案、実装、運用、製品技術サポートは別で、案件実装の自社担当を個別に見る。",
+  "ranking": "添付日本Oracle65 = AC BC/DC65。Corp日本オラクル69 ≥ Accenture（IT）67。T61 < AC65。資料差あり。",
+  "rank_status": "pass",
+  "roles": [
+    {
+      "title": "クラウド・テクノロジーコンサルティング／Oracle Consulting",
+      "scope": "OCI/AI/DBの移行と実装、AIロードマップ。サービスレベルと配属は区別。",
+      "link": "https://www.oracle.com/jp/consulting/technology/"
+    },
+    {
+      "title": "ERP Cloud導入リード（コンサルタント職務）",
+      "scope": "業務アプリ実装案の提示、導入主導。特定の28応募口未確認。",
+      "link": "https://www.oracle.com/jp/careers/opportunities/consulting/"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.oracle.com/corporate/",
+      "title": "Oracle公式会社概要",
+      "kind": "product",
+      "evidence": "登録顧客・開発者コミュニティ等。"
+    },
+    {
+      "url": "https://go.oracle.com/LP%3D96550",
+      "title": "Oracle公式製品コーポレート資料",
+      "kind": "product",
+      "evidence": "NetSuite 44,000超顧客、200超の国・地域。資料日不詳。"
+    },
+    {
+      "url": "https://www.oracle.com/jp/a/ocom/docs/jp-investor-relations/fy26q4-tanshin-jp.pdf",
+      "title": "日本オラクル2026年5月期決算短信",
+      "kind": "strategy",
+      "evidence": "統合AI戦略、ミッションクリティカルなDB利用・国内企業への支援。",
+      "date": "2026-06"
+    },
+    {
+      "url": "https://www.oracle.com/jp/news/announcement/ntt-docomo-business-migrates-critical-database-platform-to-oracle-autonomous-ai-database-2026-09-30/",
+      "title": "NTTドコモビジネスのDatabase本稼働",
+      "kind": "case",
+      "evidence": "12システム・約400台、コスト43%削減。",
+      "date": "2026-09-30"
+    },
+    {
+      "url": "https://www.oracle.com/jp/news/announcement/oracle-database-at-aws-available-japan-2026-02-05/",
+      "title": "Oracle Database@AWS東京提供開始",
+      "kind": "product",
+      "evidence": "AWS内のOCI上にDBを置く連携。",
+      "date": "2026-02-05"
+    },
+    {
+      "url": "https://www.oracle.com/jp/consulting/artificial-intelligence/",
+      "title": "Oracle Consulting AIサービス",
+      "kind": "role",
+      "evidence": "AI成熟度・ロードマップ・既存システム統合・独自構築。"
+    },
+    {
+      "url": "https://www.oracle.com/jp/customer-success/ai-factory/",
+      "title": "Oracle AI Factory",
+      "kind": "role",
+      "evidence": "ユースケース・構築導入の個別技術支援。"
+    },
+    {
+      "url": "https://www.oracle.com/jp/customer-success/implement/",
+      "title": "Oracle実装サービス",
+      "kind": "partner",
+      "evidence": "Oracle Consultingと外部パートナーの二つの経路。"
+    },
+    {
+      "url": "https://www.oracle.com/jp/consulting/technology/",
+      "title": "Oracle Cloud Infrastructureコンサルティング",
+      "kind": "role",
+      "evidence": "OCI/AI・MLの準備・実装。"
+    },
+    {
+      "url": "https://www.oracle.com/jp/careers/opportunities/consulting/",
+      "title": "日本オラクルのコンサルタント職",
+      "kind": "role",
+      "evidence": "ERP Cloudの導入リード等。"
+    },
+    {
+      "url": "https://www.oracle.com/jp/technical-resources/articles/database/big3.html",
+      "title": "日本オラクル技術部門のコンサルタント寄稿",
+      "kind": "role",
+      "evidence": "国内新卒からOracle DB設計・移行に携わった過去例。"
+    },
+    {
+      "url": "https://www.oracle.com/jp/careers/students-grads/",
+      "title": "日本オラクル学生・新卒公式",
+      "kind": "recruitment",
+      "evidence": "学生向けITコンサルタントキャリア紹介。"
+    },
+    {
+      "url": "https://www.oracle.com/jp/a/ocom/docs/corporategovernance-20250912-eng.pdf",
+      "title": "日本オラクル ガバナンス報告",
+      "kind": "recruitment",
+      "evidence": "日本法人として新卒採用を継続。個別2028年度条件なし。",
+      "date": "2025-09-12"
+    },
+    {
+      "url": "https://corp-ratings.com/it%E6%A5%AD%E7%95%8C%E5%B0%B1%E8%81%B7%E5%81%8F%E5%B7%AE%E5%80%A4%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0/",
+      "title": "就職偏差値.com 2027年 IT業界比較",
+      "kind": "ranking",
+      "evidence": "日本オラクル69／アクセンチュア（IT）67。同一表で上下を比較。選考期間2026-09-01〜30。一般・BC/DCを同じ数字としない。"
+    },
+    {
+      "url": "https://techstudywork.jp/ranking",
+      "title": "TechStudyWork 全511社総合表",
+      "kind": "ranking",
+      "evidence": "日本オラクル61／アクセンチュア65。編集部の目安で統計的偏差値ではない。"
+    }
+  ],
+  "group": "apps",
+  "tier": "primary",
+  "entry_summary": "🟡 国内新卒職種紹介あり。28卒専門受付未確認",
+  "role_summary": "Oracle Consulting：ERP導入リード、OCI移行・AI構築。",
+  "ranking_short": "添付65／65、C69／67、T61／65（資料差）",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f280978163bc6af9500c9e729b",
+    "url": "https://app.notion.com/p/42a161f280978163bc6af9500c9e729b",
+    "title": "日本オラクル｜データ基盤・クラウド・ERP",
+    "group": "apps",
+    "tier": "primary",
+    "roles": [
+      {
+        "id": "42a161f280978133b331c7d28d264fd4",
+        "url": "https://app.notion.com/p/42a161f280978133b331c7d28d264fd4",
+        "title": "クラウド・テクノロジーコンサルティング／Oracle Consulting"
+      },
+      {
+        "id": "42a161f2809781bfbdafd50dfdf58850",
+        "url": "https://app.notion.com/p/42a161f2809781bfbdafd50dfdf58850",
+        "title": "ERP Cloud導入リード（コンサルタント職務）"
+      }
+    ]
+  }
+}

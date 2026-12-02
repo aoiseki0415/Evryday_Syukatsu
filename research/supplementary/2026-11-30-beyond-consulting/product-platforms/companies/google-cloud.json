@@ -1,0 +1,126 @@
+{
+  "id": "google-cloud",
+  "company": "Google（Google Cloud 日本）",
+  "category": "クラウド・AI基盤",
+  "product": "Google Cloud／BigQuery／Gemini Enterprise・Gemini Enterprise Agent Platform",
+  "adoption": "2026 Q3決算説明でGoogle Cloud CEO Thomas Kurianが、Fortune 100の約90%がGemini Enterpriseを利用と説明。AIサービス全体の知識労働向け販売席数は1億超。調査分母はFortune 100、後者は個別製品の席数ではない。",
+  "case": "KDDIの消費者向けRAGアプリBuffmeeを2026年9月に公開。KDDI iret、Google Cloud Consulting、Googleの専門AI技術者が共同でAgent Development KitとBigQueryの本番ログ分析、評価自動化、初回トークン応答を改善。KDDI／パートナーの開発とGoogle側の技術支援が共同。",
+  "ai_fact": "Cloud Next 2026で、Gemini・TPU・データ基盤と企業制御を接続、Google CloudのFDEを複数社のコンサルパートナーと協働させる方針を公表。決算説明はBigQuery・Cloud Storageで40超のレガシーシステムを統合したDeutsche Telekomも紹介。",
+  "ai_inference": "分析基盤に既存データを集約し、モデル、評価、アプリの実運用まで同じ環境で検討できる。FDEは実装接点が特に濃いがパートナーや顧客との責任境界があり、日本新卒ルートとは分ける。",
+  "role": "Google Cloud Forward Deployed Engineer／Cloud Consulting Technical Account Manager／AI Customer Engineer。",
+  "fit": "AI：FDEのRAG／外部ツール統合・本番組み込みは高適合の到達先。CEはデモ・技術GTM寄り。IT：TAMは導入プログラムや障害対処・関係者調整寄りで自ら構築の範囲は限定。",
+  "recruitment": "日本Cloud FDE求人の公式検索本文は東京・Python/ML5年等。TAM東京 Early表記にも顧客向け導入・変革2年。いずれも28卒未経験入口の根拠にならず、国内28卒Cloud専門の受付・締切を確認できず。FDE直ページが検索一覧に変わる場合は求人検索本文の時点付き証拠。",
+  "ranking": "添付Google73 ≥ Accentureビジネス／デジタル65。C: Google70 ≥ Accenture IT67。T: Google Japan72 ≥ Accenture65は前回確認。対象Cloud職の難易度ではない。",
+  "rank_status": "pass",
+  "roles": [
+    {
+      "name": "Forward Deployed Engineer, Generative AI",
+      "track": "AI",
+      "scope": "東京向け公式求人検索本文に顧客AIの構築、RAG／外部ツール連携のスケール／本番、製品へフィードバック。",
+      "entry": "経験者要件5年、28新卒入口未確認"
+    },
+    {
+      "name": "AI Customer Engineer, AI Platform",
+      "track": "AI",
+      "scope": "技術障壁解消、デモ、技術GTMを担うプリセールス色。",
+      "entry": "経験者求人、28新卒入口未確認"
+    },
+    {
+      "name": "Technical Account Manager, Google Cloud Consulting",
+      "track": "IT",
+      "scope": "企業顧客のクラウド採用と技術導入プログラム。支援・調整を含み、設計やコードの直接担当は別。",
+      "entry": "東京Earlyでも最低2年、28新卒入口未確認"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/",
+      "title": "Alphabet 2026 Q3決算説明、Google Cloud CEO",
+      "kind": "adoption_executive",
+      "evidence": "Fortune 100の約90%がGemini Enterprise利用。Cloudの既存系統合事例、企業AI客・席数の母集団。",
+      "checked": "2026-12-02",
+      "date": "2026 Q3"
+    },
+    {
+      "url": "https://cloud.google.com/blog/topics/customers/how-kddi-optimized-rag-performance-with-agent-development-kit",
+      "title": "KDDI Buffmee RAG評価・最適化",
+      "kind": "case",
+      "evidence": "日本の消費者向けサービスの公開まで、KDDI iret・Google Cloud Consulting・技術者の共同。",
+      "checked": "2026-12-02",
+      "date": "2026-09-09"
+    },
+    {
+      "url": "https://cloud.google.com/blog/topics/google-cloud-next/welcome-to-google-cloud-next26",
+      "title": "Cloud Next 2026 / Thomas Kurian",
+      "kind": "executive",
+      "evidence": "Gemini／データ／TPUの展望、Google FDEと提携コンサルの協働方針。",
+      "checked": "2026-12-02",
+      "date": "2026-04-22"
+    },
+    {
+      "url": "https://www.google.com/about/careers/applications/jobs/results/116466339920388806-forward-deployed-engineer-generative-ai-google-cloud-japanese-english",
+      "title": "Google 東京 FDE（求人116466339920388806）",
+      "kind": "role_search_only",
+      "evidence": "求人検索本文に日本語・英語、東京、Python・ML経験5年、本番化。直接本文維持未確認。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://www.google.com/about/careers/applications/jobs/results/135837305460925126-ai-customer-engineer-ai-platform-google-cloud-japanese",
+      "title": "Google東京 AI Customer Engineer",
+      "kind": "role_search_only",
+      "evidence": "技術GTM、顧客の技術障壁除去、デモ、製品チーム連携。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://www.google.com/about/careers/applications/jobs/results?jlo=ja-JP",
+      "title": "Google日本語求人検索",
+      "kind": "recruitment",
+      "evidence": "日本向け職種を検索。28卒Cloud専門応募の受付・締切を確認できず。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://corp-ratings.com/it%E6%A5%AD%E7%95%8C%E5%B0%B1%E8%81%B7%E5%81%8F%E5%B7%AE%E5%80%A4%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0/",
+      "title": "Corp Ratings 2027 IT業界ランキング",
+      "kind": "rank_secondary",
+      "evidence": "Google70、同じ表のアクセンチュア（ITコンサル）67との比較。編集上の目安。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://www.google.com/about/careers/applications/jobs/results/95983013820539590-technical-account-manager-google-cloud-consulting-english-japanese",
+      "title": "Google東京 Technical Account Manager, Google Cloud Consulting",
+      "kind": "role",
+      "evidence": "東京 Early 表示でも顧客対応・技術導入または変革2年、クラウド構築／支援／移行、日本語・英語。",
+      "checked": "2026-12-02"
+    }
+  ],
+  "group": "cloud",
+  "tier": "primary",
+  "entry_summary": "⚪ 東京経験者。28卒Cloud専門枠未確認",
+  "role_summary": "Cloud Consulting／FDE：顧客の設計・実装・本番化を支援。",
+  "ranking_short": "添付73／65、T72／65、C70／67",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f2809781738de7dbfc67103754",
+    "url": "https://app.notion.com/p/42a161f2809781738de7dbfc67103754",
+    "title": "Google（Google Cloud 日本）｜クラウド・AI基盤",
+    "group": "cloud",
+    "tier": "primary",
+    "roles": [
+      {
+        "id": "42a161f2809781a0a1a9cced0d6313cc",
+        "url": "https://app.notion.com/p/42a161f2809781a0a1a9cced0d6313cc",
+        "title": "Forward Deployed Engineer, Generative AI"
+      },
+      {
+        "id": "42a161f280978180a8f8c18a3aed3343",
+        "url": "https://app.notion.com/p/42a161f280978180a8f8c18a3aed3343",
+        "title": "AI Customer Engineer, AI Platform"
+      },
+      {
+        "id": "42a161f28097816699f3e8c9816ce551",
+        "url": "https://app.notion.com/p/42a161f28097816699f3e8c9816ce551",
+        "title": "Technical Account Manager, Google Cloud Consulting"
+      }
+    ]
+  }
+}

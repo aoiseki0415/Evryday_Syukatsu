@@ -1,0 +1,103 @@
+{
+  "id": "zscaler",
+  "company": "ゼットスケーラー",
+  "category": "クラウド・ゼロトラスト",
+  "product": "Zscaler Zero Trust Exchange（ZIA／ZPA）・Security for AI",
+  "adoption": "2026年7月末時点の全社世界顧客約11,000、Forbes Global 2000の40%超。",
+  "case": "リコーはグローバル45,000人向けの環境をゼロトラストへ移行し運用コスト半減と公表。NTTドコモビジネスはグループで54,000人規模に拡張可能な環境。",
+  "ai_fact": "Security for AIはAI利用の可視化、アクセス制御、データ保護等。CEOのダボス対談はAI時代の企業セキュリティを扱う。Project AI-GuardianではGSIによる実装との組合せを発表。",
+  "ai_inference": "AI導入でアクセス管理・ガードレールの価値が出る。AI自体を業務に実装して変革を進める志向には間接的であり、IT刷新の比較を主とする。",
+  "role": "Professional Services Consultantが要件整理、アーキテクチャ、展開計画、契約範囲でテナント実装・移管。顧客・SIerが作業を分担する。世界共通サービス資料と日本の納入事例はあるが、東京の現行同名職を確認できず。",
+  "fit": "IT基盤セキュリティの技術変革に適合。AI導入本体への本人の実行関与は未確認。国内実務と新卒入口の根拠が弱い。",
+  "recruitment": "日本の公式募集入口あり。28卒資格、受付、締切、Professional Servicesへの採用接続はいずれも未確認。",
+  "ranking": "添付表に明示なし。日本企業格付センター2027年IT業界表で67 ＝ アクセンチュア(IT)67。IT職相当の比較で、戦略やビジネスコンサル職基準は未照合。個別職種の難易度を示さない。",
+  "rank_status": "pass",
+  "access_tier": "国内同名職・28卒経路を要確認",
+  "roles": [
+    {
+      "name": "Professional Services Consultant",
+      "track": "IT",
+      "scope": "ゼロトラストの設計・テナント設定・移管。AIは安全性の接続",
+      "evidence_url": "https://www.zscaler.com/resources/data-sheets/zscaler-professional-services-credit-offerings-catalog.pdf",
+      "entry": "日本の現行専用枠未確認"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://ir.zscaler.com/static-files/9c6b5564-b169-4f39-bff3-6281212488fe#page=68",
+      "title": "Zscaler FY2026 Form 10-K｜世界の採用規模",
+      "kind": "adoption",
+      "evidence": "2026-07-31時点の顧客約11,000、Forbes Global 2000の40%超。会社顧客数で個別製品導入件数ではない。",
+      "date": "2026-09-03"
+    },
+    {
+      "url": "https://www.zscaler.com/jp/customers/ricoh",
+      "title": "リコーのゼロトラスト移行",
+      "kind": "case",
+      "evidence": "グローバル45,000人のセキュリティ強化。既存VPN運用の負荷が高かった環境を全体で統一し、事例上は運用コスト半減。現地の実装担当の分担比率は不明。"
+    },
+    {
+      "url": "https://www.zscaler.com/jp/customers/nttdocomobusiness",
+      "title": "NTTドコモビジネスの社内・グループ導入",
+      "kind": "case",
+      "evidence": "ZIAとZPAによる54,000人規模の拡張可能な環境。顧客は再販パートナーでもある。"
+    },
+    {
+      "url": "https://www.zscaler.com/resources/data-sheets/zscaler-professional-services-credit-offerings-catalog.pdf",
+      "title": "Zscaler Professional Services・導入範囲",
+      "kind": "role",
+      "evidence": "社内の担当コンサルタントが関係者へのヒアリング、アーキテクチャ／展開計画、テナント実装、知識移管を実施。サービスによって範囲限定。"
+    },
+    {
+      "url": "https://ir.zscaler.com/static-files/955e533b-f05c-447e-b2aa-a2f447726159#page=36",
+      "title": "Zscaler Investor Day｜Security for AI",
+      "kind": "product",
+      "evidence": "AI Protectからの名称更新、AI資産管理・保護制御・AIアプリの安全性を支援。生成AI業務アプリ自体を構築する機能とは区別。"
+    },
+    {
+      "url": "https://www.zscaler.com/security-wsj",
+      "title": "Jay Chaudhry CEOのAI時代のセキュリティに関する対談",
+      "kind": "executive",
+      "evidence": "世界経済フォーラム2026でAI活用拡大とセキュリティ課題について議論。"
+    },
+    {
+      "url": "https://ir.zscaler.com/news-releases/news-release-details/zscaler-partners-global-system-integrators-launch-project-ai",
+      "title": "Project AI-Guardianの発表",
+      "kind": "product",
+      "evidence": "製品とGSIのコンサル・実装力を組み合わせ、AI利用把握・リスク評価・ガードレールの導入を支援する構想。",
+      "date": "2026-05-19"
+    },
+    {
+      "url": "https://www.zscaler.com/jp/careers",
+      "title": "Zscaler日本採用ページ",
+      "kind": "recruit",
+      "evidence": "日本拠点の募集情報導線を確認。日本の28卒およびProfessional Servicesへの現行新卒入口、資格・締切は確認できず。"
+    },
+    {
+      "url": "https://corp-ratings.com/it%E6%A5%AD%E7%95%8C%E5%B0%B1%E8%81%B7%E5%81%8F%E5%B7%AE%E5%80%A4%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0/",
+      "title": "日本企業格付センター 2027年IT業界・就職偏差値ランキング",
+      "kind": "rank",
+      "evidence": "同一表で対象67、アクセンチュア(IT)67。選考期間は2026-09-01〜30。同センター独自の参考指標。"
+    }
+  ],
+  "group": "infra",
+  "tier": "adjacent",
+  "entry_summary": "🟠 28卒・国内同名デリバリー職の現行枠未確認",
+  "role_summary": "Professional Services：日本の職種は未確認、世界職務に設計・展開。",
+  "ranking_short": "C67／67（添付外・IT職比較）",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f2809781adad18ce74f51fcad6",
+    "url": "https://app.notion.com/p/42a161f2809781adad18ce74f51fcad6",
+    "title": "ゼットスケーラー｜クラウド・ゼロトラスト",
+    "group": "infra",
+    "tier": "adjacent",
+    "roles": [
+      {
+        "id": "42a161f2809781b089e7ceeef8738154",
+        "url": "https://app.notion.com/p/42a161f2809781b089e7ceeef8738154",
+        "title": "Professional Services Consultant"
+      }
+    ]
+  }
+}

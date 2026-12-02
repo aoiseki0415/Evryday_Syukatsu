@@ -1,0 +1,67 @@
+{
+  "id": "palantir",
+  "company": "Palantir Technologies Japan",
+  "category": "データ・AI基盤",
+  "product": "Foundry／Ontology／AIP",
+  "adoption": "2026年9月末までの12カ月で世界顧客1,090（商用904、全社製品合計）。",
+  "case": "富士通が日本の製造業にFoundry等を組み込み、3,000超調達先、18工場および既存システムのデータを統合。初年度1,000万米ドル超節約と共同発表。",
+  "ai_fact": "権限付き企業データと業務オントロジーをAIに接続。富士通とグローバルFDEパートナー契約。",
+  "ai_inference": "顧客業務と企業データにAIを組み、FDEの担当で現場に行き実装を調整する働き方があり得る。日本事例を直接雇用の担当に読み替えず、富士通と分業を明示。",
+  "role": "東京Deployment Strategist Japan Commercial/Government、FDSE Japan Governmentの掲載を公式一覧の掲載本文で確認。Japan Forward Deployedとしていてもワシントン勤務の別求人がある。国・職種の条件は別。",
+  "fit": "内容は高い可能性。偏差値条件を確認できないため保留。",
+  "recruitment": "日本28卒ルート・資格・締切未確認。グローバル学生枠と、東京の通常求人は別。公式ページの取得不安定で個別求人の応募有効性は未確認。",
+  "ranking": "添付表・今回の日本企業格付センター2027年IT業界表・T全体表で同一比較根拠未確認。転職偏差値の比較は新卒条件の代替にしない。",
+  "rank_status": "hold",
+  "access_tier": "偏差値根拠未確認・職務参考",
+  "sources": [
+    {
+      "url": "https://investors.palantir.com/files/Palantir%20-%20Q3%202026%20Business%20Update.pdf#page=22",
+      "title": "Palantir 2026 Q3決算資料",
+      "kind": "adoption",
+      "evidence": "2026年9月末までの直近12カ月顧客1,090（うち商用904）。製品別・日本の内訳ではない。"
+    },
+    {
+      "url": "https://investors.palantir.com/news-details/2026/Palantir-and-Fujitsu-Deepen-Partnership-to-Advance-Enterprise-AI-Transformation-with-Fujitsu-Strengthening-as-a-Global-FDE-Partner",
+      "title": "Palantir・富士通のFDE協業と日本製造事例",
+      "kind": "case",
+      "evidence": "富士通が導入主体。国内製造業の3,000超調達先・18工場・既存システムを統合し、初年度1,000万米ドル超の節約と発表。Kevin Kawasakiが、日本顧客データ・業務フローに即した統制基盤を説明。",
+      "date": "2026-09-10"
+    },
+    {
+      "url": "https://investors.palantir.com/news-details/2026/Palantir-Accelerates-Delivery-of-Sovereign-AI-to-New-Wave-of-Customers/",
+      "title": "Palantir Sovereign AIの展開",
+      "kind": "product",
+      "evidence": "Foundry・Ontology・AIPが企業データ、権限、業務フローとAIモデルを統合。Tampa Generalなどの活用を説明。",
+      "date": "2026-10-21"
+    },
+    {
+      "url": "https://www.palantir.com/careers/open-positions/",
+      "title": "Palantir公式求人一覧",
+      "kind": "role",
+      "evidence": "東京Deployment Strategist Japan Commercial/Government、FDSE Japan Governmentを公式求人見出しで確認。公開ページの取得状況に揺らぎあり、申込有効性は未確認。"
+    },
+    {
+      "url": "https://www.palantir.com/careers/students-and-early-talent/",
+      "title": "Palantir Students & Early Talent",
+      "kind": "recruit",
+      "evidence": "グローバル枠の説明と卒業時期Fall 2026/Spring 2027。国内28卒の職種別入口・締切は確認できず。"
+    }
+  ],
+  "tier": "screen",
+  "ranking_short": "添付表・今回の日本企業格付センター2027年IT業界表・T全体表で同一比較根拠未確認。転職偏差値の比較は新卒条件の代替にしない。",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f280978113a1cefaff8f795619",
+    "url": "https://app.notion.com/p/42a161f280978113a1cefaff8f795619",
+    "title": "Palantir Technologies Japan｜データ・AI基盤",
+    "group": "screen",
+    "tier": "screen",
+    "roles": [
+      {
+        "id": "42a161f2809781acb355ece43c1e3eec",
+        "url": "https://app.notion.com/p/42a161f2809781acb355ece43c1e3eec",
+        "title": "Deployment Strategist／Forward Deployed Software Engineer（東京）"
+      }
+    ]
+  }
+}

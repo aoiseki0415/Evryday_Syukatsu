@@ -1,0 +1,79 @@
+{
+  "id": "openai",
+  "company": "OpenAI（日本）",
+  "category": "基盤モデル・エージェント",
+  "product": "ChatGPT Enterprise・OpenAI API・Codex",
+  "adoption": "2025-11に世界100万超の有償法人顧客（ChatGPTの法人利用と直接のAPI利用を含む）。公式企業ページは200万超を表示（集計日未表示）。Codexは2026-04に週間400万超の開発者。",
+  "case": "楽天はCodexを障害対応・仕様から実装への作業に組み込んだ。同社事例で平均復旧時間50％減と報告。単一事例で他社や個人の成果への外挿は不可。",
+  "ai_fact": "2026-04にCodex LabsとGSI連携を公表。FDEは顧客の発見、設計、構築、本番運用への展開まで担当。別法人OpenAI Deployment Companyの設立も発表。",
+  "ai_inference": "モデル提供だけでなく、既存業務に組み込む導入知と利用者層を持つ点が強み。モデル競争・切替・パートナーと自社の案件分担は残る。",
+  "role": "東京FDEは技術スコープ、設計、フルスタック構築、本番ロールアウトを担い直接コードにも関与。5年以上、日英。顧客業務のフローに直接入り込む。",
+  "fit": "AI＝強い。IT＝AI案件を成立させる統合・設計はあるが、汎用IT刷新を主とする根拠なし。国内新卒で同じ責任は確認できない。",
+  "recruitment": "日本の28卒向け同職種・締切未確認。企業全体のEarly Talentは0〜3年向けだが日本配属証拠ではない。東京FDE公式個別求人はApply表示の経験者枠。別法人DeployCoは対象に加えない。",
+  "ranking": "C: OpenAI日本70 ≥ Accenture(IT)67。添付には無し、BC/DCとの直接比較なし。",
+  "tier": "primary",
+  "sources": [
+    {
+      "url": "https://openai.com/index/1-million-businesses-putting-ai-to-work/",
+      "title": "1 million business customers",
+      "kind": "adoption",
+      "evidence": "2025-11-05発表。有償顧客の定義と規模。"
+    },
+    {
+      "url": "https://openai.com/business/why-openai/enterprises/",
+      "title": "企業向けの利用規模",
+      "kind": "adoption",
+      "evidence": "200万超のbusiness customers。公開ページ表示、集計日は不明。"
+    },
+    {
+      "url": "https://openai.com/index/scaling-codex-to-enterprises-worldwide/",
+      "title": "Codex LabsとGSI連携",
+      "kind": "ai",
+      "evidence": "2026-04-21、週間開発者400万超・既存開発フローへの組み込み支援。"
+    },
+    {
+      "url": "https://openai.com/index/rakuten/",
+      "title": "楽天のCodex事例",
+      "kind": "case",
+      "evidence": "2026-03-11、障害対応と開発の事例。実績は記事記載値。"
+    },
+    {
+      "url": "https://openai.com/careers/forward-deployed-engineer-tokyo-tokyo-japan/",
+      "title": "東京FDE公式求人",
+      "kind": "role",
+      "evidence": "設計・構築・本番、実務5年以上、日英、Apply表示。"
+    },
+    {
+      "url": "https://openai.com/careers/emerging-talent/",
+      "title": "Emerging Talent",
+      "kind": "hire",
+      "evidence": "0–3年対象のグローバル制度。日本28卒の募集を示さない。"
+    },
+    {
+      "url": "https://openai.com/index/openai-launches-the-deployment-company/",
+      "title": "Deployment Companyの発表",
+      "kind": "strategy",
+      "evidence": "2026-05-11、OpenAIが過半数を持つ別会社。"
+    }
+  ],
+  "rank_status": "pass",
+  "group": "models",
+  "entry_summary": "⚪ 東京FDE経験5年以上。日本28卒未確認",
+  "role_summary": "FDE：顧客と発見・設計・実装・本番まで技術デリバリーを担う。",
+  "ranking_short": "C70／67（添付外）、C総合78／72",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f28097816b85c2ee716b70f13a",
+    "url": "https://app.notion.com/p/42a161f28097816b85c2ee716b70f13a",
+    "title": "OpenAI（日本）｜基盤モデル・エージェント",
+    "group": "models",
+    "tier": "primary",
+    "roles": [
+      {
+        "id": "42a161f28097816ba8eccd4bd7e0de87",
+        "url": "https://app.notion.com/p/42a161f28097816ba8eccd4bd7e0de87",
+        "title": "Forward Deployed Engineer（東京）"
+      }
+    ]
+  }
+}

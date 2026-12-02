@@ -1,0 +1,67 @@
+{
+  "id": "crowdstrike",
+  "company": "CrowdStrike（日本）",
+  "category": "セキュリティ基盤",
+  "product": "CrowdStrike Falcon・Charlotte AI",
+  "adoption": "2026-01-31時点で88,000超の組織。年次報告書の定義は同社のエンド顧客とパートナー側の顧客等を含む。売上を払う企業数とは区別。",
+  "case": "NECは国内12.5万人を対象とするCSIRTにFalconを導入。Next-Gen SIEMにより調査・隔離・報告などの運用の自動化を推進。",
+  "ai_fact": "Charlotte AIは調査・分析の補助、2026-09発表のFalcon GuardianはAIエージェントを実行時に保護する製品方向。CEO George Kurtzの説明を発表で確認。",
+  "ai_inference": "端末・ID・クラウドの防御に加えてAIエージェント管理が必要になる場面で、既存のセキュリティ接点を生かし得る。顧客企業の汎用AI導入の仕事とは違う。",
+  "role": "東京Regional Sales Engineerは顧客ヒアリング、アーキテクチャ提案、評価導入（PoV）の設計実施とレポート。導入後の技術関係も持つが本番全体の実装責任は未確認。別求人AI Securityは5年以上。",
+  "fit": "IT＝セキュリティ刷新に限って適合。AI＝AI利用の防御・SOCのAI活用が中心。営業指標とPoVがあるので個人の実装責任を評価する際は区別。",
+  "recruitment": "Emerging Talent制度のFAQに日本のインターン対象地域を明記。日本28卒の同職種・新卒本選考受付・締切は未確認。東京SEの公式雇用例は経験者向け。",
+  "ranking": "C: CrowdStrike日本68 ≥ Accenture(IT)67。添付には無し。",
+  "tier": "adjacent",
+  "sources": [
+    {
+      "url": "https://ir.crowdstrike.com/static-files/3c0664a1-dfec-40fb-8b59-6095062297de#page=17",
+      "title": "FY2026 10-K",
+      "kind": "adoption",
+      "evidence": "2026-01-31、組織88,000超の範囲。"
+    },
+    {
+      "url": "https://www.crowdstrike.com/ja-jp/resources/case-studies/nec-corporation/",
+      "title": "NECのFalcon事例",
+      "kind": "case",
+      "evidence": "国内12.5万人を守るCSIRT・SIEM活用。"
+    },
+    {
+      "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-unveils-falcon-guardian-ai-agent-security/",
+      "title": "Falcon Guardian発表",
+      "kind": "strategy",
+      "evidence": "2026-09-01、AIエージェントの保護方針とCEO発言。発表段階、全顧客導入を示さない。"
+    },
+    {
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Japan---Tokyo/Regional-Sales-Engineer_R27946-1",
+      "title": "東京Regional Sales Engineer",
+      "kind": "role",
+      "evidence": "顧客要件、PoVの実行、本番の責任は明記なし。"
+    },
+    {
+      "url": "https://www.crowdstrike.com/en-us/careers/university-interns/",
+      "title": "Emerging Talent Programs",
+      "kind": "hire",
+      "evidence": "日本インターンを制度上例示。28卒の個別募集は示さない。"
+    }
+  ],
+  "rank_status": "pass",
+  "group": "infra",
+  "entry_summary": "🟡 日本インターン制度上の記載あり。28卒枠未確認",
+  "role_summary": "Regional Sales Engineer：顧客設計・評価導入。AIセキュリティ中心。",
+  "ranking_short": "C68／67（添付外・IT職比較）",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f280978106b1f2f4d7e427d3fc",
+    "url": "https://app.notion.com/p/42a161f280978106b1f2f4d7e427d3fc",
+    "title": "CrowdStrike（日本）｜セキュリティ基盤",
+    "group": "infra",
+    "tier": "adjacent",
+    "roles": [
+      {
+        "id": "42a161f28097812197f8da355e3fc4e1",
+        "url": "https://app.notion.com/p/42a161f28097812197f8da355e3fc4e1",
+        "title": "Regional Sales Engineer（東京）"
+      }
+    ]
+  }
+}

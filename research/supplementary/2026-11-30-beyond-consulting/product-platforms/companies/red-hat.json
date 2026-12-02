@@ -1,0 +1,128 @@
+{
+  "id": "red-hat",
+  "company": "レッドハット",
+  "category": "ハイブリッドクラウド・AI基盤",
+  "product": "Red Hat OpenShift／OpenShift AI、RHEL、Ansible Automation Platform",
+  "adoption": "OpenShift はFortune Global 500上位50社の58%（2026-09-11の契約データ）。米Fortune 500上位25社の76%（同7-20）。",
+  "case": "日立はOpenShift AIを採用し、社内AIプラットフォームがIT・OTにまたがる250超の進行中プロジェクトを支える。JRASSのOpenShift導入ではRed Hatによるコンサル支援を明示。",
+  "ai_fact": "ハイブリッド環境で既存システムとAIを結び、MLOps・モデル推論まで持っていく製品とコンサルを提供。日本法人の年頭挨拶は既存資産を活用しながらモデル・基盤の柔軟性を高める方向。",
+  "ai_inference": "AIの導入を既存オンプレミスやマルチクラウドの制約下で進める案件と相性がよい。業務戦略より基盤・運用の設計に比重が寄る。顧客全社の業務改革を担当する保証はない。",
+  "role": "Consulting Servicesはロードマップ、要件・設計・検証、移行・実装、環境によって運用まで。日本のシニアコンサルがVMwareからOpenShiftへの移行をリード。AI専任SAは技術営業で提案寄り。 ITストラテジー コンサルタントの東京求人も検索収録で確認。IT/DX・AI構想、RFP、ベンダー選定、PMOまで、製品の価値訴求も職務。",
+  "fit": "高（IT／AI基盤導入）。顧客と手を動かすConsulting Servicesを優先。社員記事で育成・シャドーイングの実態あり。AI職務の個人担当は案件ごとに差。",
+  "recruitment": "国内専門接点あり。2025年9月FASTER初回の日本Junior Consultant2名を公式記事で確認し、前職経験あり。グローバル0〜3年、10カ月。28卒の国内受付・応募資格・締切は未確認。初回実績から一般新卒や希望配属を保証しない。 東京Junior Consultantの別求人R-054538で育成と基盤構築支援、プログラミング経験要件を検索収録から確認。28卒の明記・現在受付なしではなく未確認。",
+  "ranking": "添付表に明示なし。日本企業格付センター2027年IT業界表で67 ＝ アクセンチュア(IT)67。IT職相当の比較で、戦略やビジネスコンサル職基準は未照合。個別職種の難易度を示さない。",
+  "rank_status": "pass",
+  "access_tier": "日本の若手専門入口に実績・28卒未確認",
+  "roles": [
+    {
+      "name": "Consulting Services（Junior Consultant／Consultant）",
+      "track": "IT／AI",
+      "scope": "オンプレミス・クラウド基盤の移行、AIのロードマップ、設計・検証・本番支援",
+      "entry": "FASTER日本実績、28卒未確認",
+      "evidence_url": "https://www.redhat.com/ja/services/consulting/red-hat-consulting-for-ai"
+    },
+    {
+      "name": "ITストラテジー コンサルタント（Advisory Services）",
+      "track": "IT／AI",
+      "scope": "戦略、RFP、ベンダー選定支援、選定後PMO。実装作業の直接担当は未確認",
+      "entry": "10年以上・受付未確認",
+      "evidence_url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/IT-_R-056989-5"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.redhat.com/en/blog/building-tomorrow-red-hat-openshift",
+      "title": "Red Hat OpenShift 利用領域",
+      "kind": "adoption",
+      "evidence": "Fortune Global 500上位50社の58%（2026-09-11サブスクリプションデータ）。米国Fortune 500上位25社の76%（2026-07-20）。全500社への割合ではない。",
+      "date": "2026-10-28"
+    },
+    {
+      "url": "https://www.redhat.com/ja/about/press-releases/rhjapan-new-year-greeting-2026",
+      "title": "レッドハット 2026年年頭見解",
+      "kind": "executive",
+      "evidence": "RHEL、OpenShift、Ansibleを中核にハイブリッドクラウド。既存基盤にAIを重ね、オンプレミス／クラウド間で推論、運用標準化を図る方針。",
+      "date": "2026-01-06"
+    },
+    {
+      "url": "https://www.redhat.com/ja/about/press-releases/winners-red-hat-apac-innovation-awards-2025-japan",
+      "title": "日立・JRAシステムサービスの導入",
+      "kind": "case",
+      "evidence": "日立がOpenShift AIで2024年10月にグループ内AI統制基盤を構築、250超の進行中プロジェクトを支える。JRASSはOpenShift刷新にRed Hatコンサルの支援を得た。"
+    },
+    {
+      "url": "https://www.redhat.com/ja/services/consulting/red-hat-consulting-for-ai",
+      "title": "AI向けRed Hatコンサルティング",
+      "kind": "role",
+      "evidence": "AIロードマップ・既存基盤でのインキュベーター・MLOps/本番推論を支援。製品会社自身のサービス範囲。"
+    },
+    {
+      "url": "https://www.redhat.com/en/summit/connect/apac/tokyo-2026",
+      "title": "Red Hat Summit Connect Tokyo 国内職務",
+      "kind": "role",
+      "evidence": "日本法人のシニアコンサルタントがVMwareからOpenShift Virtualizationへの大規模移行を複数リード、要件・設計・検証に関与。AI専任SAは技術営業本部でLLM等の提案。"
+    },
+    {
+      "url": "https://www.redhat.com/ja/blog/accelerating-careers-just-one-year-what-appeal-faster-program-its-first-participants",
+      "title": "日本FASTER Program初回参加者",
+      "kind": "recruit",
+      "evidence": "2025年9月にConsulting ServicesへJunior Consultantとして入社した2人を紹介。二人とも前職経験あり。日本での実績は確認。",
+      "date": "2026-04-30"
+    },
+    {
+      "url": "https://www.redhat.com/ja/jobs/career-paths/emerging-talent",
+      "title": "グローバル早期キャリア・FASTER",
+      "kind": "recruit",
+      "evidence": "0〜3年実務経験の早期キャリア向け10カ月、APAC含む原則9月開始。Junior Consultant等への経路。日本28卒個別受付・締切は未確認。"
+    },
+    {
+      "url": "https://www.redhat.com/ja/blog/japan-partner-awards-2024-winners",
+      "title": "日本パートナー・共創案件",
+      "kind": "case",
+      "evidence": "日立・NEC・セゾンテクノロジーとの共同事例。セゾンHULFTのOpenShift稼働、レガシーとデータ連携で共創。"
+    },
+    {
+      "url": "https://corp-ratings.com/it%E6%A5%AD%E7%95%8C%E5%B0%B1%E8%81%B7%E5%81%8F%E5%B7%AE%E5%80%A4%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0/",
+      "title": "日本企業格付センター 2027年IT業界・就職偏差値ランキング",
+      "kind": "rank",
+      "evidence": "同一表で対象67、アクセンチュア(IT)67。選考期間は2026-09-01〜30。同センター独自の参考指標。"
+    },
+    {
+      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Tokyo/Junior-Consultant_R-054538",
+      "title": "東京 Junior Consultant R-054538（公式求人の検索収録）",
+      "kind": "role",
+      "evidence": "1年間の特別育成プログラム、ベテランとRed Hat製品を使う稼働・開発基盤の構築支援。プログラミング／アプリ開発経験必須、実務年数の記載を確認できず。個別ページ直接本文は取得不可、現行受付未確認。"
+    },
+    {
+      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/IT-_R-056989-5",
+      "title": "東京 ITストラテジー コンサルタント R-056989（公式求人の検索収録）",
+      "kind": "role",
+      "evidence": "製品選定より上流で経営課題、IT/DX/AI・レガシー戦略、RFP、ベンダー選定、PMO。製品・サービスの価値訴求も業務。横断コンサルとCxO対応経験10年以上。個別ページ直接本文は取得不可、現在受付は未確認。"
+    }
+  ],
+  "group": "cloud",
+  "tier": "primary",
+  "entry_summary": "🟡 日本Junior Consultantの実績あり。28卒未確認",
+  "role_summary": "Consulting Services：設計・検証・移行。AI専任SAは技術営業。",
+  "ranking_short": "C67／67（添付外・IT職比較）",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f28097816297c4f99b8a5df5a1",
+    "url": "https://app.notion.com/p/42a161f28097816297c4f99b8a5df5a1",
+    "title": "レッドハット｜ハイブリッドクラウド・AI基盤",
+    "group": "cloud",
+    "tier": "primary",
+    "roles": [
+      {
+        "id": "42a161f2809781e9b605c1cb16a7a9e7",
+        "url": "https://app.notion.com/p/42a161f2809781e9b605c1cb16a7a9e7",
+        "title": "Consulting Services（Junior Consultant／Consultant）"
+      },
+      {
+        "id": "42a161f2809781e3b6c4e2078d447ec2",
+        "url": "https://app.notion.com/p/42a161f2809781e3b6c4e2078d447ec2",
+        "title": "ITストラテジー コンサルタント（Advisory Services）"
+      }
+    ]
+  }
+}

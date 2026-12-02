@@ -1,0 +1,130 @@
+{
+  "id": "adobe",
+  "company": "アドビ",
+  "category": "マーケティング・コンテンツ",
+  "product": "Adobe Experience Cloud／Creative Cloud／Firefly／GenStudio",
+  "adoption": "Adobe公式2023年6月発表：Experience Cloudの12,000超の顧客、Fortune 100の87%、Fortune 500の74%。比較時は旧時点の企業公表。Adobe公式2025年9月発表：Fortune 100の99%がAdobeアプリで何らかのAIを利用、同社上位50企業アカウントの約90%がAI優先製品を1つ以上採用。Firefly単体の普及率ではない。",
+  "case": "電通はFireflyを2023年4月頃試験、2023年8月に本格導入、2026年3月公開事例では国内グループ約3,000人が活用。特定広告制作では従来約2カ月の撮影準備に対して約1週間で制作（事例条件）。GenStudioを扱うAdobe Professional Services担当者は複数代理店の予算・承認・素材重複の可視化を例示。",
+  "ai_fact": "Digital Experience部門Anil Chakravarthy社長は2025年9月、AIをブランド準拠・個別化・制作規模の競争力と説明。GenStudioは企画・制作・配信・効果をつなぎ、WorkfrontはMicrosoft Teams/Jira/Salesforceと連携。2026年3月にはFireflyやマーケティングAIワークフローを含むNVIDIAと提携を発表。",
+  "ai_inference": "クリエイターの個人作業より手前・後ろの素材管理、承認、マーケ発信に広げ、生成AIを企業の制作・顧客体験のプロセスに組み込む強み。AI基盤全般や全社戦略とは対象範囲が異なる。商用利用への配慮と実案件の法務承認は別。",
+  "role": "日本語公式のAdobe Consulting ビジネス／テクニカルコンサルタントはデジタルマーケ要件、ソリューション設計・実行、実装支援、効果分析、活用ガバナンスを扱う職務例（旧Marketing Cloud表記で現在の個別募集とはみなさない）。Solution Consultantは営業計画・製品デモを含むプリセールス中心。",
+  "recruitment": "日本向けキャリアページ、グローバルUniversityハブを確認。日本の2028年卒向けConsulting／Solutions個別応募・締切・一般配属有無は公開公式で未確認。旧日本職種説明の掲載を現行求人としない。",
+  "fit": "AI○（生成AIによる企業のクリエイティブ・マーケ制作変革）／IT○（顧客データ・コンテンツ連携）。本番化への関与はProfessional Servicesを優先し、プリセールスと区別。",
+  "ranking": "添付外。Corp同一IT表69 ≥ Accenture（IT）67。T総合はAdobe63 < AC65。BC/DC同等以上までは確認できず、IT比較で条件付き。",
+  "rank_status": "pass",
+  "roles": [
+    {
+      "title": "Adobe Consulting ビジネス／テクニカルコンサルタント",
+      "scope": "顧客のマーケティング・CX要件、設計と実装支援、活用ガバナンス。旧職務説明。",
+      "link": "https://www.adobe.com/jp/aboutadobe/careeropp/jobinformation/job/cc.html"
+    },
+    {
+      "title": "Adobe Professional Services（GenStudio）",
+      "scope": "企画・素材・承認・配信をつなぐ顧客支援の担当者インタビュー。",
+      "link": "https://business.adobe.com/jp/blog/the-latest/dx-adobe-genstudio"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://news.adobe.com/news/news-details/2023/adobe-summit-emea-spotlights-major-new-innovations-and-customer-momentum-across-europe",
+      "title": "Adobe Summit EMEA 2023",
+      "kind": "product",
+      "evidence": "Experience Cloudの12,000超顧客、Fortune 100/500の比率。",
+      "date": "2023-06"
+    },
+    {
+      "url": "https://news.adobe.com/news/2025/09/global-enterprises-embrace-adobe-ai-innovations-power-growth",
+      "title": "Adobeの企業向けAI採用発表",
+      "kind": "strategy",
+      "evidence": "Fortune 100でAdobeアプリAI利用99%、上位50顧客でAI優先製品約90%。Anil Chakravarthy見解。",
+      "date": "2025-09-11"
+    },
+    {
+      "url": "https://business.adobe.com/jp/customer-success-stories/dentsu-japan.html",
+      "title": "電通のFirefly公式事例",
+      "kind": "case",
+      "evidence": "国内グループで試験から本格、約3,000人活用。",
+      "date": "2026-03-30"
+    },
+    {
+      "url": "https://business.adobe.com/jp/blog/the-latest/dx-adobe-genstudio",
+      "title": "Adobe Professional Services GenStudioインタビュー",
+      "kind": "role",
+      "evidence": "顧客の制作工程・承認・資産活用の実例。"
+    },
+    {
+      "url": "https://business.adobe.com/products/genstudio.html",
+      "title": "Adobe GenStudio製品詳細",
+      "kind": "product",
+      "evidence": "ワークフロー、Workfront外部ツールとの統合。"
+    },
+    {
+      "url": "https://news.adobe.com/ja/news/2026/03/20260317-adobe-and-nvidia-announce-strategic-partnership",
+      "title": "AdobeとNVIDIAの提携",
+      "kind": "partner",
+      "evidence": "Fireflyから業務コンテンツ制作のAI提携。",
+      "date": "2026-03-17"
+    },
+    {
+      "url": "https://www.adobe.com/jp/aboutadobe/careeropp/jobinformation/job/cc.html",
+      "title": "Adobe Consulting職務説明",
+      "kind": "role",
+      "evidence": "旧職務説明、ビジネス要件と実装支援、定着・ガバナンス。"
+    },
+    {
+      "url": "https://www.adobe.com/jp/aboutadobe/careeropp/jobinformation/job/sc01.html",
+      "title": "Adobe Solution Consultant職務説明",
+      "kind": "role",
+      "evidence": "旧職務説明、プリセールス。"
+    },
+    {
+      "url": "https://careers.adobe.com/us/en/japan-candidate-page",
+      "title": "Adobe日本の採用入口",
+      "kind": "recruitment",
+      "evidence": "日本のキャリア案内、28卒の募集要項なし。"
+    },
+    {
+      "url": "https://careers.adobe.com/us/en/university",
+      "title": "Adobe University",
+      "kind": "recruitment",
+      "evidence": "グローバル学生・新卒制度。"
+    },
+    {
+      "url": "https://corp-ratings.com/it%E6%A5%AD%E7%95%8C%E5%B0%B1%E8%81%B7%E5%81%8F%E5%B7%AE%E5%80%A4%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0/",
+      "title": "就職偏差値.com 2027年 IT業界比較",
+      "kind": "ranking",
+      "evidence": "Adobe日本69／アクセンチュア（IT）67。同一表で上下を比較。選考期間2026-09-01〜30。一般・BC/DCを同じ数字としない。"
+    },
+    {
+      "url": "https://techstudywork.jp/ranking",
+      "title": "TechStudyWork 全511社総合表",
+      "kind": "ranking",
+      "evidence": "アドビ63／アクセンチュア65。編集部の目安で統計的偏差値ではない。"
+    }
+  ],
+  "group": "apps",
+  "tier": "adjacent",
+  "entry_summary": "🟠 国内採用案内あり。28卒専門枠未確認",
+  "role_summary": "Adobe Consulting：マーケティング・制作業務の導入支援に範囲を絞る。",
+  "ranking_short": "C69／67、T63／65（添付外・資料差）",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f28097819eb946feae26c7aeae",
+    "url": "https://app.notion.com/p/42a161f28097819eb946feae26c7aeae",
+    "title": "アドビ｜マーケティング・コンテンツ",
+    "group": "apps",
+    "tier": "adjacent",
+    "roles": [
+      {
+        "id": "42a161f28097818580e9ee3a234b661d",
+        "url": "https://app.notion.com/p/42a161f28097818580e9ee3a234b661d",
+        "title": "Adobe Consulting ビジネス／テクニカルコンサルタント"
+      },
+      {
+        "id": "42a161f280978189b605e533e1658723",
+        "url": "https://app.notion.com/p/42a161f280978189b605e533e1658723",
+        "title": "Adobe Professional Services（GenStudio）"
+      }
+    ]
+  }
+}

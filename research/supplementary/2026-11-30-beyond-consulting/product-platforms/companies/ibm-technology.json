@@ -1,0 +1,110 @@
+{
+  "id": "ibm-technology",
+  "company": "日本IBM（テクノロジー事業本部に限定）",
+  "category": "企業ソフトウェア・ハイブリッドクラウド",
+  "product": "IBM Z・ハイブリッド基盤／watsonx.ai・watsonx.governance（Red Hat製品は別法人）",
+  "adoption": "IBMの会社公式記事では、IBM zSystemsを基幹業務で利用するのはFortune 100の約3分の2、世界の上位50銀行の45行（集計時点明示なし）。別の2025年度決算説明は、グループの生成AI book of business累計125億ドル超。後者はグループのソフトとコンサルを含む商談・契約系指標で、watsonx単独顧客数や売上ではない。",
+  "case": "Hondaの技術文書作成にIBM Client Engineeringとwatsonx.aiを用いた事例を公表。共創・試作の職務実例であり、採用のExpert Labs一人で全工程を担ったとの証拠ではない。",
+  "ai_fact": "watsonxとIBMのソフト・ハード（サーバー、ストレージ、メインフレーム）を活用するサービスを国内Expert Labsが明記。製品部門とIBMコンサルティング事業本部は新卒応募上も別の職種。",
+  "ai_inference": "既存の企業基幹基盤の利用を前提に、ガバナンスやデータを保ったままAI／クラウドにつなぐ仕事が成立し得る。グループの総合力よりExpert Labsで本人が実装に携われる工程を評価。",
+  "role": "テクノロジー事業本部 IBM Expert LabsのITスペシャリスト（ソフト／ハード技術コンサルティング）、同事業本部Solution Engineer（テクニカルセールス）を比較。",
+  "fit": "製品側のITスペシャリストはソフト・ハード統合／データ・AI技術コンサルを明記し適合。技術営業は提案・デモが中心。IBM ConsultingとIBM系SI会社は今回対象外。企業単位でいずれも排除と解するなら境界枠。",
+  "recruitment": "2028年度日本IBMの部門・職種別要項でExpert Labs ITスペシャリスト／同事業本部ソリューションエンジニアを確認。2028/4から国内フルタイム・言語条件。会社28マイページ入口あり。本職種の現在受付と締切は公開未確認。",
+  "ranking": "C: 日本IBM67＝Accenture IT67。T 日本IBM60＜65、添付はIBM（コンサル）等の職種で、テクノロジー事業本部へ移植しない。混合事業体・資料差あり。",
+  "rank_status": "pass",
+  "roles": [
+    {
+      "name": "IBM Expert Labs｜ITスペシャリスト（テクノロジー事業本部）",
+      "track": "IT・AI",
+      "scope": "日本顧客へITコンサルティング、クラウド／AI・データ管理、IBM製品による基盤構築、グローバル製品開発・サポートと連携。",
+      "entry": "28部門・職種別公式要項あり。個別受付・締切の公開確認なし"
+    },
+    {
+      "name": "ソリューションエンジニア（テクニカルセールス）｜テクノロジー事業本部",
+      "track": "IT・AI提案",
+      "scope": "製品の採用を目的に顧客課題を捉え、提案・デモ・販売。実行担当はExpert Labs等と同一視しない。",
+      "entry": "28の部門及び職種を指定する要項あり。個別受付・締切未確認"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ibm.com/policy/blog/modern-mainframe-government",
+      "title": "IBM zSystemsの基幹業務への世界的な採用",
+      "kind": "adoption",
+      "evidence": "米連邦市場責任者らのIBM公式記事。Fortune 100の約3分の2、世界上位50銀行の45行が基幹業務に利用と説明。集計時点の明示なし。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://www.ibm.com/downloads/documents/us-en/1550f7eea8c0ded4#page=3",
+      "title": "IBM 2025 Q4決算コメント",
+      "kind": "adoption_proxy",
+      "evidence": "AI book of business125億ドル超累計、顧客数や単一製品売上ではない。",
+      "checked": "2026-12-02",
+      "date": "FY2025"
+    },
+    {
+      "url": "https://www.ibm.com/jp-ja/client-engineering",
+      "title": "IBM Client Engineering 日本・Honda",
+      "kind": "case",
+      "evidence": "watsonx.aiでHonda技術文書の共創・パイロット。同組織はパートナーと実装を進める支援モデル。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://www.ibm.com/downloads/documents/jp-ja/16ddd5a57a3948f7",
+      "title": "日本IBM Expert Labs ITスペシャリスト28卒要項",
+      "kind": "role_recruitment",
+      "evidence": "技術コンサルティングにAI／クラウド／データ／基盤構築。日本語、英語意欲、国内フルタイム条件。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://www.ibm.com/downloads/documents/jp-ja/18acdc3ac35606cc",
+      "title": "日本IBM ソリューションエンジニア28卒要項",
+      "kind": "role_recruitment",
+      "evidence": "IBM製品の課題把握、導入提案・デモ、販売。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://www.ibm.com/jp-ja/careers/career-opportunities",
+      "title": "日本IBM 28新卒採用ページ",
+      "kind": "recruitment",
+      "evidence": "部門・職種別採用と28マイページ。コンサル事業本部、Tech、グループSIを区別。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://corp-ratings.com/it%E6%A5%AD%E7%95%8C%E5%B0%B1%E8%81%B7%E5%81%8F%E5%B7%AE%E5%80%A4%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0/",
+      "title": "Corp Ratings 2027 IT業界ランキング",
+      "kind": "rank_secondary",
+      "evidence": "IBM67、同じ表のアクセンチュア（ITコンサル）67との比較。編集上の目安。",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://techstudywork.jp/ranking",
+      "title": "TechStudyWork 2026 総合就職偏差値表",
+      "kind": "rank_secondary",
+      "evidence": "日本IBM 60、同じ総合表のアクセンチュア65との比較。編集部の目安。",
+      "checked": "2026-12-02"
+    }
+  ],
+  "tier": "screen",
+  "ranking_short": "C: 日本IBM67＝Accenture IT67。T 日本IBM60＜65、添付はIBM（コンサル）等の職種で、テクノロジー事業本部へ移植しない。混合事業体・資料差あり。",
+  "checked": "2026-12-02",
+  "notion": {
+    "id": "42a161f280978196af49fd20a20c6c00",
+    "url": "https://app.notion.com/p/42a161f280978196af49fd20a20c6c00",
+    "title": "日本IBM（テクノロジー事業本部に限定）｜企業ソフトウェア・ハイブリッドクラウド",
+    "group": "screen",
+    "tier": "screen",
+    "roles": [
+      {
+        "id": "42a161f28097819fa50df9956aabdfb1",
+        "url": "https://app.notion.com/p/42a161f28097819fa50df9956aabdfb1",
+        "title": "IBM Expert Labs｜ITスペシャリスト（テクノロジー事業本部）"
+      },
+      {
+        "id": "42a161f2809781e8bed3d58ca5d152b5",
+        "url": "https://app.notion.com/p/42a161f2809781e8bed3d58ca5d152b5",
+        "title": "ソリューションエンジニア（テクニカルセールス）｜テクノロジー事業本部"
+      }
+    ]
+  }
+}
