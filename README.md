@@ -2,7 +2,7 @@
 
 ## 現在の運用（2026年10月20日から）
 
-- **面接の深掘り補足：なぜ事業会社ではなくコンサルか（12/1）**：[現時点の結論・比較](interview-preparation/career-motivation/why-consulting-over-inhouse/README.md)／[Notion](https://app.notion.com/p/429161f28097807d8167f551e63b6391)。キャリア全体の日々の仕事の重心と、導入・変革の構想・具体化を担う役割を、本人の志向と接続。自己分析の主ストーリーと区別する。Notionは主＋4子ページ・比較図2点、GitHubは現行結論と議論履歴を分離。
+- **面接の深掘り補足：なぜ事業会社ではなくコンサルか（12/2更新）**。問い → 仕事の比較 → 本人の一つの志向 → 適合の判断の順。二つの比較はNotionで図示。 [現行整理](interview-preparation/career-motivation/why-consulting-over-inhouse/README.md)／[Notion](https://app.notion.com/p/429161f28097807d8167f551e63b6391)。
 
 - **補助調査V2：全社・事業変革を重視して更新（12/1）**：[現行結果](research/supplementary/2026-11-30-beyond-consulting/README.md)／[Notion](https://app.notion.com/p/428161f2809780329986ea75dff96c82)。42企業80活動を再評価し、29企業50活動を20／15／15で推薦。今回公式133 URLを取得・再確認（新規35、前回98）、累計公式189 URL。主表外30活動。コンサル中心の本線は維持。本人の志望順位・応募判断と区別し、変革対象・技術実践・入口の違いを比較。[更新履歴](logs/2026-12-01-beyond-consulting-transformation-update.md)。
 

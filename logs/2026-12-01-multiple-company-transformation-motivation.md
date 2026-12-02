@@ -1,5 +1,7 @@
 # 2026-12-01｜補助調査後の本人の反応：複数企業の変革に関わりたい
 
+このページは12月1日時点の議論・操作記録。12月2日の比較・志向・判断の再構成は[12月2日の記録](2026-12-02-consulting-career-comparison-reorganization.md)を参照。
+
 同日中に議論を続け、後半で比較と現時点の結論を文書化した。以下の前半は当初の反応・見解の履歴。**最新の結論・Notion操作は末尾の追補と[現行整理](../interview-preparation/career-motivation/why-consulting-over-inhouse/README.md)を優先する。**
 
 ## 本人が今回説明したこと

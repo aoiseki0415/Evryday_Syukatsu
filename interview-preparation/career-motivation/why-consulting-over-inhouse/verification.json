@@ -1,76 +1,61 @@
 {
-  "date": "2026-12-01",
-  "scope": "conversation capture; current conclusion and comparison; no new external company research",
+  "date": "2026-12-02",
+  "scope": "Reorganize existing Notion comparison and motivation based on the December 2 discussion",
   "notion": {
     "parent": {
       "page_id": "429161f28097807d8167f551e63b6391",
-      "title": "🚧 なぜ事業会社ではなくてコンサルに？",
-      "full_width": true,
-      "normalized_text_match": true,
-      "child_page_count": 4,
-      "embed_count": 2,
-      "preserved_icon": true,
-      "child_links_adjacent_to_sections": true
+      "headings": [
+        "0　なぜこの問いを考えるのか",
+        "1　事業会社とコンサル・SIerの比較",
+        "2　自分の志向性",
+        "3　自分にはどちらが合っているか"
+      ],
+      "normalized_text_matches_requested_update": true,
+      "embeds_in_section_1": 2,
+      "existing_child_ids_in_order": [
+        "429161f28097812f8907f3c36e0661d8",
+        "429161f28097818b9acef623adb6c338",
+        "429161f28097811b9c6de12c8bfae2a6",
+        "429161f2809781ac9623e4429bc72af1"
+      ]
     },
     "children": [
       {
         "page_id": "429161f28097812f8907f3c36e0661d8",
         "title": "00｜今回の問いと、自己分析とのつながり",
-        "normalized_text_match": true,
-        "full_width": true,
-        "backlink_present": true
+        "normalized_text_matches_requested_update": true
       },
       {
         "page_id": "429161f28097818b9acef623adb6c338",
-        "title": "01｜日々の仕事の重心を比べる",
-        "normalized_text_match": true,
-        "full_width": true,
-        "backlink_present": true
+        "title": "01｜二つの観点で見る両者の違い",
+        "normalized_text_matches_requested_update": true
       },
       {
         "page_id": "429161f28097811b9c6de12c8bfae2a6",
-        "title": "02｜導入・変革の構想と具体化を担う",
-        "normalized_text_match": true,
-        "full_width": true,
-        "backlink_present": true
+        "title": "02｜自分の志向性",
+        "normalized_text_matches_requested_update": true
       },
       {
         "page_id": "429161f2809781ac9623e4429bc72af1",
         "title": "03｜比較と志向を重ねた、現時点の結論",
-        "normalized_text_match": true,
-        "full_width": true,
-        "backlink_present": true
+        "normalized_text_matches_requested_update": true
       }
     ],
-    "original_self_analysis": {
-      "AI_body_unchanged": true,
-      "IT_body_unchanged": true
-    },
-    "page_panel_requested": true,
-    "literal_markdown_emphasis_corrected_and_readback": true
-  },
-  "content_audit": {
-    "career_wide_scope": true,
-    "IT_AI_introduction_change_itself": true,
-    "axis_1_2_supports_axis_1_1": true,
-    "experience_expertise_axis_excluded": true,
-    "substance_and_fulfillment_included": true,
-    "current_and_history_separated": true,
-    "read_only_second_agent_review": "No material distortion or omission identified"
+    "section_0_child_text_preserved_except_comparison_label": true
   },
   "visual": {
-    "artifacts": [
+    "files": [
       "assets/career-focus.html",
       "assets/transformation-role.html"
     ],
-    "uploaded_and_embed_references_readback": true,
-    "browser_or_Notion_screenshot_QA_performed": false,
-    "limitation": "No rendered-page visual QA. Local preview server was cancelled at the user's instruction; content and structure verified by readback."
+    "uploaded_and_embed_references_read_back": true,
+    "timeline_and_qualitative_labels": true,
+    "quantitative_proportions_shown": false,
+    "rendered_page_checked": false
   },
-  "git": {
-    "repository": "https://github.com/aoiseki0415/Evryday_Syukatsu.git",
-    "branch": "main",
-    "unrelated_untracked_file_preserved": ".DS_Store",
-    "delivery_verification": "Commit and remote SHA comparison are reported at task completion."
+  "previous_version": {
+    "date": "2026-12-01",
+    "git_commit": "9eb86caea64263478ba4edebad5903db464dcaf2",
+    "discussion": "DISCUSSION.md"
   }
 }

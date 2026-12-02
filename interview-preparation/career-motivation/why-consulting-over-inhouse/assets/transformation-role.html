@@ -1,5 +1,71 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>導入・変革時の構想と具体化</title><style>
-*{box-sizing:border-box}body{margin:0;background:#fafaf7;color:#21342e;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.65}main{max-width:1120px;padding:32px;margin:auto}.eyebrow{font-size:12px;letter-spacing:.1em;color:#52665c;font-weight:700}h1{font-size:27px;line-height:1.4;margin:8px 0 24px}.structure{display:grid;grid-template-columns:1fr 145px 1fr;align-items:center;gap:18px}.card{padding:23px;border-radius:16px;border:1px solid #cfdae1;background:#edf2f6;align-self:stretch}.card strong{font-size:21px;display:block;margin-bottom:8px}.card p{font-size:14px;margin:6px 0}.consult{background:#e3f2e9;border:2px solid #398568}.subtitle{color:#476454;font-size:13px;margin-bottom:16px}.action{display:grid;gap:8px;margin-top:13px}.action span{display:block;background:#fff;padding:9px 12px;border-radius:8px;font-weight:700;color:#246346;font-size:15px}.relation{text-align:center;font-size:12px;color:#4c6659;line-height:1.6}.relation .arrow{display:block;font-size:28px;line-height:1.2;color:#577463;margin:5px 0}.relation .second{margin-top:19px}.takeaway{margin-top:24px;border-top:1px solid #cfdad3;padding-top:18px;font-weight:700;font-size:18px;color:#25684f}.key{display:inline-block;padding:2px 9px;background:#dff1e7;border-radius:5px}.note{font-size:11px;color:#64736b;margin:16px 0 0}
-@media(max-width:660px){main{padding:20px}h1{font-size:22px}.structure{grid-template-columns:1fr;gap:12px}.card{padding:18px}.relation{display:flex;align-items:center;justify-content:center;gap:16px}.relation .second{margin-top:0}.relation .arrow{transform:rotate(90deg);font-size:23px}.takeaway{font-size:16px}}
-</style></head><body><main><div class="eyebrow">02 / 導入・変革に携わる場面を見る</div><h1>何を、どう変えるか。その中身を形作る。</h1><div class="structure"><section class="card"><strong>事業会社側</strong><div class="subtitle">自社の事情・現行システムへの理解</div><p>課題・目的を伝える</p><p>方針や提案を検討する</p><p><b>採用・投資の最終判断を担う</b></p></section><div class="relation"><div>支援を依頼する<span class="arrow">→</span></div><div class="second"><span class="arrow">←</span>構想・具体案を示す</div></div><section class="card consult"><strong>コンサル側</strong><div class="subtitle">専門知・他社や類似領域の知識</div><div class="action"><span>構想：何を、どう導入・変革するか</span><span>具体化：実現できる形へ落とし込む</span></div><p>事業会社と対話しながら、中身を形作る。</p></section></div><div class="takeaway">私がやりがいを感じるのは、<span class="key">構想と具体化を担い、実態に関わること</span>。</div><p class="note">今回の議論で想定する支援関係の概念図。権限・地位の優劣ではなく、担いたい仕事の中身を示している。</p></main></body></html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>導入・変革を外部に依頼したときの役割</title>
+<style>
+:root {
+  color-scheme: light;
+  --ink: #19322d;
+  --muted: #485d56;
+  --paper: #f7faf8;
+  --line: #cbdad3;
+  --internal: #e9f0f7;
+  --external: #dff2e8;
+  --blue: #2e5372;
+  --green: #1c614b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  line-height: 1.5;
+}
+main { max-width: 920px; margin: auto; padding: 24px; }
+h1 { font-size: clamp(19px, 4vw, 26px); margin: 0 0 12px; line-height: 1.35; }
+h2 { font-size: 16px; margin: 0 0 8px; }
+p { margin: 0; }
+.note { margin-top: 12px; color: var(--muted); font-size: 12px; }
+@media (max-width: 560px) { main { padding: 15px; } }
+
+.relationship { font-size: 13px; color: var(--muted); margin: 0 0 11px; }
+.roles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.card { padding: 12px 15px; border-radius: 12px; border: 1px solid var(--line); }
+.client { background: var(--internal); color: var(--blue); }
+.partner { background: var(--external); color: var(--green); }
+.steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 5px; font-size: 13px; }
+.steps li { padding: 4px 9px; border-radius: 5px; background: white; }
+@media (max-width: 560px) {
+  .roles { grid-template-columns: 1fr; gap: 7px; }
+  .card { padding: 10px 12px; }
+}
+</style>
+</head>
+<body>
+<main>
+  <h1>② 導入・変革を外部に依頼したときの役割</h1>
+  <p class="relationship">事業会社からコンサル・SIerへ導入・変革の支援を依頼</p>
+  <div class="roles">
+    <section class="card client">
+      <h2>事業会社のITシステム・AI部門</h2>
+      <ul class="steps">
+        <li>実現したい姿と課題を示す</li>
+        <li>何を採用し、どこに投資するかを最終判断する</li>
+      </ul>
+    </section>
+    <section class="card partner">
+      <h2>コンサル・SIerの導入・変革支援職</h2>
+      <ol class="steps">
+        <li><strong>戦略を描く</strong>　何をどう変えるかを考える</li>
+        <li><strong>具体化する</strong>　実現に向けた計画や施策に落とし込む</li>
+        <li><strong>実行を進める</strong>　施策を動かし、実装チームとも連携する</li>
+      </ol>
+    </section>
+  </div>
+  <p class="note">戦略から実行までの支援を依頼した場合の例。具体的な分担は職種・案件・契約によって異なる。</p>
+</main>
+</body>
+</html>
