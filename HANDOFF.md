@@ -1,5 +1,9 @@
 # 就活戦略プロジェクト：引き継ぎ
 
+## 今後の志望先（2026-12-03）
+
+[企業研究「コンサル」表](https://app.notion.com/p/32d161f28097806e868de3a30cc28441)の**志望度レベル5**を本人の今後の志望先として参照する。本人が挙げた構成は、AI導入支援の総合・戦略コンサル、SIerの野村総合研究所、製品企業のAWS・日本マイクロソフト・セールスフォース・シスコシステムズ。製品企業内ではAWS ProServe・Microsoft Customer Successを優先し、Salesforce Customer Success Group・Cisco Consulting Engineerも検討する。現行の表示・理由は[志向性にあったJTC](https://app.notion.com/p/428161f2809780329986ea75dff96c82)、変更と根拠は[12/3ログ](logs/2026-12-03-level-five-target-companies.md)。次は希望職種に入れる28卒の応募経路を確認。Ciscoはエントリー後2週間以内にESを提出する。
+
 ## 最新の再開点：なぜ事業会社ではなくコンサルか（2026-12-02）
 
 面接での深掘り補足は、0 問いの背景 → 1 仕事の比較 → 2 本人の一つの志向 → 3 適合の判断の順。「私は、ITシステムやAIの導入・変革に携わりたい」を軸に、社会に大きなインパクトを与えたいという根幹から説明する。比較は①キャリア全体の対象と仕事の重心、②導入・変革を外部に依頼した場面での役割。判断では①携わる機会、②戦略を描き実行まで進める中での主体感を結び付け、コンサルの仕事が本人の志向に合うと整理した。業務の重心は定性的な比較。詳しい前提と旧版からの変更は[現行整理](interview-preparation/career-motivation/why-consulting-over-inhouse/README.md)と[議論の履歴](interview-preparation/career-motivation/why-consulting-over-inhouse/DISCUSSION.md)。
@@ -36,7 +40,7 @@ V2の42企業80活動は [V2の記録](research/supplementary/2026-11-30-beyond-
 
 **ES文体の入口**：[ES_WRITING_STYLE.md](ES_WRITING_STYLE.md)／[調査範囲と全記録](research/2026-11-10-es-writing-style/README.md)／[本人の依頼と作業ログ](logs/2026-11-10-es-writing-style.md)。企業研究3業界の98企業ページ・43ESテーブル・79記録を確認。回答と、複製・感想・空欄を区別した。今後の内容は現行の自己分析・企業分析、語り方は過去ESを使う。文章の核は、短い思い・立場→経験→認識の変化→志望・行動。分析はCodexの初版で、本人の新しい修正を優先。文体分析の段階ではデロイトESは未作成だった。以後の起草状況は上の「ES執筆の現在地」を優先する。
 
-**企業DBの最新更新**：[11/9の指示・操作・読み戻し](logs/2026-11-09-company-db-mckinsey-bain-followup.md)。[Notion「コンサル」表](https://app.notion.com/p/32d161f28097806e868de3a30cc28441)でMcKinsey Tech & AI、BCG X、ADL、グロービングをレベル5にし、NRI・NTTデータ・IBMをレベル4へ。McKinsey/BCGは既存行、ADL/グロービングは新規行。「志望するコース」を併記し、既存行の選考進捗とマイページ情報の不変を読み戻し確認。[06](https://app.notion.com/p/410161f280978090a555d5f5eb53fd70)は本人の指定どおり変更していない。McKinseyの未経験28卒資格とADL冬公募は未確認。Bainは新規応募可能な別本選考を公開確認できず、DB行は変更していない。
+**11/9時点の企業DB更新（履歴）**：[11/9の指示・操作・読み戻し](logs/2026-11-09-company-db-mckinsey-bain-followup.md)。[Notion「コンサル」表](https://app.notion.com/p/32d161f28097806e868de3a30cc28441)でMcKinsey Tech & AI、BCG X、ADL、グロービングをレベル5にし、NRI・NTTデータ・IBMをレベル4へ。McKinsey/BCGは既存行、ADL/グロービングは新規行。「志望するコース」を併記し、既存行の選考進捗とマイページ情報の不変を読み戻し確認。[06](https://app.notion.com/p/410161f280978090a555d5f5eb53fd70)は本人の指定どおり変更していない。McKinseyの未経験28卒資格とADL冬公募は未確認。Bainは新規応募可能な別本選考を公開確認できず、DB行は変更していない。
 
 **完了判断と監査**：[監査結果](research/2026-11-09-ai-support-self-analysis/COMPLETION-AUDIT.md)／[読み取り・リンク確認](research/2026-11-09-ai-support-self-analysis/completion-audit-verification.json)。主要18ページ・接続12件を照合し、自己分析01・02→03で志望理由→企業分析03志向×04外部見解→05二条件→06比較という主線を確認。今回はNotionを変更せず、本人の手修正を保持。技術的補足のCST/TMS史と網様体脊髄路の評価手段には留保あり。企業別ES・応募判断は別段階で、自己分析の未完了課題とはしない。
 

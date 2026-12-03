@@ -7,6 +7,17 @@
 - [Notion現行ページ](https://app.notion.com/p/428161f2809780329986ea75dff96c82) ／ [企業・職種ページ対応表](notion-map.json) ／ [確認結果](verification.json)
 - [判断が変わった経緯・12/2の調査ログ](../../../../logs/2026-12-02-product-platform-research.md) ／ [V2の記録](../V2-README.md)
 
+## 本人が選んだ4社（2026-12-03）
+
+4社を[企業研究「コンサル」表](https://app.notion.com/p/32d161f28097806e868de3a30cc28441)の志望度レベル5に指定。以下の優先度は4社内の関心の強さ。同じ段階に置いた2社間の順序は未決定。採用状況や個別の応募判断は別に記録する。[議論と反映記録](../../../../logs/2026-12-03-level-five-target-companies.md)
+
+| 4社内の優先度 | 企業・希望部門／職種 | 本人の関心と比較の理由 | 28卒の応募経路 |
+| --- | --- | --- | --- |
+| 優先して追う | [AWS](https://app.notion.com/p/42a161f28097817b8b5cd98aa16a6a53)｜ProServe、Application Modernization Consultant／Professional Services Business | AWSの計算・データ・AI基盤を既存環境や他のツールと組み合わせ、既存アプリ刷新や変革計画の具体化に関われる点に関心。 | ProServe本選考の公開受付と紹介職種への直接応募は未確認。SAの本選考開始告知は確認済み。本人はSAが締切済みの可能性を見ており、受付の現状は未確認。[AWS新卒採用](https://aws.amazon.com/jp/careers/newgraduate/) ／ [ProServeの職種例](https://aws.amazon.com/jp/careers/newgraduate/Proserve/) |
+| 優先して追う | [日本マイクロソフト](https://app.notion.com/p/42a161f2809781088946f61d4d624fc4)｜Customer Success、Cloud Solution Architect（CSA） | Azureの計算・データ・AI基盤を軸に、顧客の既存環境も含めて導入・展開を設計する仕事に関心。 | 28卒夏インターンの過去回と、本選考の受付・配属は別。28卒本選考の公開受付は未確認。[Azure製品一覧](https://azure.microsoft.com/ja-jp/products/) ／ [日本マイクロソフト新卒採用](https://www.microsoft.com/ja-jp/mscorp/college/mskk-entry) |
+| あわせて検討 | [セールスフォース](https://app.notion.com/p/42a161f2809781778010d4ecb1817de5)｜Customer Success Group | CRMやAIの導入・活用を顧客側で進められる点に関心。本人はSalesforce製品に担当が寄る印象を持ち、構想・設計・実装と活用支援のどこを担うかを見たい。 | 本人共有のAXOLリンクはNotionを参照。現行受付と部門への直接応募可否は未確認。[Futureforce日本](https://www.salesforce.com/jp/company/careers/university-homepage/) |
+| あわせて検討 | [シスコシステムズ](https://app.notion.com/p/42a161f28097814e8f56de9773749be7)｜Customer Experience、Consulting Engineer | 顧客のネットワークの設計・導入に関われる。本人の関心が強い業務システム全体やAIの導入に対し、設計・変革の対象がネットワーク寄りという印象。 | 共通エントリー後2週間以内に所定ESを提出。書類通過後に希望職種を提出する。[公式応募口](https://careers.cisco.com/global/en/job/2030945) ／ [所定ES・フロー](https://www.cisco.com/c/ja_jp/about/careers/new-graduate/cisco-new-graduate-recruitment.html) |
+
 ## 探索の判断
 
 本人は、ITシステムの導入・変革と、より関心の強いAI導入・変革を別々に考える。どちらにも、顧客を変えながら導入・変革に携わる機会と、自分の働きかけが顧客案件を直接前に進める手応えを求める。事業会社の社内IT・AI部門を今回の主表から外した理由はこの職務選好。[本人の志向の整理](../../../../interview-preparation/career-motivation/why-consulting-over-inhouse/README.md)。
