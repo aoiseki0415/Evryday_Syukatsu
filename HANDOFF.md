@@ -8,6 +8,8 @@
 
 面接の深掘りと長期キャリアの検討を兼ねて、①科学経験を生かせる戦略コンサル（特にADL）、②投資と企業価値向上を担うPE（カーライル）、③政策・制度に働きかけるパブリックアフェアーズ（マカイラ、紀尾井町戦略研究所、ZeLo）を初期整理。PEとパブリックアフェアーズはコンサルで技量をつけた先の選択肢。各方向の順位・転職時期・希望職務の具体化は今後の検討。業務の根拠と本人の関心を分け、既存の新卒志望先は維持している。[Notion「出口戦略」](https://app.notion.com/p/42d161f2809780c6a552dda309f93724) ／ [現行整理](interview-preparation/career-motivation/consulting-exit-strategy/README.md) ／ [12/5ログ](logs/2026-12-05-consulting-exit-strategy.md)。
 
+12/9には、ADLに近い仕事を、科学・臨床評価を戦略に使うL.E.K.東京、技術の事業化を支援するDI、医薬品R&D戦略を手掛けるBCGで比較。各社の若手の担当範囲や案件頻度は未確認。 [公式根拠と採用情報](research/2026-12-09-science-strategy-consulting.md) ／ [12/9ログ](logs/2026-12-09-science-strategy-consulting.md)。
+
 ## 今後の志望先（2026-12-03）
 
 [企業研究「コンサル」表](https://app.notion.com/p/32d161f28097806e868de3a30cc28441)の**志望度レベル5**を本人の今後の志望先として参照する。本人が挙げた構成は、AI導入支援の総合・戦略コンサル、SIerの野村総合研究所、製品企業のAWS・日本マイクロソフト・セールスフォース・シスコシステムズ。製品企業内ではAWS ProServe・Microsoft Customer Successを優先し、Salesforce Customer Success Group・Cisco Consulting Engineerも検討する。現行の表示・理由は[志向性にあったJTC](https://app.notion.com/p/428161f2809780329986ea75dff96c82)、変更と根拠は[12/3ログ](logs/2026-12-03-level-five-target-companies.md)。次は希望職種に入れる28卒の応募経路を確認。Ciscoはエントリー後2週間以内にESを提出する。
