@@ -2,7 +2,7 @@
 
 > 後続監査：[正確性・全45表記・候補漏れの再点検](../2026-11-08-accuracy-and-coverage-audit/README.md)で、呼称はAI導入支援、主12・追加確認20環境へ補正。本フォルダはその直前の24環境の確認記録として保持する。
 
-確認日：2026-11-08。本人の最新の合意を反映した現行版。[Notion全体](https://app.notion.com/p/40f161f280978009a9a0f7ba92ea2381)／[05：理想企業像](https://app.notion.com/p/412161f280978182bbcbcf0f5ee9f025)／[06：候補](https://app.notion.com/p/410161f280978090a555d5f5eb53fd70)。
+確認日：2026-11-08。当時の合意を記録する。[AI導入支援の企業分析](https://app.notion.com/p/40f161f280978009a9a0f7ba92ea2381) ／ [05：理想企業像](https://app.notion.com/p/412161f280978182bbcbcf0f5ee9f025) ／ [06：候補](https://app.notion.com/p/410161f280978090a555d5f5eb53fd70)。2026-12-10時点の配置は[Notionの現行構成](../../NOTION_STRUCTURE.md)を参照する。
 
 ## 1｜本人と合意した結論
 

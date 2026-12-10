@@ -1,6 +1,6 @@
 # AI導入支援：正確性・全45表記・候補漏れの再点検
 
-確認日：2026年11月8日。直前の[二条件と24環境](../2026-11-08-two-ideal-environments/README.md)を再点検した現行結果。
+確認日：2026年11月8日。直前の[二条件と24環境](../2026-11-08-two-ideal-environments/README.md)を再点検した時点の結果。Notionのページ配置は[2026-12-10時点の構成](../../NOTION_STRUCTURE.md)を参照する。
 
 ## 先に結論
 
@@ -45,7 +45,7 @@
 
 ## 根拠とNotion保存先
 
-- [Notion全体](https://app.notion.com/p/40f161f280978009a9a0f7ba92ea2381)／[06](https://app.notion.com/p/410161f280978090a555d5f5eb53fd70)／[今回の再点検](https://app.notion.com/p/412161f28097814eac30f453883e0aee)。概要と、案件・出典・採用・全45対応の子ページを分離。
+- [AI導入支援の企業分析](https://app.notion.com/p/40f161f280978009a9a0f7ba92ea2381) ／ [06](https://app.notion.com/p/410161f280978090a555d5f5eb53fd70) ／ [11/8の再点検](https://app.notion.com/p/412161f28097814eac30f453883e0aee)。概要と、案件・出典・採用・全45対応の子ページを分離。
 - [story-audit](story-audit.md)：01〜05と記事・IDCの主要根拠。全44資料を今回新規に全文再読した意味ではない。
 - [general-audit](general-audit.md)／[strategy-audit](strategy-audit.md)：33監査記録（画像内31＋画像外2）。原文確認/同日既存確認の再利用を出典単位で区別。
 - [candidates](candidates.json)／[sources](sources.json)／[selection-summary](selection-summary.json)：現行の32環境、参照先と留保。参照記録数・固有URL数を精読数・案件数・採用能力と同一視しない。

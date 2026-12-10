@@ -1,5 +1,9 @@
 # 就活戦略プロジェクト：引き継ぎ
 
+## コンサル志向の四分類とNotionの入口（2026-12-10）
+
+コンサル志向を上位に置き、①ITシステム導入、②IT企業の自社製品を活用したITシステム導入、③AI導入、④技術経営の支援（検討中）に分けた。[自己分析](https://app.notion.com/p/335161f28097805a992dc29557c46da4)の「コンサル / SIerへの興味」で各テーマの自己分析と企業分析を対応づける。①の企業分析はNRIへの入口、②は企業分析のみ、③は両方、④は両方未作成。[コンサル業界](https://app.notion.com/p/32d161f280978028a833c6afa01bc690)の上部には③と②の企業比較の原本がある。自己分析の下部に、働く環境の選択理由・出口戦略・現在の強みの三つを面接対策として置く。[志向の最新認識](STRATEGY.md) ／ [ページの対応表](NOTION_STRUCTURE.md) ／ [12/10ログ](logs/2026-12-10-consulting-orientation-notion-structure.md)。
+
 ## 面接対策・自分の強み（2026-12-05、初期整理）
 
 コンサルタントを目指す前提で、研究の論理的思考と完遂までの自走力、室内楽の全体を見て役割を変える視座・柔軟性、SandBoxで培ってきたサイエンスとビジネスの両方への理解を整理。各項目は強み・経緯・コンサルで大事な理由の順。進行中の顧客案件は理解が深まった経験とし、技術営業は今後の検討として記録した。[Notion「自分の強み（ガクチカ）」](https://app.notion.com/p/42d161f28097807d89badf51d9925828) ／ [現行整理と議論](interview-preparation/consulting-strengths/README.md)。
@@ -16,7 +20,7 @@
 
 ## 今後の志望先（2026-12-03）
 
-[企業研究「コンサル」表](https://app.notion.com/p/32d161f28097806e868de3a30cc28441)の**志望度レベル5**を本人の今後の志望先として参照する。本人が挙げた構成は、AI導入支援の総合・戦略コンサル、SIerの野村総合研究所、製品企業のAWS・日本マイクロソフト・セールスフォース・シスコシステムズ。製品企業内ではAWS ProServe・Microsoft Customer Successを優先し、Salesforce Customer Success Group・Cisco Consulting Engineerも検討する。現行の表示・理由は[志向性にあったJTC](https://app.notion.com/p/428161f2809780329986ea75dff96c82)、変更と根拠は[12/3ログ](logs/2026-12-03-level-five-target-companies.md)。次は希望職種に入れる28卒の応募経路を確認。Ciscoはエントリー後2週間以内にESを提出する。
+[企業研究「コンサル」表](https://app.notion.com/p/32d161f28097806e868de3a30cc28441)の**志望度レベル5**を本人の今後の志望先として参照する。本人が挙げた構成は、AI導入支援の総合・戦略コンサル、SIerの野村総合研究所、製品企業のAWS・日本マイクロソフト・セールスフォース・シスコシステムズ。製品企業内ではAWS ProServe・Microsoft Customer Successを優先し、Salesforce Customer Success Group・Cisco Consulting Engineerも検討する。現行の表示・理由は[IT企業のコンサルティング部門](https://app.notion.com/p/428161f2809780329986ea75dff96c82)、変更と根拠は[12/3ログ](logs/2026-12-03-level-five-target-companies.md)。次は希望職種に入れる28卒の応募経路を確認。Ciscoはエントリー後2週間以内にESを提出する。
 
 ## 最新の再開点：なぜ事業会社ではなくコンサルか（2026-12-02）
 
@@ -26,7 +30,7 @@
 
 ## 補助調査の再開点（2026-12-02 V3）
 
-本人のコンサル志向を保ち、探索対象の企業からコンサル専業・SIerを除外。世界で使われる製品を持つIT企業で、複数顧客の導入・変革を継続し、設計・本番や実行推進に直接寄与する部門・職種を比較した。主表22社（重点16・周辺6）、同一表の比較条件や法人が未確認の候補は別枠。ITとAIは独立。現行28卒はCisco・HPE・Preferred Networksの公開入口を確認したが、応募段階と配属は別。選考進捗や本人の応募決定は変更なし。 [現行比較](research/supplementary/2026-11-30-beyond-consulting/product-platforms/README.md) ／ [Notion](https://app.notion.com/p/428161f2809780329986ea75dff96c82) ／ [作業ログ](logs/2026-12-02-product-platform-research.md)。
+本人のコンサル志向を保ち、探索対象の企業からコンサル専業・SIerを除外。世界で使われる製品を持つIT企業で、複数顧客の導入・変革を継続し、設計・本番や実行推進に直接寄与する部門・職種を比較した。主表22社（重点16・周辺6）、同一表の比較条件や法人が未確認の候補は別枠。ITとAIは独立。12/2時点でCisco・HPE・Preferred Networksの28卒公開入口を確認した。現在の参照先は「コンサル業界」直下の[IT企業のコンサルティング部門](https://app.notion.com/p/428161f2809780329986ea75dff96c82)。[V3比較](research/supplementary/2026-11-30-beyond-consulting/product-platforms/README.md) ／ [作業ログ](logs/2026-12-02-product-platform-research.md)。
 
 V2の42企業80活動は [V2の記録](research/supplementary/2026-11-30-beyond-consulting/V2-README.md) と [Notion過去版](https://app.notion.com/p/42a161f2809781ac8ebcf66619c9bc69)。以前の募集・順位はその時点の履歴。新しい応募判断では公式の現行受付、部門別応募可否、配属を確認する。
 
@@ -58,7 +62,7 @@ V2の42企業80活動は [V2の記録](research/supplementary/2026-11-30-beyond-
 
 **完了判断と監査**：[監査結果](research/2026-11-09-ai-support-self-analysis/COMPLETION-AUDIT.md)／[読み取り・リンク確認](research/2026-11-09-ai-support-self-analysis/completion-audit-verification.json)。主要18ページ・接続12件を照合し、自己分析01・02→03で志望理由→企業分析03志向×04外部見解→05二条件→06比較という主線を確認。今回はNotionを変更せず、本人の手修正を保持。技術的補足のCST/TMS史と網様体脊髄路の評価手段には留保あり。企業別ES・応募判断は別段階で、自己分析の未完了課題とはしない。
 
-**自己分析の配置追補**：本人の指定により、IT側も[専用ページ](https://app.notion.com/p/413161f280978137b783de3510325bee)へ本文・図・添付をそのまま移行。[親の自己分析](https://app.notion.com/p/335161f28097805a992dc29557c46da4)にITとAIが別ページとして並ぶ。AI側の原資料リンクも移行先へ更新した。[内容保持の確認](logs/2026-11-09-it-self-analysis-page-migration.md)。
+**11/9の自己分析の移行履歴**：IT側も[専用ページ](https://app.notion.com/p/413161f280978137b783de3510325bee)へ本文・図・添付を移し、AI側の原資料リンクを移行先へ更新した。[内容保持の確認](logs/2026-11-09-it-self-analysis-page-migration.md) ／ [12/10時点の配置](NOTION_STRUCTURE.md)。
 
 **直前の制作履歴**：[自己分析の現在の骨子](research/2026-11-09-ai-support-self-analysis/README.md)／[構造・内容監査](research/2026-11-09-ai-support-self-analysis/DESIGN-V2.md)／[議論・操作](logs/2026-11-09-ai-support-self-analysis.md)。[02](https://app.notion.com/p/413161f2809781178c78d5bd39ed5a40)はQia参画→当時のフロンティア認識→相互関係への気づき→関心の原点。その後「現在のAI」を共通背景に、③AI研究の進展の速さ・爆発性への驚き（橙）と、④活用で実現できることの広さ・影響力への魅力（緑）を分け、最後に関心の確立へ。研究の進みにくさの実体験を③の主線、技術的な制約の詳細を補足へ置く。出典は対応箇所の子ページへ分離し、時系列と二分岐の図を追加。親ページの02概要も同期し、01・03以降を保持した。[02の読み戻し](research/2026-11-09-ai-support-self-analysis/02-story-verification.json)。01は[前回の役割図・色分け](research/2026-11-09-ai-support-self-analysis/01-flow-verification.json)の状態を継続。活用例の詳述・提出用ESは、本人が必要とした場合の次段階。
 
@@ -68,9 +72,9 @@ V2の42企業80活動は [V2の記録](research/supplementary/2026-11-30-beyond-
 
 開始時はGitルート・branch・origin・作業状態を確認し、`git pull --ff-only origin main`。[README](README.md) → [STRATEGY](STRATEGY.md) → [OPERATIONS](OPERATIONS.md)。別repo・無関係なファイルを操作しない。
 
-## 最新の入口
+## AI導入支援の企業分析の入口
 
-- [Notion全体](https://app.notion.com/p/40f161f280978009a9a0f7ba92ea2381)：00用語→01一般構造→02AI現状→03志向×04外部見解→05二条件→06候補。
+- [AI導入支援｜業界理解から志望先選定へ](https://app.notion.com/p/40f161f280978009a9a0f7ba92ea2381)：00用語→01一般構造→02AI現状→03志向×04外部見解→05二条件→06候補。
 - [11/15の技術力評価・選定更新](research/2026-11-15-official-tech-evidence/README.md)：現行の方法・26ページ追記・06の主12と志望度。募集の新規調査ではない。
 - [11/8の基礎監査](research/2026-11-08-accuracy-and-coverage-audit/README.md)。根拠はgeneral/strategy/story-audit、全件対応はcoverage-final、当時の候補はcandidates/sources、読み戻しはverification。現行の主/追加確認区分は冒頭の11/15を優先。
 - [11/9の06更新](research/2026-11-09-06-preference-and-hiring/README.md)：当時の暫定志望度、28卒募集、DI・ADL再検討。募集は11/9時点の確認記録として扱い、応募前に再調査する。
@@ -117,6 +121,6 @@ V2の42企業80活動は [V2の記録](research/supplementary/2026-11-30-beyond-
 
 ## 他ツール・履歴
 
-06制作時のNotion編集の範囲・リンク保持・赤緑注記・画像・全子ページ到達の確認は監査verificationへ。共有Sheetの11/6版は未更新。企業DBの志望度は上記の後続指示で変更したが、選考状態、メール、カレンダー、応募は未変更。二本のルートのうちITはNRI/NTTデータ/IBM等の従来方針を維持。AIの純SIer職除外、技術選択の柔軟性、DS加点も維持。毎日就活運用は再開しない。
+06制作時のNotion編集、リンク保持、赤緑注記、画像、全子ページへの到達は当時の監査結果を参照。共有Sheetの11/6版、当時のIT／AIの二本の戦略、企業DBの後続更新は日付付きの記録として読む。現在の志向と志望先の入口は冒頭の四分類とレベル5を参照する。毎日就活運用は終了済み。
 
 [同日操作ログ](logs/2026-11-08-notion-restructure-plan.md)／[議論ログ](logs/2026-11-08-ai-transformation-scope-and-governance.md)／[記事15社44資料](research/2026-11-07-ai-transformation-views/README.md)／[IDC](research/2026-11-08-idc-worldwide-ai-services.md)。今回も関連ファイルだけコミット・pushしremote確認する。

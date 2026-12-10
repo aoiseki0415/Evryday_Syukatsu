@@ -1,8 +1,8 @@
 # 06：本人の志望度・国内28卒募集・DIとADLの再評価
 
-確認日：2026-11-09 JST。[Notion 06](https://app.notion.com/p/410161f280978090a555d5f5eb53fd70)。
+確認日：2026-11-09 JST。[Notion 06](https://app.notion.com/p/410161f280978090a555d5f5eb53fd70)への当日の反映記録。現在の入口は[Notionの現行構成](../../NOTION_STRUCTURE.md)を参照する。
 
-## 現在の結論
+## 11/9時点の結論
 
 - 既存主12環境は維持。追加依頼に基づくADL再調査で**AD-Aを主一覧へ追加し、主13・追加確認19・合計32環境**とする。
 - 志望度は本人の今回の発言。調査上の適合、募集状態、専門配属、本人の最終応募判断とは別に管理する。
@@ -55,10 +55,10 @@ AI/ML/RPAの導入と、経営KPI・部門責任・委託先報酬/SLAの見直�
 
 通信事例は2019年の顧客対応領域、BMSは海外R&D。全社全機能の改革完了、国内新卒の個人担当、Blue Shiftと開発の同一職務を証明したとはしない。MBB等と同様、海外・個人配属未保証だけで除外せず、環境としての接続から判断した。[再評価](adl-reassessment.md)／[根拠データ](adl-reassessment.json)。
 
-## 4. 現在版と履歴の位置付け
+## 4. 11/9の記録と先行調査の位置付け
 
 - 候補の基礎情報・全45表記監査は[11/8版](../2026-11-08-accuracy-and-coverage-audit/README.md)。そのファイルは当時の履歴として保持。
-- 現在の主／追加確認の区分は[selection.json](selection.json)、志望度は[preferences.json](preferences.json)、募集は[hiring.json](hiring.json)を優先。
+- 11/9時点の主／追加確認の区分は[selection.json](selection.json)、志望度は[preferences.json](preferences.json)、募集は[hiring.json](hiring.json)に記録。
 - 根拠は各調査JSONと[source-index.json](source-index.json)。公式本文、企業名義外部媒体、社員の一次証言、解釈、未確認を分離。
 - Notionは06の表に色とフラグ、各企業ページ上部に日付付きの根拠・資格・留保・リンクを置く。旧本文・子ページ・資料リンクを保持する。
 - [調査過程](PROCESS.md)、[作業ログ](../../logs/2026-11-09-06-preference-hiring-and-reassessment.md)、[検証結果](verification.json)。募集の個人資格・現行MyPage内情報は応募前に確認する。

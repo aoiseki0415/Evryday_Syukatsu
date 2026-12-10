@@ -8,7 +8,7 @@
 
 | 知りたいこと | 正本・参照先 |
 | --- | --- |
-| 現在の就活方針と二本のルート | [STRATEGY.md](../../STRATEGY.md) |
+| 現在の就活方針・コンサル志向の4分類とNotion配置 | [STRATEGY.md](../../STRATEGY.md) ／ [Notionの現行構成](../../NOTION_STRUCTURE.md) |
 | 最新の理想企業像と次の探索フレームワーク | [ideal-company-framework.md](ideal-company-framework.md)、[JSON](ideal-company-framework.json) |
 | AI普及後の支援内容についての議論の種（未確定） | [future-consulting-discussion-seed.md](future-consulting-discussion-seed.md) |
 | 4概念の定義・関係 | [framework.md](framework.md) |
@@ -21,7 +21,8 @@
 
 ## 人が見るNotion
 
-- [コンサルの構造化](https://app.notion.com/p/40f161f280978009a9a0f7ba92ea2381)：上部は一般構造、下部「AIアーキテクト（支援領域：AI・データ）に絞った議論」はA・Bのマトリックス。
+- 現在の入口は、企業研究「コンサル業界」直下の[AI導入支援｜業界理解から志望先選定へ](https://app.notion.com/p/40f161f280978009a9a0f7ba92ea2381)。自己分析の「AI導入を支援したい」からも参照できる。
+- 11/6の記録では、同じページに「コンサルの構造化」として一般構造の図と、AI・データの支援領域に絞ったA・Bのマトリックスを置いた。その後の再構成は[11/8の記録](../2026-11-08-notion-rebuild/README.md)を参照する。
 - [問いAの調査根拠](https://app.notion.com/p/40f161f2809781baa997d046afb8e9f8)：関与の範囲・程度、評価観点、具体的根拠と留保。
 - [問いBの調査根拠](https://app.notion.com/p/40f161f280978163a7f2fb1845065074)：対象範囲、トレンド、国内10・海外4の事例。
 

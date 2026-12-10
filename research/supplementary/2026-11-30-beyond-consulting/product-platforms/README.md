@@ -4,8 +4,12 @@
 
 - [現行の企業比較](RESULTS.md)
 - [企業別原資料・確認日・職務](companies/) ／ [出典台帳](SOURCES.md) ／ [追加探索](discovery.json) ／ [偏差値照合表](rank-comparisons.json)
-- [Notion現行ページ](https://app.notion.com/p/428161f2809780329986ea75dff96c82) ／ [企業・職種ページ対応表](notion-map.json) ／ [確認結果](verification.json)
+- [Notion「IT企業のコンサルティング部門」](https://app.notion.com/p/428161f2809780329986ea75dff96c82) ／ [12/2の企業・職種ページ対応表](notion-map.json) ／ [12/2の確認結果](verification.json)
 - [判断が変わった経緯・12/2の調査ログ](../../../../logs/2026-12-02-product-platform-research.md) ／ [V2の記録](../V2-README.md)
+
+## 現在のNotionでの位置づけ（2026-12-10確認）
+
+旧「志向性にあったJTC」は同じページIDで「IT企業のコンサルティング部門」に改名し、[企業研究「コンサル業界」](https://app.notion.com/p/32d161f280978028a833c6afa01bc690)上部の「IT企業の自社製品を用いたシステム導入支援」の見出しの下に移った。[自己分析](https://app.notion.com/p/335161f28097805a992dc29557c46da4)の「IT企業の自社製品を活用したITシステム導入を支援したい」には、企業分析として同じページへのリンクがある。このテーマ専用の自己分析は「なし」と表示されている。志向の4分類全体は[Notionの全体構造](../../../../NOTION_STRUCTURE.md)を参照する。V3の調査結果と確認JSONは12/2時点、4社への絞り込みは12/3時点の記録。
 
 ## 本人が選んだ4社（2026-12-03）
 

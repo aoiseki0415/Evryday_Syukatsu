@@ -2,9 +2,11 @@
 
 ## 現在の運用（2026年10月20日から）
 
+- **コンサル志向の四分類とNotionの構成（12/10更新）**。どんな支援をしたいかで四つに分け、「自己分析」で各テーマの志望理由と企業分析を対応づける。「コンサル業界」上部に企業比較への入口、「自己分析」下部に面接対策3テーマがある。[志向の現行整理](STRATEGY.md) ／ [Notionのページ対応表](NOTION_STRUCTURE.md)。
+
 - **面接の深掘り補足：なぜ事業会社ではなくコンサルか（12/2更新）**。問い → 仕事の比較 → 本人の一つの志向 → 適合の判断の順。二つの比較はNotionで図示。 [現行整理](interview-preparation/career-motivation/why-consulting-over-inhouse/README.md)／[Notion](https://app.notion.com/p/429161f28097807d8167f551e63b6391)。
 
-- **補助調査V3（12/2更新）**。自社製品を持つIT企業の顧客向け導入・変革を28社から調査し、22社を現行表へ。製品の普及、職務、採用を独立して確認。 [現行の比較](research/supplementary/2026-11-30-beyond-consulting/product-platforms/README.md) ／ [Notion](https://app.notion.com/p/428161f2809780329986ea75dff96c82) ／ [V2の履歴](research/supplementary/2026-11-30-beyond-consulting/V2-README.md)。
+- **自社製品を活用した導入支援の企業分析**。12/2のV3で製品企業28社を調査し、22社を比較表へ。製品の普及、職務、採用を独立して確認した。[V3比較](research/supplementary/2026-11-30-beyond-consulting/product-platforms/README.md) ／ [Notion「IT企業のコンサルティング部門」](https://app.notion.com/p/428161f2809780329986ea75dff96c82) ／ [V2の履歴](research/supplementary/2026-11-30-beyond-consulting/V2-README.md)。
 
 - **ケース面接・フェルミ推定のリアルタイム支援（11/25開始）**：[専用領域](interview-support/README.md)にCodex用の詳細仕様・ログ・セッション・学習履歴を保存。[Notionホーム](https://app.notion.com/p/423161f2809781ff9677d9f3c6a9e488)は本人向けに最新の確定情報・重要な要点と構造を端的に可視化する。保存先と役割を確定し、具体的な支援仕様はこれから設計する。
 
@@ -16,11 +18,11 @@
 - 企業・職種・新卒選考の事実調査は [RESEARCH_POLICY.md](RESEARCH_POLICY.md) に従う。
 - **デロイトES２問・作成完了（11/12本人判断）**：[完成時の構成・原資料との対応](research/2026-11-12-deloitte-es/README.md)／[議論・修正・撤回の経緯](logs/2026-11-10-deloitte-career-es.md#11月12日の完成までの議論と記録)。第１問500文字＝152／185／163、第２問496文字＝86／267／143。第１問は社会への思い→コンサル→AI→全社規模の目標・必要能力・デロイトの環境→社会へのインパクトを回収。第２問は個人の研究上の挫折克服、テーマ③、研究成果で結ぶ。能力習得・IDCを本文へ戻さない。旧E2等は履歴。原文はチャット内、Notion編集なし、提出は未確認。今後の執筆は[文体指針](ES_WRITING_STYLE.md)と完成記録を最初に参照する。
 - **ESの文体・表現の入口（11/10）**：[本人の文章を再現する指針](ES_WRITING_STYLE.md)／[調査範囲と全79記録の索引](research/2026-11-10-es-writing-style/README.md)。企業研究3業界の98企業ページ・43ESテーブルを確認。内容は現行の自己分析・企業分析、語り方は過去ESから参照する。本人の修正を優先し、過去の志望理由・感想メモ・複製と区別する。ES原文はNotionに保持。[依頼・作業ログ](logs/2026-11-10-es-writing-style.md)。
-- **自己分析の最新入口（11/9・中核は一旦完了）**：[現在の骨子](research/2026-11-09-ai-support-self-analysis/README.md)／[Notion専用主ページ](https://app.notion.com/p/413161f280978152bbaac99b57a18506)。社会へのインパクト → 知を企業課題解決へ活用する職業 → テーマとしてAI → AI導入支援。同日V2では独自イラストと、各主張の直後の子ページへ再構成。本人の完了判断を受け、[企業分析までの接続と記録を再点検](research/2026-11-09-ai-support-self-analysis/COMPLETION-AUDIT.md)。主線の不足は見つからず、技術的補足の留保と企業別ESを分けた。[構造と監査](research/2026-11-09-ai-support-self-analysis/DESIGN-V2.md)／[操作・議論ログ](logs/2026-11-09-ai-support-self-analysis.md)。
+- **AI導入支援の自己分析（11/9・中核は一旦完了）**。[現在の骨子](research/2026-11-09-ai-support-self-analysis/README.md) ／ [Notion「AI導入支援を志望する理由」](https://app.notion.com/p/413161f280978152bbaac99b57a18506)。社会へのインパクト → 知を企業課題解決へ活用する職業 → テーマとしてAI → AI導入支援。技術的補足の留保と企業別ESは別に扱う。[企業分析までの接続と記録の再点検](research/2026-11-09-ai-support-self-analysis/COMPLETION-AUDIT.md) ／ [議論・操作ログ](logs/2026-11-09-ai-support-self-analysis.md)。
 - **企業比較の最新入口（11/15）**：[公式HPから読む技術力・日本との接点と26社の根拠](research/2026-11-15-official-tech-evidence/README.md)。方法は[Notion05](https://app.notion.com/p/412161f280978182bbcbcf0f5ee9f025)、量・質の着色評価と引用は既存26企業ページの理想②へ追記。残る35名義は新規ページ化しない。[06](https://app.notion.com/p/410161f280978090a555d5f5eb53fd70)はIGPIを主一覧・採用表から外して主12＋追加確認19、オリバー追加は撤回。Aはデロイト/McKinsey/BCG/PwC/ADL、BはEY/KPMG/Bain、CとDI再評価中は維持。第4節の12社への入口・既存本文を保持。募集の再確認は今回行っていない。[11/9の募集・32環境](research/2026-11-09-06-preference-and-hiring/README.md)と[11/8基礎監査](research/2026-11-08-accuracy-and-coverage-audit/README.md)は時点付きの履歴として参照する。
 - **企業DBの後続更新（11/9）**：[Notion「コンサル」表](https://app.notion.com/p/32d161f28097806e868de3a30cc28441)でMcKinsey Tech & AI、BCG X、ADL、グロービングを本人指定のレベル5へ反映。NRI・NTTデータ・IBMはレベル4へ。専門職/新卒入口を「志望するコース」に記録し、選考進捗・マイページ情報は保持。[変更と読み戻し](logs/2026-11-09-company-db-mckinsey-bain-followup.md)。06の比較ページは今回変更していない。
 - **11/5後半に定めたAI側の志向・候補条件**：[技術理解と全社変革](research/2026-11-05-ai-strategy-positioning/README.md)を継続。国内新卒制度・28受付・配属は別。旧52行は[共有シート](https://docs.google.com/spreadsheets/d/1CNEXFFjm2nrVyXCGOwl2PlUUrAf09oIE-4Ctoea9ZRk/edit)の「候補一覧」に保持。Sheetの「理想環境_再調査」16行と「添付45社_検討記録」45行は11/6時点の履歴。11/8の現行比較はNotion/GitHubにあり、今回Sheetは更新していない。
-- [STRATEGY.md](STRATEGY.md) が現在の二本の就活戦略と未決定事項、[OPERATIONS.md](OPERATIONS.md) が別チャットへの引き継ぎを含む具体的な手順。[Notion「就活戦略・現在地」](https://app.notion.com/p/401161f28097815d8accc34852300c95)は本人向けの見やすい要約。
+- [STRATEGY.md](STRATEGY.md)に現在の志向・志望先・未決定事項、[NOTION_STRUCTURE.md](NOTION_STRUCTURE.md)にNotionの現行配置、[OPERATIONS.md](OPERATIONS.md)に引き継ぎを含む手順を記す。
 
 **11/7・記録点検済み**：[情報の区分と完了状況](research/2026-11-06-ideal-ai-environments/STATUS.md)。前回調査のGit反映を確認し、運用文書・概念記録に残った未着手表示を修正。意思決定、確認事実、候補の解釈、過程、未確認を分けて再開できる。
 
