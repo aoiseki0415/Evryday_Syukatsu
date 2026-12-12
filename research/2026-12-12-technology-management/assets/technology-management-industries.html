@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>4業界で見る顧客が起こしたい変化</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1e3135;
+      --muted: #4e6567;
+      --paper: #f7faf8;
+      --product: #2c5782;
+      --product-line: #c9daee;
+      --product-bg: #edf4fc;
+      --business: #27654e;
+      --business-line: #c5dfd0;
+      --business-bg: #edf6f0;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans JP", system-ui, sans-serif;
+      line-height: 1.55;
+    }
+
+    main {
+      max-width: 900px;
+      margin-inline: auto;
+      padding: clamp(12px, 2.8vw, 22px);
+    }
+
+    h1 {
+      margin: 0 0 9px;
+      font-size: clamp(20px, 3.2vw, 25px);
+      font-weight: 750;
+      letter-spacing: -.035em;
+      line-height: 1.3;
+    }
+
+    table {
+      table-layout: fixed;
+      border-spacing: 5px;
+      margin-inline: -5px;
+      width: calc(100% + 10px);
+    }
+
+    col:first-child { width: 25%; }
+    th, td { vertical-align: middle; }
+
+    thead th {
+      padding: 5px 8px;
+      border-radius: 6px;
+      font-size: 12px;
+      line-height: 1.4;
+      text-align: left;
+    }
+
+    thead th:first-child { color: var(--muted); }
+    thead .product { color: white; background: var(--product); }
+    thead .business { color: white; background: var(--business); }
+
+    tbody th {
+      --industry: #43598c;
+      --industry-tint: #edf0f8;
+      padding: 7px 8px;
+      border: 1px solid #dce4e0;
+      border-radius: 7px;
+      background: white;
+      text-align: left;
+    }
+
+    tbody tr:nth-child(2) th { --industry: #8b5630; --industry-tint: #f8eee3; }
+    tbody tr:nth-child(3) th { --industry: #80526f; --industry-tint: #f7edf3; }
+    tbody tr:nth-child(4) th { --industry: #956021; --industry-tint: #fbf1dd; }
+
+    .industry {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .icon {
+      flex: 0 0 35px;
+      width: 35px;
+      height: 35px;
+      padding: 4px;
+      border-radius: 8px;
+      color: var(--industry);
+      background: var(--industry-tint);
+    }
+
+    .industry-name, .offering { display: block; }
+    .industry-name { font-size: 12px; line-height: 1.4; }
+    .offering { margin-top: 2px; color: var(--muted); font-size: 11px; font-weight: 500; line-height: 1.35; }
+
+    td {
+      padding: 7px 8px;
+      border: 1px solid;
+      border-radius: 7px;
+      font-size: clamp(12px, 1.95vw, 14px);
+    }
+
+    td.product { background: var(--product-bg); border-color: var(--product-line); }
+    td.business { background: var(--business-bg); border-color: var(--business-line); }
+    td p { margin: 0; }
+    td p + p { margin-top: 3px; }
+    .facet-name { display: none; }
+
+    @media (max-width: 540px) {
+      table { display: block; width: 100%; margin: 0; }
+      colgroup { display: none; }
+      thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+      }
+      tbody { display: grid; gap: 9px; }
+      tbody tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+      tbody th { grid-column: 1 / -1; }
+      .icon { flex-basis: 31px; width: 31px; height: 31px; }
+      .offering { display: inline; }
+      .facet-name { display: block; margin-bottom: 2px; font-size: 11px; }
+      .product .facet-name { color: var(--product); }
+      .business .facet-name { color: var(--business); }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 id="heading">4業界で見る顧客が起こしたい変化</h1>
+    <table role="table" aria-labelledby="heading">
+      <colgroup><col><col><col></colgroup>
+      <thead role="rowgroup">
+        <tr role="row">
+          <th scope="col" role="columnheader">業界と届けるもの</th>
+          <th scope="col" role="columnheader" class="product">製品・サービスを構成する技術</th>
+          <th scope="col" role="columnheader" class="business">事業の推進を支える技術</th>
+        </tr>
+      </thead>
+      <tbody role="rowgroup">
+        <tr role="row">
+          <th scope="row" role="rowheader">
+            <div class="industry">
+              <svg class="icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 20v-4a2 2 0 0 1 2-2l4-1.2 3-5h10l3.5 5.6 2.5.9a2 2 0 0 1 1.3 1.9V20h-3M3 20h3m5 0h10M10 13h14"/>
+                <circle cx="8.5" cy="20" r="2.5"/><circle cx="23.5" cy="20" r="2.5"/>
+              </svg>
+              <span><strong class="industry-name">自動車</strong><small class="offering">乗用車・商用車</small></span>
+            </div>
+          </th>
+          <td role="cell" class="product"><strong class="facet-name" aria-hidden="true">製品・サービス</strong><p>自動車の走行性能や安全性を高めたい。</p></td>
+          <td role="cell" class="business"><strong class="facet-name" aria-hidden="true">事業の推進</strong><p>開発を効率化し、安定して量産したい。</p></td>
+        </tr>
+        <tr role="row">
+          <th scope="row" role="rowheader">
+            <div class="industry">
+              <svg class="icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 6h8v14l-2.5 3.5H7.5v-4.8H17z"/><path d="M25 20h-4a3.5 3.5 0 0 1 0-7h4"/>
+                <path d="m4 10 4-2 4 2v4l-4 2-4-2zM8 8v8"/>
+              </svg>
+              <span><strong class="industry-name">化学・素材</strong><small class="offering">樹脂・フィルム</small></span>
+            </div>
+          </th>
+          <td role="cell" class="product"><strong class="facet-name" aria-hidden="true">製品・サービス</strong><p>樹脂やフィルムの性能を高め、新しい用途に応えたい。</p></td>
+          <td role="cell" class="business"><strong class="facet-name" aria-hidden="true">事業の推進</strong><p>同じ品質の素材を、より効率よく多く供給したい。</p></td>
+        </tr>
+        <tr role="row">
+          <th scope="row" role="rowheader">
+            <div class="industry">
+              <svg class="icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="6" width="17" height="16" rx="3"/>
+                <path d="M7 15h3l1.8-4 2.1 7 1.6-3H18M11 22v3m-3 0h8"/>
+                <path d="M21.2 25.1a3.3 3.3 0 0 1 0-4.7l3.1-3.1a3.3 3.3 0 1 1 4.7 4.7l-3.1 3.1a3.3 3.3 0 0 1-4.7 0Zm1.6-6.3 4.7 4.7"/>
+              </svg>
+              <span><strong class="industry-name">ヘルスケア・<wbr>ライフサイエンス</strong><small class="offering">医薬品・医療機器・診療やケア</small></span>
+            </div>
+          </th>
+          <td role="cell" class="product"><strong class="facet-name" aria-hidden="true">製品・サービス</strong><p>医薬品の効果、医療機器の機能を高めたい。</p><p>医療サービスの質を高め、患者が受けられる支援を広げたい。</p></td>
+          <td role="cell" class="business"><strong class="facet-name" aria-hidden="true">事業の推進</strong><p>製品の開発・製造・供給を効率化したい。</p><p>医療サービスの提供体制を整え、より多くの患者に安定して届けたい。</p></td>
+        </tr>
+        <tr role="row">
+          <th scope="row" role="rowheader">
+            <div class="industry">
+              <svg class="icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 5h7v4l2 3v14H5V12l2-3zm0 4h7m-9 6h11m-11 7h11M19 15l4-4 5 4v11h-9zm0 0h9m-6 4h3"/>
+              </svg>
+              <span><strong class="industry-name">食品・飲料・他消費財</strong><small class="offering">食品・飲料・日用品</small></span>
+            </div>
+          </th>
+          <td role="cell" class="product"><strong class="facet-name" aria-hidden="true">製品・サービス</strong><p>食品・飲料の味や、日用品の使い心地・機能を良くしたい。</p></td>
+          <td role="cell" class="business"><strong class="facet-name" aria-hidden="true">事業の推進</strong><p>品質を安定させ、需要に合わせて製造・供給したい。</p></td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>
