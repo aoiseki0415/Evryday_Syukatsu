@@ -2,6 +2,8 @@
 
 ## 現在の運用（2026年10月20日から）
 
+- **技術経営支援の企業分析（12/12）**。自己分析の「技術経営を支援したい」に企業分析ページを作成。第1章は、顧客が起こしたい変化と、それを実現する技術への投資判断を図と文章で整理。 [Notion](https://app.notion.com/p/434161f2809781f995d1f824bcbec53a) ／ [現行の詳細](research/2026-12-12-technology-management/README.md) ／ [議論の経緯](logs/2026-12-12-technology-management.md)。
+
 - **コンサル志向の四分類とNotionの構成（12/10更新）**。どんな支援をしたいかで四つに分け、「自己分析」で各テーマの志望理由と企業分析を対応づける。「コンサル業界」上部に企業比較への入口、「自己分析」下部に面接対策3テーマがある。[志向の現行整理](STRATEGY.md) ／ [Notionのページ対応表](NOTION_STRUCTURE.md)。
 
 - **面接の深掘り補足：なぜ事業会社ではなくコンサルか（12/2更新）**。問い → 仕事の比較 → 本人の一つの志向 → 適合の判断の順。二つの比較はNotionで図示。 [現行整理](interview-preparation/career-motivation/why-consulting-over-inhouse/README.md)／[Notion](https://app.notion.com/p/429161f28097807d8167f551e63b6391)。
