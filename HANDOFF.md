@@ -28,6 +28,8 @@
 
 ## 今後の志望先（2026-12-13更新）
 
+[四カテゴリーと志望度レベル5の対応](STRATEGY.md#四カテゴリーとレベル5の対応)に、自己分析・企業分析と「コンサル」表を照合した全18社を記録した。ADLはAI導入支援と技術経営支援の両方に対応する。
+
 [企業研究「コンサル」表](https://app.notion.com/p/32d161f28097806e868de3a30cc28441)の**志望度レベル5**を参照。12月13日にA.T. カーニー、ローランド・ベルガー、IGPI本体、L.E.K.を追加した。4社とも志望するコースは空欄。第一志望のADLと各社の接点は[技術経営支援の比較](research/2026-12-12-technology-management/FIRMS.md)、登録の根拠は[12/13ログ](logs/2026-12-13-technology-management-firms.md)。
 
 12月3日の製品企業の整理ではAWS ProServe・Microsoft Customer Successを優先し、Salesforce Customer Success Group・Cisco Consulting Engineerも検討する。[IT企業のコンサルティング部門](https://app.notion.com/p/428161f2809780329986ea75dff96c82) ／ [12/3ログ](logs/2026-12-03-level-five-target-companies.md)。希望職種の28卒応募経路は個別に確認する。Ciscoはエントリー後2週間以内にESを提出する。
