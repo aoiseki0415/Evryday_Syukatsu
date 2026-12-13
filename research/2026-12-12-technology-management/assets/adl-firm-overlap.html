@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ADLと4社の重なり</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #20283a;
+      --paper: #f7f8fc;
+      --white: #fff;
+      --firm: #415b84;
+      --firm-bg: #edf2fa;
+      --mot: #62458a;
+      --mot-bg: #f1ebfa;
+      --overlap: #754a18;
+      --overlap-bg: #fff1db;
+      --green: #26664e;
+      --green-bg: #e8f4ed;
+      --blue: #285888;
+      --blue-bg: #e6f0fb;
+      --line: #dbe0eb;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font: 14px/1.5 "Hiragino Sans", "Yu Gothic", "Noto Sans JP", system-ui, sans-serif;
+    }
+    main { max-width: 920px; margin: auto; padding: 14px clamp(12px, 3vw, 24px) 12px; }
+    h1, h2, p { margin: 0; }
+    h1 { font-size: clamp(20px, 3.8vw, 28px); line-height: 1.3; }
+    h2 { font-size: 15px; }
+    .reference {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 8px 0 11px;
+      padding: 8px 14px;
+      color: var(--white);
+      background: #31294e;
+      border-radius: 12px;
+    }
+    .reference svg { flex: 0 0 47px; }
+    .reference strong { display: block; font-size: 15px; }
+    .reference p { font-size: 13px; }
+    .reference span { color: #e1d5f8; font-weight: 500; }
+    .firm { --tint: var(--firm-bg); --accent: var(--firm); }
+    .overlap { --tint: var(--overlap-bg); --accent: var(--overlap); }
+    .mot { --tint: var(--mot-bg); --accent: var(--mot); }
+    .rows { display: grid; gap: 6px; }
+    .row {
+      display: grid;
+      grid-template-columns: 9.1rem repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      align-items: stretch;
+    }
+    .heading > span, .cell { background: var(--tint); border-radius: 8px; }
+    .heading > span { padding: 5px 9px; font-weight: 700; color: var(--accent); }
+    .heading .firm::after { content: "→"; float: right; }
+    .heading .mot::before { content: "←"; margin-right: 5px; }
+    .name, .cell { padding: 7px 9px; }
+    .name { background: var(--white); border: 1px solid var(--line); border-radius: 8px; }
+    .name span { white-space: nowrap; }
+    .cell { font-size: 13px; }
+    .cell.overlap { color: var(--overlap); font-weight: 700; }
+    .mobile-label { display: none; }
+    .tag { display: inline-block; padding: 1px 6px; margin-top: 4px; border-radius: 6px; font-size: 12px; font-weight: 650; }
+    .product { color: var(--blue); background: var(--blue-bg); }
+    .operation { color: var(--green); background: var(--green-bg); }
+    .industry { color: var(--mot); background: var(--white); }
+    .legend { display: flex; flex-wrap: wrap; gap: 4px 8px; margin-top: 4px; }
+
+    @media (max-width: 640px) {
+      .heading { display: none; }
+      .row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+      .name, .cell.overlap { grid-column: 1 / -1; }
+      .cell.firm { grid-column: 1; grid-row: 2; }
+      .cell.mot { grid-column: 2; grid-row: 2; }
+      .mobile-label { display: block; margin-bottom: 3px; color: var(--accent); font-size: 11px; font-weight: 750; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>ADLと4社の重なり</h1>
+    <div class="reference">
+      <svg width="47" height="32" viewBox="0 0 47 32" fill="none" aria-hidden="true">
+        <circle cx="16" cy="16" r="13" fill="#778fc9"/>
+        <circle cx="31" cy="16" r="13" fill="#997bc7"/>
+        <path d="M23.5 5.4a13 13 0 0 1 0 21.2 13 13 0 0 1 0-21.2Z" fill="#f7d398"/>
+      </svg>
+      <div>
+        <strong>ADL <span>｜比較の基準・第一志望</span></strong>
+        <p>技術にかかわる変化を実現するための投資判断を支援</p>
+      </div>
+    </div>
+    <div class="rows">
+      <div class="row heading" aria-hidden="true">
+        <span></span><span class="firm">各社の強みから</span><span class="overlap">重なる支援</span><span class="mot">技術経営から</span>
+      </div>
+      <section class="row" aria-labelledby="kearney">
+        <h2 class="name" id="kearney">A.T. カーニー</h2>
+        <p class="cell firm"><span class="mobile-label">各社の強みから</span>オペレーション改革</p>
+        <p class="cell overlap"><span class="mobile-label">重なる支援</span>事業の進め方を変える技術への投資判断</p>
+        <p class="cell mot"><span class="mobile-label">技術経営から</span>技術の役割<br><span class="tag operation">主に② 事業の推進</span></p>
+      </section>
+      <section class="row" aria-labelledby="roland-berger">
+        <h2 class="name" id="roland-berger"><span>ローランド・</span><wbr><span>ベルガー</span></h2>
+        <p class="cell firm"><span class="mobile-label">各社の強みから</span>製造業の事業戦略</p>
+        <p class="cell overlap"><span class="mobile-label">重なる支援</span>製造業の事業戦略のうち、技術にかかわる投資判断</p>
+        <p class="cell mot"><span class="mobile-label">技術経営から</span>支援先の業界<br><span class="tag industry">製造業</span></p>
+      </section>
+      <section class="row" aria-labelledby="igpi">
+        <h2 class="name" id="igpi">IGPI</h2>
+        <p class="cell firm"><span class="mobile-label">各社の強みから</span>事業再生・経営の実行支援</p>
+        <p class="cell overlap"><span class="mobile-label">重なる支援</span>事業を立て直すために、技術を活かす・変える投資判断</p>
+        <p class="cell mot"><span class="mobile-label">技術経営から</span>事業を立て直す場面<br><span class="tag product">① 製品・サービス</span> <span class="tag operation">② 事業の推進</span></p>
+      </section>
+      <section class="row" aria-labelledby="lek">
+        <h2 class="name" id="lek">L.E.K.</h2>
+        <p class="cell firm"><span class="mobile-label">各社の強みから</span>ライフサイエンスの事業戦略</p>
+        <p class="cell overlap"><span class="mobile-label">重なる支援</span>ライフサイエンスの事業戦略のうち、科学・技術にかかわる投資判断</p>
+        <p class="cell mot"><span class="mobile-label">技術経営から</span>支援先の業界<br><span class="tag industry">ライフサイエンス</span></p>
+      </section>
+    </div>
+    <div class="legend" aria-label="第1章で整理した二つの技術の役割">
+      <span class="tag product">① 製品・サービスを構成する技術</span>
+      <span class="tag operation">② 事業の推進を支える技術</span>
+    </div>
+  </main>
+</body>
+</html>
