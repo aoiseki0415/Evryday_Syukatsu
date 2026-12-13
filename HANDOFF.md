@@ -2,7 +2,7 @@
 
 ## 技術経営支援の企業分析（2026-12-13）
 
-[Notion「技術経営支援｜業界理解から志望先選定へ」](https://app.notion.com/p/434161f2809781f995d1f824bcbec53a)は「自己分析 → 技術経営を支援したい → 企業分析」の目次で、二つの章が同階層の子ページ。[第1章](https://app.notion.com/p/435161f2809781928530fef0f511ff7f)では、製品・サービスにかかわる変化と事業の推進にかかわる変化を考え、技術への人・時間・お金の投資の選択をどう支援するかを整理した。[第1章の現行資料](research/2026-12-12-technology-management/README.md)
+[Notion「技術経営支援｜業界理解から志望先選定へ」](https://app.notion.com/p/434161f2809781f995d1f824bcbec53a)の原本は「自己分析 → 技術経営を支援したい → 企業分析」。[企業研究 → コンサル業界](https://app.notion.com/p/32d161f280978028a833c6afa01bc690)の上部「技術経営支援」からも同じ目次を開ける。[第1章](https://app.notion.com/p/435161f2809781928530fef0f511ff7f)では、技術にかかわる変化のための投資の選択をどう支援するかを整理した。[第1章の現行資料](research/2026-12-12-technology-management/README.md)
 
 [第2章](https://app.notion.com/p/435161f280978167a0b6c78da3998190)では第一志望のADLと、カーニー・ローランド・ベルガー・IGPI・L.E.K.を比較。各社の強み側と技術経営側からの重なりを図示し、各社の記述の直後に根拠の子ページ、章末に採用の子ページを配置した。[現行比較](research/2026-12-12-technology-management/FIRMS.md) ／ [公式事例の詳細](research/2026-12-12-technology-management/FIRM_EVIDENCE.md) ／ [12/13の国内28卒採用](research/2026-12-12-technology-management/RECRUITING-2028.md) ／ [議論と読み戻し](logs/2026-12-13-technology-management-firms.md)。応募・ES対応に進む場合は各社の該当する現行要項と資格を確認する。
 
@@ -26,9 +26,11 @@
 
 12/9には、ADLに近い仕事を、科学・臨床評価を戦略に使うL.E.K.東京、技術の事業化を支援するDI、医薬品R&D戦略を手掛けるBCGで比較。各社の若手の担当範囲や案件頻度は未確認。 [公式根拠と採用情報](research/2026-12-09-science-strategy-consulting.md) ／ [12/9ログ](logs/2026-12-09-science-strategy-consulting.md)。
 
-## 今後の志望先（2026-12-03）
+## 今後の志望先（2026-12-13更新）
 
-[企業研究「コンサル」表](https://app.notion.com/p/32d161f28097806e868de3a30cc28441)の**志望度レベル5**を本人の今後の志望先として参照する。本人が挙げた構成は、AI導入支援の総合・戦略コンサル、SIerの野村総合研究所、製品企業のAWS・日本マイクロソフト・セールスフォース・シスコシステムズ。製品企業内ではAWS ProServe・Microsoft Customer Successを優先し、Salesforce Customer Success Group・Cisco Consulting Engineerも検討する。現行の表示・理由は[IT企業のコンサルティング部門](https://app.notion.com/p/428161f2809780329986ea75dff96c82)、変更と根拠は[12/3ログ](logs/2026-12-03-level-five-target-companies.md)。次は希望職種に入れる28卒の応募経路を確認。Ciscoはエントリー後2週間以内にESを提出する。
+[企業研究「コンサル」表](https://app.notion.com/p/32d161f28097806e868de3a30cc28441)の**志望度レベル5**を参照。12月13日にA.T. カーニー、ローランド・ベルガー、IGPI本体、L.E.K.を追加した。4社とも志望するコースは空欄。第一志望のADLと各社の接点は[技術経営支援の比較](research/2026-12-12-technology-management/FIRMS.md)、登録の根拠は[12/13ログ](logs/2026-12-13-technology-management-firms.md)。
+
+12月3日の製品企業の整理ではAWS ProServe・Microsoft Customer Successを優先し、Salesforce Customer Success Group・Cisco Consulting Engineerも検討する。[IT企業のコンサルティング部門](https://app.notion.com/p/428161f2809780329986ea75dff96c82) ／ [12/3ログ](logs/2026-12-03-level-five-target-companies.md)。希望職種の28卒応募経路は個別に確認する。Ciscoはエントリー後2週間以内にESを提出する。
 
 ## 最新の再開点：なぜ事業会社ではなくコンサルか（2026-12-02）
 

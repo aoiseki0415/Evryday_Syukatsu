@@ -2,7 +2,7 @@
 
 ## 現在の運用（2026年10月20日から）
 
-- **技術経営支援の企業分析（12/13更新）**。第1章で技術経営とその支援を整理。第2章では第一志望のADLを基準に、カーニー、ローランド・ベルガー、IGPI、L.E.K.の強みと技術経営が重なる部分を図で比較し、公式事例と28卒採用を追加。 [Notionの目次](https://app.notion.com/p/434161f2809781f995d1f824bcbec53a) ／ [第1章](https://app.notion.com/p/435161f2809781928530fef0f511ff7f) ／ [第2章](https://app.notion.com/p/435161f280978167a0b6c78da3998190) ／ [GitHubの現行資料](research/2026-12-12-technology-management/README.md) ／ [第2章の議論と反映](logs/2026-12-13-technology-management-firms.md)。
+- **技術経営支援の企業分析（12/13更新）**。第1章で技術経営とその支援を整理。第2章では第一志望のADLを基準に、カーニー、ローランド・ベルガー、IGPI、L.E.K.の強みと技術経営が重なる部分を図で比較し、公式事例と28卒採用を整理した。比較対象4社はコンサル業界の志望度レベル5に追加され、「コンサル業界」上部からも目次を開ける。 [Notionの目次](https://app.notion.com/p/434161f2809781f995d1f824bcbec53a) ／ [志望先の現行方針](STRATEGY.md) ／ [GitHubの現行資料](research/2026-12-12-technology-management/README.md) ／ [第2章の議論と反映](logs/2026-12-13-technology-management-firms.md)。
 
 - **コンサル志向の四分類とNotionの構成（12/10更新）**。どんな支援をしたいかで四つに分け、「自己分析」で各テーマの志望理由と企業分析を対応づける。「コンサル業界」上部に企業比較への入口、「自己分析」下部に面接対策3テーマがある。[志向の現行整理](STRATEGY.md) ／ [Notionのページ対応表](NOTION_STRUCTURE.md)。
 

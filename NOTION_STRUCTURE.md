@@ -1,6 +1,6 @@
 # Notionの構成と参照先
 
-2026年12月10日（JST）に本人が整理した構成。12月12日に技術経営支援の企業分析の入口、13日に第2章を追加。志向の結論は[STRATEGY.md](STRATEGY.md)、経緯は[12/10の構成整理](logs/2026-12-10-consulting-orientation-notion-structure.md)、[技術経営の第1章](logs/2026-12-12-technology-management.md)、[第2章の企業比較](logs/2026-12-13-technology-management-firms.md)を参照する。
+2026年12月10日（JST）に本人が整理した構成。12月12日に技術経営支援の企業分析を作成し、13日に第2章と「コンサル業界」上部からの参照を追加。志向の結論は[STRATEGY.md](STRATEGY.md)、経緯は[12/10の構成整理](logs/2026-12-10-consulting-orientation-notion-structure.md)、[技術経営の第1章](logs/2026-12-12-technology-management.md)、[第2章の企業比較と企業表への反映](logs/2026-12-13-technology-management-firms.md)を参照する。
 
 ## 自己分析｜コンサル / SIerへの興味
 
@@ -17,10 +17,11 @@
 
 ## 企業研究｜コンサル業界
 
-実際のページ名は [企業研究](https://app.notion.com/p/335161f2809780959cf2de731052e0b1) → [コンサル業界](https://app.notion.com/p/32d161f280978028a833c6afa01bc690)。「コンサル業界」の上部に、企業比較をまとめた原本が次の順に並ぶ。
+実際のページ名は [企業研究](https://app.notion.com/p/335161f2809780959cf2de731052e0b1) → [コンサル業界](https://app.notion.com/p/32d161f280978028a833c6afa01bc690)。「コンサル業界」の上部に、企業分析への入口が次の順に並ぶ。
 
 1. **AI導入支援**。候補のスプレッドシートに続けて、[AI導入支援｜業界理解から志望先選定へ](https://app.notion.com/p/40f161f280978009a9a0f7ba92ea2381)を配置。選定の詳細は [06｜企業・部門・職種の比較と選定](https://app.notion.com/p/410161f280978090a555d5f5eb53fd70)を読む。
 2. **IT企業の自社製品を用いたシステム導入支援**。[IT企業のコンサルティング部門](https://app.notion.com/p/428161f2809780329986ea75dff96c82)を配置。選んだ4社の優先度と製品区分別の比較表がある。
+3. **技術経営支援**。[技術経営支援｜業界理解から志望先選定へ](https://app.notion.com/p/434161f2809781f995d1f824bcbec53a)へのページメンション。原本は「自己分析 → 技術経営を支援したい → 企業分析」の子ページ。
 
 下部の[「コンサル」企業表](https://app.notion.com/p/32d161f28097806e868de3a30cc28441)では、個別企業の志望度・希望コース・選考状況などを管理する。ITシステム導入支援のNRIへは、自己分析側の小さな企業分析ページからこの表の個別行に入る。候補の比較表と、本人が志望する企業を追うレベル5の運用は用途が異なる。
 
