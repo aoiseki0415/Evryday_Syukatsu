@@ -11,7 +11,7 @@
 | ITシステム導入を支援したい | 子ページ [ITアーキテクトを志望する理由](https://app.notion.com/p/413161f280978137b783de3510325bee) | 子ページ [ITシステム導入支援](https://app.notion.com/p/432161f2809781a5bc0ec0710de615f3)。現時点でこの欄に置いている企業は [野村総合研究所（NRI）](https://app.notion.com/p/331161f2809780e48c72f3f43e1d8156) のみで、希望はITソリューションコース。 |
 | IT企業の自社製品を活用したITシステム導入を支援したい | なし | [IT企業のコンサルティング部門](https://app.notion.com/p/428161f2809780329986ea75dff96c82)へのメンション。原本は「コンサル業界」直下。 |
 | AI導入を支援したい | 子ページ [AI導入支援を志望する理由](https://app.notion.com/p/413161f280978152bbaac99b57a18506) | [AI導入支援｜業界理解から志望先選定へ](https://app.notion.com/p/40f161f280978009a9a0f7ba92ea2381)へのメンション。原本は「コンサル業界」直下。 |
-| 技術経営を支援したい | なし | 子ページ [技術経営支援｜業界理解から志望先選定へ](https://app.notion.com/p/434161f2809781f995d1f824bcbec53a)。本文の第1章で技術経営とその支援、子ページの[第2章](https://app.notion.com/p/435161f280978167a0b6c78da3998190)でADLと4社の比較を扱う。第2章内では各社の説明の直後に公式事例・記事、章末に[5社の新卒採用](https://app.notion.com/p/435161f28097816b88c8c602a7afccc4)の子ページを置く。 [GitHubの現行資料](research/2026-12-12-technology-management/README.md)。 |
+| 技術経営を支援したい | なし | [技術経営支援｜業界理解から志望先選定へ](https://app.notion.com/p/434161f2809781f995d1f824bcbec53a)を目次とし、[第1章「技術経営と、その支援を理解する」](https://app.notion.com/p/435161f2809781928530fef0f511ff7f)と[第2章「ADLと、技術経営で重なる4社」](https://app.notion.com/p/435161f280978167a0b6c78da3998190)を同階層の子ページに置く。第2章内では各社の説明の直後に公式事例・記事、章末に[5社の新卒採用](https://app.notion.com/p/435161f28097816b88c8c602a7afccc4)の子ページを置く。 [GitHubの現行資料](research/2026-12-12-technology-management/README.md)。 |
 
 既存のIT・AIの志望理由は、それぞれ対応するテーマの詳細として使う。自社製品を起点とする導入支援には企業比較が先にあり、技術経営支援は業務理解を先に置いた。表はNotionの表示順。本人が示したテーマの重みづけは[現行戦略](STRATEGY.md)を参照する。
 

@@ -2,7 +2,7 @@
 
 ## 技術経営支援の企業分析（2026-12-13）
 
-[Notion「技術経営支援｜業界理解から志望先選定へ」](https://app.notion.com/p/434161f2809781f995d1f824bcbec53a)は「自己分析 → 技術経営を支援したい → 企業分析」の子ページ。第1章では、製品・サービスにかかわる変化と事業の推進にかかわる変化を考え、技術への人・時間・お金の投資の選択をどう支援するかを整理した。[第1章の現行資料](research/2026-12-12-technology-management/README.md)
+[Notion「技術経営支援｜業界理解から志望先選定へ」](https://app.notion.com/p/434161f2809781f995d1f824bcbec53a)は「自己分析 → 技術経営を支援したい → 企業分析」の目次で、二つの章が同階層の子ページ。[第1章](https://app.notion.com/p/435161f2809781928530fef0f511ff7f)では、製品・サービスにかかわる変化と事業の推進にかかわる変化を考え、技術への人・時間・お金の投資の選択をどう支援するかを整理した。[第1章の現行資料](research/2026-12-12-technology-management/README.md)
 
 [第2章](https://app.notion.com/p/435161f280978167a0b6c78da3998190)では第一志望のADLと、カーニー・ローランド・ベルガー・IGPI・L.E.K.を比較。各社の強み側と技術経営側からの重なりを図示し、各社の記述の直後に根拠の子ページ、章末に採用の子ページを配置した。[現行比較](research/2026-12-12-technology-management/FIRMS.md) ／ [公式事例の詳細](research/2026-12-12-technology-management/FIRM_EVIDENCE.md) ／ [12/13の国内28卒採用](research/2026-12-12-technology-management/RECRUITING-2028.md) ／ [議論と読み戻し](logs/2026-12-13-technology-management-firms.md)。応募・ES対応に進む場合は各社の該当する現行要項と資格を確認する。
 

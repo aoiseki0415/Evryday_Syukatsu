@@ -2,7 +2,8 @@
 
 2026年12月13日（JST）更新。コンサルティングのテーマとして技術経営を支援する仕事を理解し、この志向に合う企業・部門・職種を比較するための現行資料。第1章は12月12日に確定した概念整理。第2章は、第一志望のADLを基準に本人が選んだ4社を比較する。
 
-- 本人向け：[Notion「技術経営支援｜業界理解から志望先選定へ」](https://app.notion.com/p/434161f2809781f995d1f824bcbec53a)。自己分析 → 技術経営を支援したい → 企業分析。
+- 本人向け：[Notion「技術経営支援｜業界理解から志望先選定へ」](https://app.notion.com/p/434161f2809781f995d1f824bcbec53a)は二つの章への目次。自己分析 → 技術経営を支援したい → 企業分析。
+- 第1章：[Notion「技術経営と、その支援を理解する」](https://app.notion.com/p/435161f2809781928530fef0f511ff7f)。図と本文をまとめた子ページ。
 - 第2章：[ADLと技術経営で重なる4社](FIRMS.md) ／ [公式事例・記事](FIRM_EVIDENCE.md) ／ [28卒の新卒採用](RECRUITING-2028.md) ／ [Notionの第2章](https://app.notion.com/p/435161f280978167a0b6c78da3998190)。
 - 図の原本：[技術経営を考える場面](assets/technology-management-structure.html)／[4業界の顧客が起こしたい変化](assets/technology-management-industries.html)。[議論と反映の経緯](../../logs/2026-12-12-technology-management.md)。
 
